@@ -1,0 +1,106 @@
+[
+  {
+    "article_id": 1,
+    "title": "Preliminary Findings of the Experimental Development Unit Cold Flow Test for a Generation Zero Nuclear Propulsion Engine",
+    "source_url": "https://ntrs.nasa.gov/citations/20260003332",
+    "valid": true,
+    "problems": [],
+    "breakdown": {
+      "one_line_summary": "Researchers conducted over 100 non-nuclear fluid flow tests on a full-scale rocket reactor model to evaluate vibrations and performance before nuclear testing.",
+      "problem": "Engineers need to gather flow and structural performance data—such as pressure drops, flow distributions, and flow-induced vibrations—for a nuclear thermal propulsion engine prior to conducting nuclear testing.",
+      "method": "The researchers built a full-scale experimental design unit reactor and ran over 100 tests flowing nitrogen or helium gas at various pressures and flow rates, using sensors sampled at 20 kHz and computer modeling in Ansys Thermal Desktop to measure system responses across all engine operating phases.",
+      "key_result": "No significant flow-induced vibrations occurred, and the structural vibration responses were mostly within the range of typical rocket launch environments, validating flow behavior and safety risks.",
+      "why_it_matters": "This testing provides early validation of flow behavior and vibration risks, increases technology readiness levels, improves engine design, and lowers future testing costs for nuclear thermal propulsion technology intended for Mars travel.",
+      "key_terms": [
+        {
+          "term": "Nuclear thermal propulsion (NTP)",
+          "meaning": "A rocket engine system that uses nuclear energy to heat propellant to generate thrust for space travel."
+        },
+        {
+          "term": "Flow induced vibrations (FIV)",
+          "meaning": "Shaking or movement in engine parts caused by gases or liquids moving through them."
+        },
+        {
+          "term": "Experimental design unit (EDU)",
+          "meaning": "A full-scale test model of an engine built to gather data and evaluate performance before final flight models are made."
+        }
+      ],
+      "key_numbers": [
+        "Over 100 tests were run flowing gaseous nitrogen or helium through the experimental unit.",
+        "Sensors measured the dynamic environment by sampling data at a frequency of 20 kHz.",
+        "Typical launch vehicle ascent vibration environments were defined up to 2 kHz."
+      ]
+    }
+  },
+  {
+    "article_id": 3,
+    "title": "Rheological Lunar Regolith Simulants",
+    "source_url": "https://arxiv.org/abs/2510.23680v1",
+    "valid": true,
+    "problems": [],
+    "breakdown": {
+      "one_line_summary": "Researchers created a method to modify lunar regolith simulants so their mechanical behavior better matches real Moon soil under reduced gravity.",
+      "problem": "Current regolith simulants have physical properties that differ from true planetary soil, especially when compared to real soil in reduced gravity.",
+      "method": "The researchers developed a method to increase simulant cohesion, evaluated its mechanical behavior using a standardized geotechnical shear test, and compared the results to actual in-situ data from the Luna and Apollo missions within a Mohr-Coulomb model framework.",
+      "key_result": "Most simulants have a friction angle close to true lunar soil, but cohesion on the Moon is often higher due to reduced gravity; the new method provides a quantitative way to evaluate and improve simulant fidelity.",
+      "why_it_matters": "Regolith simulants are essential tools for conducting space research and developing new space technologies.",
+      "key_terms": [
+        {
+          "term": "Regolith simulants",
+          "meaning": "Artificial materials created to copy the physical properties of Moon or planetary soil."
+        },
+        {
+          "term": "Cohesion",
+          "meaning": "The force that holds soil particles together."
+        },
+        {
+          "term": "Friction angle",
+          "meaning": "A measurement of how much resistance a soil material has against sliding."
+        },
+        {
+          "term": "Mohr-Coulomb model",
+          "meaning": "A mathematical framework used to analyze the strength and behavior of soil under stress."
+        }
+      ],
+      "key_numbers": []
+    }
+  },
+  {
+    "article_id": 5,
+    "title": "Geopolymer Lunar Concrete under Reduced-Pressure Curing and Vacuum Exposure",
+    "source_url": "https://ntrs.nasa.gov/citations/20220013413",
+    "valid": true,
+    "problems": [],
+    "breakdown": {
+      "one_line_summary": "Researchers tested how reduced air pressure and space-like vacuum conditions impact the strength of geopolymer concrete made from lunar soil simulants.",
+      "problem": "Concrete printed on the Moon requires a temporary protective enclosure during construction, but data is needed to determine proper curing conditions inside the enclosure and how vacuum exposure affects the concrete once the enclosure is removed.",
+      "method": "The researchers tested geopolymer concrete made from two types of lunar regolith simulants under reduced initial curing pressures, and placed cured samples into a 100 mTorr vacuum chamber for up to 56 days to measure changes in weight and compressive strength.",
+      "key_result": "Lower curing pressures caused visible degradation and noticeable loss of strength, while vacuum exposure stopped further chemical reactions and strength growth compared to control samples kept in a normal lab environment.",
+      "why_it_matters": "The study provides essential material data that aligns with NASA technology goals to help build safe and sustainable infrastructure for a long-term human presence on the Moon.",
+      "key_terms": [
+        {
+          "term": "In-situ resource utilization (ISRU)",
+          "meaning": "The practice of using local natural resources found at an exploration site, such as lunar soil."
+        },
+        {
+          "term": "Geopolymer concrete",
+          "meaning": "A building material created by mixing local soil with an alkaline solution."
+        },
+        {
+          "term": "Lunar regolith simulant",
+          "meaning": "An artificial soil made to copy the properties of real soil found on the Moon."
+        },
+        {
+          "term": "Compressive strength",
+          "meaning": "How much pushing or crushing force a material can withstand before breaking."
+        }
+      ],
+      "key_numbers": [
+        "The vacuum chamber used in the experiment reached a low pressure of 100 mTorr.",
+        "Samples were monitored inside the vacuum chamber for up to 56 days.",
+        "Two types of lunar regolith simulants were tested, representing lunar mare (OPRL2N) and highlands (OPRH2N).",
+        "The work aligns with NASA Technology Taxonomy areas 12.1 for materials and 7.1 for in-situ resource utilization."
+      ]
+    }
+  }
+]
