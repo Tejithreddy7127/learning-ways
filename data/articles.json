@@ -1,103 +1,53 @@
 [
   {
-    "title": "The Frontiers of Nuclear Science, A Long Range Plan",
-    "summary": "This is a copy of the 2007 report prepared by the DOE/NSF Nuclear Science Advisory Committee in response to the charge from DOE and NSF to \"conduct a study of the opportunities and priorities for U.S. nuclear physics research and recommend a long range plan that will provide a framework for coordinated advancement of the nation's nuclear science research programs over the next decade.\"",
-    "source_url": "https://arxiv.org/abs/0809.3137v1",
-    "published": "2008-09-17",
-    "source": "arXiv",
-    "id": 1,
-    "topic": "space",
-    "seed_name": "DRACO Nuclear Thermal Propulsion Program"
-  },
-  {
-    "title": "Physics-Informed Unit Commitment Framework for Nuclear Reactors",
-    "summary": "Nuclear reactors are often modeled as inflexible baseload generators with fixed downtimes and restrictive ramping constraints. In practice, however, a reactor's operational flexibility is closely tied to its fuel cycle and associated reactivity margin. A key physical constraint for power maneuverability is xenon poisoning, caused from the transient buildup of neutron-absorbing xenon following a power reduction. This transient can delay or prevent subsequent power ramp-up due to suppressed core reactivity. Additionally, if a reactor is shutdown during periods of low reactivity, restart times can vary significantly, leading to prolonged downtimes. This work introduces a physics-informed modeling framework that embeds fuel cycle dynamics within a unit commitment (UC) formulation. The framework tracks reactivity margin, dynamically enforces xenon induced constraints, and endogenously schedules refueling outages based on core conditions. By capturing intracycle reactivity evolution, the model enables operation dependent nuclear dispatch that reflects both techno-economic requirements and irreducible nuclear physics limits. Application to a representative reactor fleet shows that flexible operation can slow reactivity degradation and extend fuel cycles. Results further demonstrate that different operational modes substantially affect VRE utilization, curtailment, and nuclear fleet capacity factors. These findings highlight the importance of fuel cycle aware flexibility modeling for accurate reactor scheduling and integration of nuclear power into energy system models.",
-    "source_url": "https://arxiv.org/abs/2507.18150v2",
-    "published": "2025-07-24",
-    "source": "arXiv",
-    "id": 2,
-    "topic": "space",
-    "seed_name": "DRACO Nuclear Thermal Propulsion Program"
-  },
-  {
-    "title": "Thermal impacts on the properties of nuclear matter and young neutron star",
-    "summary": "We present a methodical study of the thermal and nuclear properties for the hot nuclear matter using relativistic-mean field theory. We examine the effects of temperature on the binding energy, pressure, thermal index, symmetry energy, and its derivative for the symmetric nuclear matter using temperature-dependent relativistic mean-field formalism for the well-known G2$^{*}$ and recently developed IOPB-I parameter sets. The critical temperature for the liquid-gas phase transition in an asymmetric nuclear matter system has also been calculated and collated with the experimentally available data. We investigate the approach of the thermal index as a function of nucleon density in the wake of relativistic and non-relativistic formalism. The computation of neutrino emissivity through the direct Urca process for the supernovae remnants has also been performed, which manifests some exciting results about the thermal stabilization and evolution of the newly born proto-neutron star. The central temperature and the maximum mass of the proto-neutron star have also been calculated for different entropy values.",
-    "source_url": "https://arxiv.org/abs/2103.11635v2",
-    "published": "2021-03-22",
-    "source": "arXiv",
-    "id": 3,
-    "topic": "space",
-    "seed_name": "DRACO Nuclear Thermal Propulsion Program"
-  },
-  {
     "title": "Preliminary Findings of the Experimental Development Unit Cold Flow Test for a Generation Zero Nuclear Propulsion Engine",
     "summary": "Nuclear thermal propulsion (NTP) technology will greatly benefit human travel to Mars by significantly shortening transit times, improving crew safety, and providing more mission flexibility than traditional chemical rockets. As part of DRACO follow-on work to develop, build, and fly a generation zero NTP engine, a full scale flight-like experimental design unit (EDU) reactor was constructed to collect sufficient on-ground performance data to characterize flow induced vibrations (FIV) of critical reactor structures/components, inform development of the engine and reactor control algorithm, and collect pressure drop and flow distribution data across the reactor. The fluid conditions for the test program were designed to achieve system responses equivalent to that of an operational engine through all phases of engine operation including reactor startup, mainstage operation, reactor shutdown, and reactor cooldown. Over 100 tests were executed, flowing either GN2 or GHe through the EDU at varying flow rates and pressures. This experiment provided early validation of flow behavior and vibration risks before nuclear testing, boosted critical subsystem TRLs, informed design iterations, and reduced future test costs. The steady-state flow parameters for the experiment were modeled in Ansys Thermal Desktop, allowing rapid tuning and experiment-informed updates to a flight-like test matrix. The EDU dynamic environment was characterized with accelerometers, strain gauges, and high-frequency pressure transducers all sampled at 20 kHz. While many narrow-band oscillations were identified, no significant FIV occurred; the reactor structural responses tend to be enveloped by typical launch vehicle ascent vibration environments (defined up to 2 kHz), although significant energy is also present at higher frequencies.",
     "source_url": "https://ntrs.nasa.gov/citations/20260003332",
     "published": "2026-04-28",
     "source": "NASA NTRS",
+    "id": 1,
+    "topic": "space",
+    "seed_name": "DRACO Nuclear Thermal Propulsion Program"
+  },
+  {
+    "title": "Rheological Lunar Regolith Simulants",
+    "summary": "Regolith simulants are essential for space research and technology development. Yet, their physical properties often differ from those of true planetary soil, particularly when compared to regolith properties in-situ, that experience notably reduced gravity. We focus on lunar regolith simulants and explore various techniques to modify existing simulants to replicate the mechanical/rheological behavior of Moon regolith in true lunar conditions. Our results are validated against data from in-situ tests conducted during the Luna and Apollo missions, enabling a direct comparison of physical properties of our enhanced simulants to true Lunar regolith, on the Moon. Analyzed in the Mohr-Coulomb model framework, the friction angle of most simulants is generally close to that of true regolith, but the measured cohesion is often higher on the Moon, notably due to the reduced gravity environment. We propose a method to increase the cohesion of an existing simulant and assess the mechanical behavior of our rheological regolith simulant using a standardized geotechnical, shear test. The experimental results are then directly compared to in-situ data, providing a quantitative basis for evaluating the fidelity of the enhanced simulants.",
+    "source_url": "https://arxiv.org/abs/2510.23680v1",
+    "published": "2025-10-27",
+    "source": "arXiv",
+    "id": 3,
+    "topic": "space",
+    "seed_name": "POSITIVE Porous Lightweight Material Development"
+  },
+  {
+    "title": "Material Inspectability Assessment Related to Lunar Construction Technology Development",
+    "summary": "For the building of lunar structures on the Moon using lunar regolith-based construction materials, ensuring their structural integrity and employing methods optimal for such tasks is crucial. In this technical memorandum (TM) the detectability of simulated void defects in a cementitious-based lunar construction material is compared between different nondestructive evaluation (NDE) methods, especially methods which have potential to be developed into space qualified instruments. Primarily, simulated voids, introduced during fabrication as foam spheres, were used for this evaluation. Furthermore, smaller, unintended void defects were used to assess the detectability. The results highlights trade-offs between the NDE methods in terms of detection limit, correct size indication, penetration depth, and potential for reduction in size, weight, and power (SWaP).",
+    "source_url": "https://ntrs.nasa.gov/citations/20240006441",
+    "published": "2024-07-24",
+    "source": "NASA NTRS",
     "id": 4,
     "topic": "space",
-    "seed_name": "DRACO Nuclear Thermal Propulsion Program"
+    "seed_name": "POSITIVE Porous Lightweight Material Development"
   },
   {
-    "title": "Preliminary Findings of the Experimental Development Unit Cold Flow Test for a Generation Zero Nuclear Propulsion Engine",
-    "summary": "Nuclear thermal propulsion (NTP) technology will greatly benefit human travel to Mars by significantly shortening transit times, improving crew safety, and providing more mission flexibility than traditional chemical rockets. As part of DRACO follow-on work to develop, build, and fly a generation zero NTP engine, a full scale flight-like experimental design unit (EDU) reactor was constructed to collect sufficient on-ground performance data to characterize flow induced vibrations (FIV) of critical reactor structures/components, inform development of the engine and reactor control algorithm, and collect pressure drop and flow distribution data across the reactor. The fluid conditions for the test program were designed to achieve system responses equivalent to that of an operational engine through all phases of engine operation including reactor startup, mainstage operation, reactor shutdown, and reactor cooldown. Over 100 tests were executed, flowing either GN2 or GHe through the EDU at varying flow rates and pressures. This experiment provided early validation of flow behavior and vibration risks before nuclear testing, boosted critical subsystem TRLs, informed design iterations, and reduced future test costs. The steady-state flow parameters for the experiment were modeled in Ansys Thermal Desktop, allowing rapid tuning and experiment-informed updates to a flight-like test matrix. The EDU dynamic environment was characterized with accelerometers, strain gauges, and high-frequency pressure transducers all sampled at 20 kHz. While many narrow-band oscillations were identified, no significant FIV occurred; the reactor structural responses tend to be enveloped by typical launch vehicle ascent vibration environments (defined up to 2 kHz), although significant energy is also present at higher frequencies.",
-    "source_url": "https://ntrs.nasa.gov/citations/20250010634",
-    "published": "2026-04-27",
+    "title": "Geopolymer Lunar Concrete under Reduced-Pressure Curing and Vacuum Exposure",
+    "summary": "Geopolymer concrete has emerged as a promising material for constructing habitats, roads, landing pads, and other necessary infrastructure on the lunar surface. Proper in-situ resource utilization (ISRU) is an important aspect of any candidate lunar construction material. Geopolymer concrete is effective at ISRU, as the lunar regolith can be used in the “as found” condition and mixed with an alkaline solution, such as sodium silicate and sodium hydroxide, which could also be mostly produced in-situ. It is envisioned that any concrete material on the lunar surface would be deposited with additive manufacturing techniques and would require a temporary environmental enclosure to mitigate the harsh lunar environment during construction and curing, such as pressure and temperature. Data are needed to set a benchmark for the conditions to be achieved within the deployable environmental enclosure during printing, as well as the resultant material properties after the enclosure is removed. This novel study investigated the influence of reduced atmospheric pressures during the initial curing period on the compressive strength of geopolymer lunar concrete created with two types of lunar regolith simulant. The simulants used in the study represent the regolith for the lunar mare (OPRL2N) and lunar highlands (OPRH2N) regions. Results show a noticeable decline in strength with a reduction in pressure and visible degradation. After the deployable environmental enclosure is removed from the printed segment of infrastructure on the lunar surface, it would then be exposed to the harsh vacuum environment. To understand the importance of curing time required within the deployable enclosure before it is removed, samples were cast and cured for different lengths of time and then exposed to a vacuum chamber capable of achieving 100 mTorr. Control samples were also cast at the same time but left in a standard laboratory environment after curing. The weight change and compressive strength as a function of time in the vacuum chamber were monitored for up to 56 days. The results showed that exposure to the vacuum limits further reaction and strength gain in comparison to control samples left in the laboratory environment. This research is in strong alignment with the 2020 NASA Technology Taxonomy materials area (12.1) and the in-situ resource utilization area (7.1), as it provides necessary data on the geopolymer lunar concrete material to support safe and sustainable options for maintaining a human presence on the Moon.",
+    "source_url": "https://ntrs.nasa.gov/citations/20220013413",
+    "published": "2022-09-18",
     "source": "NASA NTRS",
     "id": 5,
-    "topic": "space",
-    "seed_name": "DRACO Nuclear Thermal Propulsion Program"
-  },
-  {
-    "title": "Particle bed reactor modeling",
-    "summary": "The topics are presented in viewgraph form and include the following: particle bed reactor (PBR) core cross section; PBR bleed cycle; fuel and moderator flow paths; PBR modeling requirements; characteristics of PBR and nuclear thermal propulsion (NTP) modeling; challenges for PBR and NTP modeling; thermal hydraulic computer codes; capabilities for PBR/reactor application; thermal/hydralic codes; limitations; physical correlations; comparison of predicted friction factor and experimental data; frit pressure drop testing; cold frit mask factor; decay heat flow rate; startup transient simulation; and philosophy of systems modeling.",
-    "source_url": "https://ntrs.nasa.gov/citations/19930017765",
-    "published": "2013-08-29",
-    "source": "NASA NTRS",
-    "id": 6,
-    "topic": "space",
-    "seed_name": "DRACO Nuclear Thermal Propulsion Program"
-  },
-  {
-    "title": "Eleventh Annual V. M. Goldschmidt Conference",
-    "summary": "This CD-ROM contains the abstracts and associated files for the Eleventh Annual V.M Goldschmidt Conference. Topics include: Organic Geochemistry; Metamorphic Processes; Igneous Processes; Stable and Radiogenic Isotopes; Planetary Geochemistry and Mineralogy; Mineralogy and Crystallography; Ore Deposits; and Aqueous Geochemistry.",
-    "source_url": "https://ntrs.nasa.gov/citations/20010052985",
-    "published": "2019-08-12",
-    "source": "NASA NTRS",
-    "id": 7,
     "topic": "space",
     "seed_name": "Lunar Concrete with Visual Indicator of Radiation Damage"
   },
   {
-    "title": "Science from the Moon: The NASA/NLSI Lunar University Network for Astrophysics Research (LUNAR)",
-    "summary": "The Moon is a unique platform for fundamental astrophysical measurements of gravitation, the Sun, and the Universe. Lacking a permanent ionosphere and, on the farside, shielded from terrestrial radio emissions, a radio telescope on the Moon will be an unparalleled heliospheric and astrophysical observatory. Crucial stages in particle acceleration near the Sun can be imaged and tracked. The evolution of the Universe before and during the formation of the first stars will be traced, yielding high precision cosmological constraints. Lunar Laser Ranging of the Earth-Moon distance provides extremely high precision constraints on General Relativity and alternative models of gravity, and also reveals details about the interior structure of the Moon. With the aim of providing additional perspective on the Moon as a scientific platform, this white paper describes key research projects in these areas of astrophysics from the Moon that are being undertaken by the NLSI-funded LUNAR consortium. The NASA Lunar Science Institute (NLSI) recently funded 7 mostly university-based teams to study science of, on, and from the Moon. The LUNAR consortium was selected by the NLSI for astrophysical research and education that focuses on the key, unique instruments that most effectively take scientific advantage of sites on the lunar surface - low frequency heliophysics and cosmology, and lunar laser ranging. We are submitting this white paper to the Planetary Sciences Decadal Survey to provide additional perspective on the value of Moon for conducting cutting-edge research in astrophysics and gravitational physics by describing our key projects for LUNAR. This program of astrophysics from the Moon complements as well as takes advantage of expected scientific infrastructure on the Moon during the next few decades.",
-    "source_url": "https://arxiv.org/abs/0909.1509v1",
-    "published": "2009-09-08",
-    "source": "arXiv",
-    "id": 8,
+    "title": "Influence of the Space Environment on Geopolymer Lunar Concrete",
+    "summary": "NASA is set to embark on the next era of human space exploration on the Artemis program. An eventual goal of the program is to maintain a human presence on the lunar surface. With such a goal comes the challenge of providing durable infrastructure that is suitable for the Moon and utilizes in-situ resources. Bringing materials form Earth poses a financial burden and increased safety concern. The composition of the lunar soil makes it advantageous to create a geopolymer concrete material. The lunar regolith can be used in the as found condition on the lunar surface and most of the mixing solution can be extracted form the regolith. It is envisioned than any concrete infrastructure would make use of additive manufacturing techniques with a temporary controlled environment enclosure to mitigate the harsh lunar conditions. Data is needed to benchmark how the material behaves once exposed to such an extreme environment so structural failures are mitigated.",
+    "source_url": "https://ntrs.nasa.gov/citations/20220006749",
+    "published": "2022-05-27",
+    "source": "NASA NTRS",
+    "id": 6,
     "topic": "space",
-    "seed_name": "Fission Surface Power Initiative"
-  },
-  {
-    "title": "On The Double And Triple-Humped Fission Barriers And Half-Lives Of Actinide Elements",
-    "summary": "The potential energy of a deformed nucleus has been determined within a Generalized Liquid Drop Model taking into account the proximity energy, the microscopic corrections and compact and necked shapes. Multiple-humped potential barriers appear. A third minimum and third maximum exist in specific exit channels where one fragment is close to a magic spherical nucleus while the other one varies from oblate to prolate shapes. The heights of the fission barriers and half-lives of actinides are in agreement with the experimental results.",
-    "source_url": "https://arxiv.org/abs/nucl-th/0602040v1",
-    "published": "2006-02-13",
-    "source": "arXiv",
-    "id": 9,
-    "topic": "space",
-    "seed_name": "Fission Surface Power Initiative"
-  },
-  {
-    "title": "Microscopic Description of Nuclear Fission: Fission Barrier Heights of Even-Even Actinides",
-    "summary": "We evaluate the performance of modern nuclear energy density functionals for predicting inner and outer fission barrier heights and energies of fission isomers of even-even actinides. For isomer energies and outer barrier heights, we find that the self-consistent theory at the HFB level is capable of providing quantitative agreement with empirical data.",
-    "source_url": "https://arxiv.org/abs/1301.7587v1",
-    "published": "2013-01-31",
-    "source": "arXiv",
-    "id": 10,
-    "topic": "space",
-    "seed_name": "Fission Surface Power Initiative"
+    "seed_name": "Lunar Concrete with Visual Indicator of Radiation Damage"
   },
   {
     "title": "A Deployable 40 kWe Lunar Fission Surface Power Concept",
@@ -105,7 +55,7 @@
     "source_url": "https://ntrs.nasa.gov/citations/20220004670",
     "published": "2022-05-12",
     "source": "NASA NTRS",
-    "id": 11,
+    "id": 7,
     "topic": "space",
     "seed_name": "Fission Surface Power Initiative"
   },
@@ -115,7 +65,7 @@
     "source_url": "https://ntrs.nasa.gov/citations/20220012395",
     "published": "2022-11-08",
     "source": "NASA NTRS",
-    "id": 12,
+    "id": 8,
     "topic": "space",
     "seed_name": "Fission Surface Power Initiative"
   },
@@ -125,19 +75,9 @@
     "source_url": "https://ntrs.nasa.gov/citations/20250000841",
     "published": "2025-05-04",
     "source": "NASA NTRS",
-    "id": 13,
+    "id": 9,
     "topic": "space",
     "seed_name": "Fission Surface Power Initiative"
-  },
-  {
-    "title": "Sessile drops in microgravity",
-    "summary": "Interfaces with a liquid are governing several phenomena. For instance, these interfaces are giving the shape of sessile droplets and rule the spread of liquids on surfaces. Here we analyze the shape of sessile axisymmetric drops and how it is depending on the gravity, obtaining results in agreement with experimental observations under conditions of microgravity.",
-    "source_url": "https://arxiv.org/abs/1304.7183v1",
-    "published": "2013-04-24",
-    "source": "arXiv",
-    "id": 14,
-    "topic": "space",
-    "seed_name": "Cryogenic Orbital Refueling and Zero Boil-Off Storage"
   },
   {
     "title": "Electrical capacitance volume sensor for microgravity mass gauging: Advancements in sensor calibration for microgravity fluid configurations and propellant management devices",
@@ -145,17 +85,7 @@
     "source_url": "https://arxiv.org/abs/2409.10344v1",
     "published": "2024-09-16",
     "source": "arXiv",
-    "id": 15,
-    "topic": "space",
-    "seed_name": "Cryogenic Orbital Refueling and Zero Boil-Off Storage"
-  },
-  {
-    "title": "Granular piston-probing in microgravity: powder compression, from densification to jamming",
-    "summary": "The macroscopic response of granular solids is determined by the microscopic fabric of force chains, which, in turn, is intimately linked to the history of the solid. To query the influence of gravity on powder flow-behavior, a granular material is subjected to compression by a piston in a closed container, on-ground and in microgravity. Results show that piston-probing densifies the packing, eventually leading to jamming of the material compressed by the piston, regardless of the gravitational environment. The onset of jamming is found to appear at lower packing fraction in microgravity ($\\varphi^{\\textrm{$μ$-g}}_J = 0.567 \\pm 0.014$) than on-ground ($\\varphi^{\\text{gnd}}_J = 0.579 \\pm 0.014 $). We interpret these findings as the manifestation of a granular fabric altered by the gravitational force field: in absence of a secondary load (due to gravitational acceleration) to stimulate reorganization in a different direction to the major compression stress, the particles' configuration becomes stable at lower density, as the particles have no external drive to promote reorganization into a denser packing. This is coupled with a change in interparticular force balance which takes place under low gravity, as cohesive interactions become predominant. We propose a combination of microscopic and continuum arguments to rationalize our results.",
-    "source_url": "https://arxiv.org/abs/2202.10792v3",
-    "published": "2022-02-22",
-    "source": "arXiv",
-    "id": 16,
+    "id": 10,
     "topic": "space",
     "seed_name": "Cryogenic Orbital Refueling and Zero Boil-Off Storage"
   },
@@ -165,7 +95,7 @@
     "source_url": "https://ntrs.nasa.gov/citations/20260008683",
     "published": "2026-12-01",
     "source": "NASA NTRS",
-    "id": 17,
+    "id": 11,
     "topic": "space",
     "seed_name": "Cryogenic Orbital Refueling and Zero Boil-Off Storage"
   },
@@ -175,7 +105,7 @@
     "source_url": "https://ntrs.nasa.gov/citations/20240001073",
     "published": "2024-03-01",
     "source": "NASA NTRS",
-    "id": 18,
+    "id": 12,
     "topic": "space",
     "seed_name": "Cryogenic Orbital Refueling and Zero Boil-Off Storage"
   },
@@ -185,68 +115,108 @@
     "source_url": "https://ntrs.nasa.gov/citations/20250010518",
     "published": "2026-02-28",
     "source": "NASA NTRS",
-    "id": 19,
+    "id": 13,
     "topic": "space",
     "seed_name": "Cryogenic Orbital Refueling and Zero Boil-Off Storage"
   },
   {
-    "title": "Science enabled by high precision inertial formation flying",
-    "summary": "The capability of maintaining two satellites in precise relative position, stable in a celestial coordinate system, would enable major advances in a number of scientific disciplines and with a variety of types of instrumentation. The common requirement is for formation flying of two spacecraft with the direction of their vector separation in inertial coordinates precisely controlled and accurately determined as a function of time. We consider here the scientific goals that could be achieved with such technology and review some of the proposals that have been made for specific missions. Types of instrumentation that will benefit from the development of this type of formation flying include 1) imaging systems, in which an optical element on one spacecraft forms a distant image recorded by a detector array on the other spacecraft, including telescopes capable of very high angular resolution; 2) systems in which the front spacecraft of a pair carries an occulting disk, allowing very high dynamic range observations of the solar corona and exoplanets; 3) interferometers, another class of instrument that aims at very high angular resolution and which, though usually requiring more than two spacecraft, demands very much the same developments.",
-    "source_url": "https://arxiv.org/abs/1311.6955v1",
-    "published": "2013-11-27",
+    "title": "Testing Spacecraft Formation Flying with Crazyflie Drones as Satellite Surrogates",
+    "summary": "As the space domain becomes increasingly congested, autonomy is proposed as one approach to enable small numbers of human ground operators to manage large constellations of satellites and tackle more complex missions such as on-orbit or in-space servicing, assembly, and manufacturing. One of the biggest challenges in developing novel spacecraft autonomy is mechanisms to test and evaluate their performance. Testing spacecraft autonomy on-orbit can be high risk and prohibitively expensive. An alternative method is to test autonomy terrestrially using satellite surrogates such as attitude test beds on air bearings or drones for translational motion visualization. Against this background, this work develops an approach to evaluate autonomous spacecraft behavior using a surrogate platform, namely a micro-quadcopter drone developed by the Bitcraze team, the Crazyflie 2.1. The Crazyflie drones are increasingly becoming ubiquitous in flight testing labs because they are affordable, open source, readily available, and include expansion decks which allow for features such as positioning systems, distance and/or motion sensors, wireless charging, and AI capabilities. In this paper, models of Crazyflie drones are used to simulate the relative motion dynamics of spacecraft under linearized Clohessy-Wiltshire dynamics in elliptical natural motion trajectories, in pre-generated docking trajectories, and via trajectories output by neural network control systems.",
+    "source_url": "https://arxiv.org/abs/2402.14750v1",
+    "published": "2024-02-22",
     "source": "arXiv",
+    "id": 14,
+    "topic": "space",
+    "seed_name": "CAESAR Center for Autonomous Space Exploration and Research"
+  },
+  {
+    "title": "Digital and Robotic Twinning for Validation of Proximity Operations and Formation Flying",
+    "summary": "Spacecraft Rendezvous, Proximity Operations (RPO), and Formation Flying (FF) rely on safety-critical guidance, navigation and control (GNC) that must satisfy stringent performance and robustness requirements. However, verifying GNC performance is challenging due to the complexity and inaccessibility of the space environment, necessitating a verification and validation (V\\&V) process that bridges simulation and real-world behavior. This paper contributes a unified, closed-loop, end-to-end digital and robotic twinning framework that enables software- and hardware-in-the-loop testing of spacecraft GNC systems. The framework is designed for modularity and flexibility, supporting interchangeable sensing modalities, control algorithms, and operational regimes. The digital twin includes an event-driven faster-than-real-time simulation environment to support rapid prototyping. The architecture is augmented with hardware-based robotic testbeds from Stanford's Space Rendezvous Laboratory (SLAB): the GNSS and Radiofrequency Autonomous Navigation Testbed for Distributed Space Systems (GRAND) to validate RF-based navigation techniques, and the Testbed for Rendezvous and Optical Navigation (TRON) and Optical Stimulator (OS) to validate vision-based methods. The test article for this work is an integrated multi-modal GNC software stack developed at SLAB. This paper introduces the hybrid twinning framework, summarizes calibration and error characterization of the robotic testbeds, and evaluates GNC performance across multiple operational modes in a full-range RPO scenario in LEO. The results demonstrate consistency between software- and hardware-in-the-loop tests with clear explainability for deviations in performance, thus validating the hybrid twinning pipeline as a reliable framework for realistic assessment and verification of GNC systems.",
+    "source_url": "https://arxiv.org/abs/2507.20034v3",
+    "published": "2025-07-26",
+    "source": "arXiv",
+    "id": 15,
+    "topic": "space",
+    "seed_name": "CAESAR Center for Autonomous Space Exploration and Research"
+  },
+  {
+    "title": "Explainable AI-Enhanced Supervisory Control for Robust Multi-Agent Robotic Systems",
+    "summary": "We present an explainable AI-enhanced supervisory control framework for multi-agent robotics that combines (i) a timed-automata supervisor for safe, auditable mode switching, (ii) robust continuous control (Lyapunov-based controller for large-angle maneuver; sliding-mode controller (SMC) with boundary layers for precision and disturbance rejection), and (iii) an explainable predictor that maps mission context to gains and expected performance (energy, error). Monte Carlo-driven optimization provides the training data, enabling transparent real-time trade-offs. We validated the approach in two contrasting domains, spacecraft formation flying and autonomous underwater vehicles (AUVs). Despite different environments (gravity/actuator bias vs. hydrodynamic drag/currents), both share uncertain six degrees of freedom (6-DOF) rigid-body dynamics, relative motion, and tight tracking needs, making them representative of general robotic systems. In the space mission, the supervisory logic selects parameters that meet mission criteria. In AUV leader-follower tests, the same SMC structure maintains a fixed offset under stochastic currents with bounded steady error. In spacecraft validation, the SMC controller achieved submillimeter alignment with 21.7% lower tracking error and 81.4% lower energy consumption compared to Proportional-Derivative PD controller baselines. At the same time, in AUV tests, SMC maintained bounded errors under stochastic currents. These results highlight both the portability and the interpretability of the approach for safety-critical, resource-constrained multi-agent robotics.",
+    "source_url": "https://arxiv.org/abs/2509.15491v1",
+    "published": "2025-09-18",
+    "source": "arXiv",
+    "id": 16,
+    "topic": "space",
+    "seed_name": "CAESAR Center for Autonomous Space Exploration and Research"
+  },
+  {
+    "title": "Physics-Informed Neural Networks for Discovering Periodic Orbits in the Gravitational Three-Body Problem",
+    "summary": "Locating periodic solutions of chaotic dynamical systems normally requires an initial guess close enough to the target orbit for numerical continuation or gradient-based search to converge. We show that Physics-Informed Neural Networks (PINNs) trained on sparse, noisy observations \\emph{without} initial conditions recover periodic orbits of the gravitational three-body problem, including orbit families absent from the training data. The method rests on a second-order ODE formulation, fixed-frequency Fourier features, percentile-based adaptive refinement, and a trainable scaling parameter, each validated on forward problems. Across two 100-seed ensembles, $23$--$25\\%$ of runs converge to families not present in the training data. We then ask what determines which family emerges. Two $χ^2$ tests give a consistent answer: changing the training data source significantly shifts the distribution of recovered families ($p < 0.001$, Cramér's $V = 0.339$), whereas switching between the two initialization distributions tested does not ($p = 0.620$, $V = 0.094$). The random seed selects which family a given run recovers; the \\emph{distribution} the weights are drawn from does not shift the aggregate frequencies, but the training data does. The evidence is empirical: we do not characterize the loss landscape analytically, and PINNs remain slower than conventional integrators on well-posed initial-value problems. What the experiments establish is that the recovered orbits are verifiable rather than merely plausible: the identified ones refine to genuine periodic solutions, a network trained on Lagrange data recovers the figure-eight choreography (Li--Liao class I.A.1, matched to seven significant digits in $T^*$), and one trained on figure-eight data recovers a Broucke--Hadjidemetriou--Hénon orbit closing to $δ_T < 10^{-9}$.",
+    "source_url": "https://arxiv.org/abs/2607.23501v1",
+    "published": "2026-07-26",
+    "source": "arXiv",
+    "id": 17,
+    "topic": "space",
+    "seed_name": "Physics-Informed Neural Networks for LEO Ephemerides"
+  },
+  {
+    "title": "Constrained Hamiltonian Systems and Physics-Informed Neural Networks: Hamilton-Dirac Neural Networks",
+    "summary": "The effectiveness of the Physics Informed Neural Networks (PINNs) for learning the dynamics of constrained Hamiltonian systems is demonstrated using the Dirac theory of constraints for regular systems with holonomic constraints and systems with non-standard Lagrangians. By utilizing Dirac brackets, we derive the Hamilton-Dirac equations and minimize their residuals, incorporating also energy conservation and the Dirac constraints, using appropriate regularization terms in the loss function. The resulting PINNs, referred to as Hamilton-Dirac Neural Networks (HDNNs), successfully learn constrained dynamics without deviating from the constraint manifold. Two examples with holonomic constraints are presented: the nonlinear pendulum in Cartesian coordinates and a two-dimensional, elliptically restricted harmonic oscillator. In both cases, HDNNs exhibit superior performance in preserving energy and constraints compared to traditional explicit solvers. To demonstrate applicability in systems with singular Lagrangians, we computed the guiding center motion in a strong magnetic field starting from the guiding center Lagrangian. The imposition of energy conservation during the neural network training proved essential for accurately determining the orbits of the guiding center. The HDNN architecture enables the learning of parametric dependencies in constrained dynamics by incorporating a problem-specific parameter as an input, in addition to the time variable. Additionally, an example of semi-supervised, data-driven learning of guiding center dynamics with parameter inference is presented.",
+    "source_url": "https://arxiv.org/abs/2401.15485v3",
+    "published": "2024-01-27",
+    "source": "arXiv",
+    "id": 18,
+    "topic": "space",
+    "seed_name": "Physics-Informed Neural Networks for LEO Ephemerides"
+  },
+  {
+    "title": "Tracking an Untracked Space Debris After an Inelastic Collision Using Physics Informed Neural Network",
+    "summary": "With the sustained rise in satellite deployment in Low Earth Orbits, the collision risk from untracked space debris is also increasing. Often small-sized space debris (below 10 cm) are hard to track using the existing state-of-the-art methods. However, knowing such space debris' trajectory is crucial to avoid future collisions. We present a Physics Informed Neural Network (PINN) - based approach for estimation of the trajectory of space debris after a collision event between active satellite and space debris. In this work, we have simulated 8565 inelastic collision events between active satellites and space debris. Using the velocities of the colliding objects before the collision, we calculate the post-collision velocities and record the observations. The state (position and velocity), coefficient of restitution, and mass estimation of un-tracked space debris after an inelastic collision event along with the tracked active satellite can be posed as an optimization problem by observing the deviation of the active satellite from the trajectory. We have applied the classical optimization method, the Lagrange multiplier approach, for solving the above optimization problem and observed that its state estimation is not satisfactory as the system is under-determined. Subsequently, we have designed Deep Neural network-based methods and Physics Informed Neural Network (PINN )based methods for solving the above optimization problem. We have compared the performance of the models using root mean square error (RMSE) and interquartile range of the predictions. It has been observed that the PINN-based methods provide a better prediction for position, velocity, mass and coefficient of restitution of the space debris compared to other methods.",
+    "source_url": "https://arxiv.org/abs/2307.09938v2",
+    "published": "2023-07-19",
+    "source": "arXiv",
+    "id": 19,
+    "topic": "space",
+    "seed_name": "Physics-Informed Neural Networks for LEO Ephemerides"
+  },
+  {
+    "title": "Towards Physics Guided Optical Flow for Tracking Atmospheric Motion",
+    "summary": "Atmospheric 3D winds in the horizontal and vertical directions are critical for improving short-range and long-range forecasting. Such advancement in forecasting directly applies to research in a number of areas including convective processes, wildfire plumes and tornado prediction. Atmospheric Motion Vectors (AMVs) provide a passively sensed approach to quantifying horizontal motion and cloud heights, which are typically sourced from geostationary sensors due to the availability of high frequency observations. Recent work has shown that estimating AMVs by tracking individual pixels with dense optical flow is a promising new direction. In this work, we use a state-of-the-art convolutional neural network for optical flow (FlowNetS) in a physics-guided deep learning framework for predicting AMVs in the horizontal direction. The approach is semi-supervised and uses physically informed wind vectors from high-resolution numerical simulations (DYAMOND) for supervised learning followed by fine-tuning though warping and reconstruction of full-disk geostationary images (GOES-16). In the vertical direction, we use labels from the CALIPSO low-earth orbit satellite to predict cloud height from 16-band geostationary images with a neural network. We present results for both tasks on held-out time periods and secondary datasets.",
+    "source_url": "https://ntrs.nasa.gov/citations/20210013917",
+    "published": "2021-08-01",
+    "source": "NASA NTRS",
     "id": 20,
     "topic": "space",
-    "seed_name": "CAESAR Center for Autonomous Space Exploration and Research"
+    "seed_name": "Physics-Informed Neural Networks for LEO Ephemerides"
   },
   {
-    "title": "Multidisciplinary Design Optimization Approach to Integrated Space Mission Planning and Spacecraft Design",
-    "summary": "Space mission planning and spacecraft design are tightly coupled and need to be considered together for optimal performance; however, this integrated optimization problem results in a large-scale Mixed-Integer Nonlinear Programming (MINLP) problem, which is challenging to solve. In response to this challenge, this paper proposes a new solution approach to this MINLP problem by iterative solving a set of coupled subproblems via the augmented Lagrangian coordination approach following the philosophy of Multi-disciplinary Design Optimization (MDO). The proposed approach leverages the unique structure of the problem that enables its decomposition into a set of coupled subproblems of different types: a Mixed-Integer Quadratic Programming (MIQP) subproblem for mission planning and one or more Nonlinear Programming (NLP) subproblem(s) for spacecraft design. Since specialized MIQP or NLP solvers can be applied to each subproblem, the proposed approach can efficiently solve the otherwise intractable integrated MINLP problem. An automatic and effective method to find an initial solution for this iterative approach is also proposed so that the optimization can be performed without the need for a user-defined initial guess. In the demonstration case study, a human lunar exploration mission sequence is optimized with a subsystem-level parametric spacecraft design model. Compared to the state-of-the-art method, the proposed formulation can obtain a better solution with a shorter computational time even without parallelization. For larger problems, the proposed solution approach can also be easily parallelizable and thus is expected to be further advantageous and scalable.",
-    "source_url": "https://arxiv.org/abs/2110.07323v2",
-    "published": "2021-10-14",
-    "source": "arXiv",
-    "id": 21,
-    "topic": "space",
-    "seed_name": "CAESAR Center for Autonomous Space Exploration and Research"
-  },
-  {
-    "title": "Flight demonstration of formation flying capabilities for future missions (NEAT Pathfinder)",
-    "summary": "PRISMA is a demonstration mission for formation-flying and on-orbit-servicing critical technologies that involves two spacecraft launched in low Earth orbit in June 2010 and still in operation. Funded by the Swedish National Space Board, PRISMA mission has been developed by OHB Sweden with important contributions from the German Aerospace Centre (DLR/GSOC), the French Space Agency (CNES), and the Technical University of Denmark (DTU). The paper focuses on the last CNES experiment achieved in September 2012 that was devoted to the preparation of future astrometry missions illustrated by the NEAT and microNEAT mission concepts. The experiment consisted in performing the type of formation maneuvers required to point the two-satellite axis to a celestial target and maintain it fixed during the observation period. Achieving inertial pointing for a LEO formation represented a new challenge given the numerous constraints from propellant usage to star tracker blinding. The paper presents the experiment objectives in relation with the NEAT/microNEAT mission concept, describes its main design features along with the guidance and control algorithms evolutions and discusses the results in terms of performances achieved during the two rehearsals",
-    "source_url": "https://arxiv.org/abs/1308.0150v1",
-    "published": "2013-08-01",
-    "source": "arXiv",
+    "title": "Space Based Solar Power",
+    "summary": "This study evaluates the potential benefits, challenges, and options for NASA to engage with growing global interest in space based solar power (SBSP). Utilizing SBSP entails in-space collection of solar energy, transmission of that energy to one or more stations on Earth, conversion to electricity, and delivery to the grid or to batteries for storage. Experts in both the aerospace and energy sectors are debating the benefits of SBSP as more organizations globally begin SBSP technology development programs. Proponents claim SBSP could deliver large amounts of electricity at competitive prices and with fewer greenhouse gas (GHG) emissions than terrestrial renewable electricity technologies while accelerating development of the space economy. Skeptics say SBSP has no clear development path and would divert billions of dollars from known terrestrial solutions while damaging the environment. While it is generally understood that SBSP is cost prohibitive and technically infeasible today, this study assesses operating SBSP systems in 2050. Part of NASA’s mission is to innovate for the benefit of humanity – it is through this lens that the Agency weighs whether and how to support SBSP development.",
+    "source_url": "https://ntrs.nasa.gov/citations/20230018600",
+    "published": "2024-01-11",
+    "source": "NASA NTRS",
     "id": 22,
     "topic": "space",
-    "seed_name": "CAESAR Center for Autonomous Space Exploration and Research"
+    "seed_name": "Earth Digital Twin and Space-Based Solar Power"
   },
   {
-    "title": "Spacecraft Autonomous Navigation for Formation Flying Earth Orbiters Using GPS",
-    "summary": "This paper extends earlier analysis for autonomous orbit determination and control of Earth orbiting spacecraft. The earlier analysis was limited to a single spacecraft with a ground track repeat requirement. This work shows that a similar technique is applicable for two spacecraft flying in formation. Tracking and orbit determination functions are performed using the Global Positioning System (GPS).",
-    "source_url": "https://ntrs.nasa.gov/citations/20210004988",
-    "published": "1996-07-29",
+    "title": "Methodology Report of Cost Benefit Analysis of Space Based Solar Power",
+    "summary": "Space-based solar power (SBSP) is the concept of gathering power in space and transmitting it wirelessly to users on Earth or elsewhere in space. SBSP has seen renewed interest from governments, businesses, and universities for reasons including persistent operations in space, achieving carbon neutrality targets, and more. Several major government agencies in Europe, Asia, and the Americas have renewed their SBSP investigations, and hundreds of millions of dollars have been donated to universities to advance the technical state of the art. Given the renewed interest, this study will identify and update some key system parameters to current performance levels. This paper presents the methodology and approach to identify the fiscal and environmental costs and benefits of SBSP when compared to other sustainable and grid-scale energy sources. From these divergent angles the models evaluate fiscal and environmental impacts, identify the state of the most sensitive parameters of the designs, and seek to provide context to leadership on the relative value of pursuing SBSP related technologies.",
+    "source_url": "https://ntrs.nasa.gov/citations/20220014049",
+    "published": "2022-09-24",
     "source": "NASA NTRS",
     "id": 23,
     "topic": "space",
-    "seed_name": "CAESAR Center for Autonomous Space Exploration and Research"
+    "seed_name": "Earth Digital Twin and Space-Based Solar Power"
   },
   {
-    "title": "Autonomous formation flying sensor for the Star Light Mission",
-    "summary": "The StarLight Mission, an element of NASA's Origins Program, was designed for first-time demonstration of two technologies: formation flying optical interferometry between spacecraft and autonomous precise formation flying of an array of spacecraft to support optical interferometry. The design overview and results of the technology effort are presented in this paper.",
-    "source_url": "https://ntrs.nasa.gov/citations/20060030109",
-    "published": "2018-06-07",
+    "title": "Space Based Solar Power Study",
+    "summary": "Space based solar power (SBSP) entails in-space collection of solar energy, transmission of that energy to one or more stations on Earth, conversion to electricity, and delivery to the grid or to batteries for storage. Experts in both the aerospace and energy sectors are debating the benefits of SBSP as more organizations globally begin SBSP technology development programs. We conducted a study to evaluate the potential benefits, challenges, and options for NASA to engage with growing global interest in SBSP. We performed a first order lifecycle study of two representative SBSP designs for 2 GW utility-scale power generation that, for the purposes of the study, are presumed to begin in 2050. We assumed baseline capabilities to develop, assemble, operate, maintain, and dispose of the SBSP systems are a mix of capabilities that are above, below, or comparable to capabilities demonstrated to date. We then compared the lifecycle cost of electricity and lifecycle GHG emission intensity of the SBSP designs to alternative terrestrial renewable electricity production technologies. Our findings indicate the SBSP designs may produce lifecycle GHG emissions per unit of electricity that are comparable to terrestrial alternatives, pending further studies of upper atmosphere responses to launch emissions. We find the SBSP designs are more expensive than terrestrial alternatives and may have lifecycle costs per unit of electricity that are 12-80 times higher. Though, we do find cost competitiveness may be achieved if a favorable combination of cost and capability improvements related to launch and manufacturing that are beyond the advancements assumed in the baseline assessment can be attained.",
+    "source_url": "https://ntrs.nasa.gov/citations/20240008752",
+    "published": "2024-08-01",
     "source": "NASA NTRS",
     "id": 24,
     "topic": "space",
-    "seed_name": "CAESAR Center for Autonomous Space Exploration and Research"
-  },
-  {
-    "title": "A centralized optimal controller for formation flying spacecraft",
-    "summary": "Formation flying spacecraft is emerging as an enabling technology for the discovery of new type of science for the emerging NASA deep space and Earth science missions.",
-    "source_url": "https://ntrs.nasa.gov/citations/20060033452",
-    "published": "2018-06-07",
-    "source": "NASA NTRS",
-    "id": 25,
-    "topic": "space",
-    "seed_name": "CAESAR Center for Autonomous Space Exploration and Research"
+    "seed_name": "Earth Digital Twin and Space-Based Solar Power"
   }
 ]

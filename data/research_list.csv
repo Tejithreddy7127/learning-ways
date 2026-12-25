@@ -1,9 +1,9 @@
-id,name,topic,search_query
-1,DRACO Nuclear Thermal Propulsion Program,space,nuclear thermal propulsion cold flow reactor
-2,POSITIVE Porous Lightweight Material Development,space,porous material foam lunar regolith simulant microgravity
-3,Lunar Concrete with Visual Indicator of Radiation Damage,space,lunar concrete fluorescence radiation damage indicator
-4,Fission Surface Power Initiative,space,fission surface power lunar reactor
-5,Cryogenic Orbital Refueling and Zero Boil-Off Storage,space,cryogenic propellant transfer zero boil-off microgravity
-6,CAESAR Center for Autonomous Space Exploration and Research,space,autonomous spacecraft formation flying
-7,Physics-Informed Neural Networks for LEO Ephemerides,space,physics-informed neural network low Earth orbit satellite trajectory prediction
-8,Earth Digital Twin and Space-Based Solar Power,space,space-based solar power orbital reflectors Earth digital twin
+id,name,topic,search_query,must_include
+1,DRACO Nuclear Thermal Propulsion Program,space,nuclear thermal propulsion cold flow reactor,nuclear thermal;thermal propulsion
+2,POSITIVE Porous Lightweight Material Development,space,regolith foam,regolith;lunar;simulant
+3,Lunar Concrete with Visual Indicator of Radiation Damage,space,lunar regolith concrete,lunar concrete;regolith concrete;lunar construction
+4,Fission Surface Power Initiative,space,fission surface power lunar reactor,fission surface power;surface power;lunar reactor
+5,Cryogenic Orbital Refueling and Zero Boil-Off Storage,space,cryogenic propellant transfer zero boil-off microgravity,propellant;boil-off;refuel
+6,CAESAR Center for Autonomous Space Exploration and Research,space,autonomous spacecraft formation flying,formation flying;autonomous spacecraft;spacecraft autonomy
+7,Physics-Informed Neural Networks for LEO Ephemerides,space,physics informed neural network orbit,orbit;ephemeris;satellite
+8,Earth Digital Twin and Space-Based Solar Power,space,space-based solar power,solar power;digital twin
