@@ -60,14 +60,14 @@
     "seed_name": "DRACO Nuclear Thermal Propulsion Program"
   },
   {
-    "title": "Sessile drops in microgravity",
-    "summary": "Interfaces with a liquid are governing several phenomena. For instance, these interfaces are giving the shape of sessile droplets and rule the spread of liquids on surfaces. Here we analyze the shape of sessile axisymmetric drops and how it is depending on the gravity, obtaining results in agreement with experimental observations under conditions of microgravity.",
-    "source_url": "https://arxiv.org/abs/1304.7183v1",
-    "published": "2013-04-24",
-    "source": "arXiv",
+    "title": "Eleventh Annual V. M. Goldschmidt Conference",
+    "summary": "This CD-ROM contains the abstracts and associated files for the Eleventh Annual V.M Goldschmidt Conference. Topics include: Organic Geochemistry; Metamorphic Processes; Igneous Processes; Stable and Radiogenic Isotopes; Planetary Geochemistry and Mineralogy; Mineralogy and Crystallography; Ore Deposits; and Aqueous Geochemistry.",
+    "source_url": "https://ntrs.nasa.gov/citations/20010052985",
+    "published": "2019-08-12",
+    "source": "NASA NTRS",
     "id": 7,
     "topic": "space",
-    "seed_name": "POSITIVE Porous Lightweight Material Development"
+    "seed_name": "Lunar Concrete with Visual Indicator of Radiation Damage"
   },
   {
     "title": "Science from the Moon: The NASA/NLSI Lunar University Network for Astrophysics Research (LUNAR)",
@@ -77,47 +77,7 @@
     "source": "arXiv",
     "id": 8,
     "topic": "space",
-    "seed_name": "POSITIVE Porous Lightweight Material Development"
-  },
-  {
-    "title": "Rheological Lunar Regolith Simulants",
-    "summary": "Regolith simulants are essential for space research and technology development. Yet, their physical properties often differ from those of true planetary soil, particularly when compared to regolith properties in-situ, that experience notably reduced gravity. We focus on lunar regolith simulants and explore various techniques to modify existing simulants to replicate the mechanical/rheological behavior of Moon regolith in true lunar conditions. Our results are validated against data from in-situ tests conducted during the Luna and Apollo missions, enabling a direct comparison of physical properties of our enhanced simulants to true Lunar regolith, on the Moon. Analyzed in the Mohr-Coulomb model framework, the friction angle of most simulants is generally close to that of true regolith, but the measured cohesion is often higher on the Moon, notably due to the reduced gravity environment. We propose a method to increase the cohesion of an existing simulant and assess the mechanical behavior of our rheological regolith simulant using a standardized geotechnical, shear test. The experimental results are then directly compared to in-situ data, providing a quantitative basis for evaluating the fidelity of the enhanced simulants.",
-    "source_url": "https://arxiv.org/abs/2510.23680v1",
-    "published": "2025-10-27",
-    "source": "arXiv",
-    "id": 9,
-    "topic": "space",
-    "seed_name": "POSITIVE Porous Lightweight Material Development"
-  },
-  {
-    "title": "Moon's Radiation Environment and Expected Performance of Solar Cells during Future Lunar Missions",
-    "summary": "Several lunar missions are planned ahead and there is an increasing demand for efficient photovoltaic power generation in the moon. The knowledge of solar cell operation in the lunar surface obtained during early seventies need to be updated considering current views on solar variability and emerging space solar cell technologies. In this paper some aspects of the solar cell performance expected under variable lunar radiation environment during future space missions to moon are addressed. We have calculated relative power expected from different types of solar cells under extreme solar proton irradiation conditions and high lunar daytime temperature. It is also estimated that 2-3 % of annual solar cell degradation is most probable during the future lunar missions. We have also discussed photovoltaic power generation in long term lunar bases emphasizing technological needs such as sunlight concentration, solar cell cooling and magnetic shielding of radiation for improving the efficiency of solar cells in the lunar environment.",
-    "source_url": "https://arxiv.org/abs/1012.0717v1",
-    "published": "2010-12-03",
-    "source": "arXiv",
-    "id": 11,
-    "topic": "space",
-    "seed_name": "Lunar Concrete with Visual Indicator of Radiation Damage"
-  },
-  {
-    "title": "Radiation damage to the Hubble Space Telescope has been several years out of phase with the Solar cycle",
-    "summary": "As well as obtaining beautiful images of the Universe, the Hubble Space Telescope's CCD detectors are sensitive radiation dosimeters that have been monitored in Low Earth Orbit for more than 24 years. The rate of radiation damage they received has varied over each Solar cycle, but several years out of phase with the appearance of sunspots or coronal mass ejections. We investigate functional forms that successfully fit the time series of damage to telescopes elsewhere in the Solar system. We obtain remarkably accurate fits to Hubble data but with physically absurd parameter values. During image post-processing, such fits can be used empirically, to correct more than 99.5% of the radiation damage's effect on image quality. However, fits to the time series with physically reasonable parameters produce worse performance. Our results highlight the diversity of radiation environments in different parts of our Solar system, and the complexity of Low Earth Orbit in particular. Our results also motivate continued monitoring of radiation damage to currently operational spacecraft, to more reliably predict the rate of degradation in (and useful lifespan of) future missions.",
-    "source_url": "https://arxiv.org/abs/2608.18214v1",
-    "published": "2026-08-18",
-    "source": "arXiv",
-    "id": 12,
-    "topic": "space",
-    "seed_name": "Lunar Concrete with Visual Indicator of Radiation Damage"
-  },
-  {
-    "title": "Eleventh Annual V. M. Goldschmidt Conference",
-    "summary": "This CD-ROM contains the abstracts and associated files for the Eleventh Annual V.M Goldschmidt Conference. Topics include: Organic Geochemistry; Metamorphic Processes; Igneous Processes; Stable and Radiogenic Isotopes; Planetary Geochemistry and Mineralogy; Mineralogy and Crystallography; Ore Deposits; and Aqueous Geochemistry.",
-    "source_url": "https://ntrs.nasa.gov/citations/20010052985",
-    "published": "2019-08-12",
-    "source": "NASA NTRS",
-    "id": 13,
-    "topic": "space",
-    "seed_name": "Lunar Concrete with Visual Indicator of Radiation Damage"
+    "seed_name": "Fission Surface Power Initiative"
   },
   {
     "title": "On The Double And Triple-Humped Fission Barriers And Half-Lives Of Actinide Elements",
@@ -125,7 +85,7 @@
     "source_url": "https://arxiv.org/abs/nucl-th/0602040v1",
     "published": "2006-02-13",
     "source": "arXiv",
-    "id": 15,
+    "id": 9,
     "topic": "space",
     "seed_name": "Fission Surface Power Initiative"
   },
@@ -135,7 +95,7 @@
     "source_url": "https://arxiv.org/abs/1301.7587v1",
     "published": "2013-01-31",
     "source": "arXiv",
-    "id": 16,
+    "id": 10,
     "topic": "space",
     "seed_name": "Fission Surface Power Initiative"
   },
@@ -145,7 +105,7 @@
     "source_url": "https://ntrs.nasa.gov/citations/20220004670",
     "published": "2022-05-12",
     "source": "NASA NTRS",
-    "id": 17,
+    "id": 11,
     "topic": "space",
     "seed_name": "Fission Surface Power Initiative"
   },
@@ -155,7 +115,7 @@
     "source_url": "https://ntrs.nasa.gov/citations/20220012395",
     "published": "2022-11-08",
     "source": "NASA NTRS",
-    "id": 18,
+    "id": 12,
     "topic": "space",
     "seed_name": "Fission Surface Power Initiative"
   },
@@ -165,9 +125,19 @@
     "source_url": "https://ntrs.nasa.gov/citations/20250000841",
     "published": "2025-05-04",
     "source": "NASA NTRS",
-    "id": 19,
+    "id": 13,
     "topic": "space",
     "seed_name": "Fission Surface Power Initiative"
+  },
+  {
+    "title": "Sessile drops in microgravity",
+    "summary": "Interfaces with a liquid are governing several phenomena. For instance, these interfaces are giving the shape of sessile droplets and rule the spread of liquids on surfaces. Here we analyze the shape of sessile axisymmetric drops and how it is depending on the gravity, obtaining results in agreement with experimental observations under conditions of microgravity.",
+    "source_url": "https://arxiv.org/abs/1304.7183v1",
+    "published": "2013-04-24",
+    "source": "arXiv",
+    "id": 14,
+    "topic": "space",
+    "seed_name": "Cryogenic Orbital Refueling and Zero Boil-Off Storage"
   },
   {
     "title": "Electrical capacitance volume sensor for microgravity mass gauging: Advancements in sensor calibration for microgravity fluid configurations and propellant management devices",
@@ -175,7 +145,7 @@
     "source_url": "https://arxiv.org/abs/2409.10344v1",
     "published": "2024-09-16",
     "source": "arXiv",
-    "id": 21,
+    "id": 15,
     "topic": "space",
     "seed_name": "Cryogenic Orbital Refueling and Zero Boil-Off Storage"
   },
@@ -185,7 +155,7 @@
     "source_url": "https://arxiv.org/abs/2202.10792v3",
     "published": "2022-02-22",
     "source": "arXiv",
-    "id": 22,
+    "id": 16,
     "topic": "space",
     "seed_name": "Cryogenic Orbital Refueling and Zero Boil-Off Storage"
   },
@@ -195,7 +165,7 @@
     "source_url": "https://ntrs.nasa.gov/citations/20260008683",
     "published": "2026-12-01",
     "source": "NASA NTRS",
-    "id": 23,
+    "id": 17,
     "topic": "space",
     "seed_name": "Cryogenic Orbital Refueling and Zero Boil-Off Storage"
   },
@@ -205,7 +175,7 @@
     "source_url": "https://ntrs.nasa.gov/citations/20240001073",
     "published": "2024-03-01",
     "source": "NASA NTRS",
-    "id": 24,
+    "id": 18,
     "topic": "space",
     "seed_name": "Cryogenic Orbital Refueling and Zero Boil-Off Storage"
   },
@@ -215,7 +185,7 @@
     "source_url": "https://ntrs.nasa.gov/citations/20250010518",
     "published": "2026-02-28",
     "source": "NASA NTRS",
-    "id": 25,
+    "id": 19,
     "topic": "space",
     "seed_name": "Cryogenic Orbital Refueling and Zero Boil-Off Storage"
   },
@@ -225,7 +195,7 @@
     "source_url": "https://arxiv.org/abs/1311.6955v1",
     "published": "2013-11-27",
     "source": "arXiv",
-    "id": 26,
+    "id": 20,
     "topic": "space",
     "seed_name": "CAESAR Center for Autonomous Space Exploration and Research"
   },
@@ -235,7 +205,7 @@
     "source_url": "https://arxiv.org/abs/2110.07323v2",
     "published": "2021-10-14",
     "source": "arXiv",
-    "id": 27,
+    "id": 21,
     "topic": "space",
     "seed_name": "CAESAR Center for Autonomous Space Exploration and Research"
   },
@@ -245,7 +215,7 @@
     "source_url": "https://arxiv.org/abs/1308.0150v1",
     "published": "2013-08-01",
     "source": "arXiv",
-    "id": 28,
+    "id": 22,
     "topic": "space",
     "seed_name": "CAESAR Center for Autonomous Space Exploration and Research"
   },
@@ -255,7 +225,7 @@
     "source_url": "https://ntrs.nasa.gov/citations/20210004988",
     "published": "1996-07-29",
     "source": "NASA NTRS",
-    "id": 29,
+    "id": 23,
     "topic": "space",
     "seed_name": "CAESAR Center for Autonomous Space Exploration and Research"
   },
@@ -265,7 +235,7 @@
     "source_url": "https://ntrs.nasa.gov/citations/20060030109",
     "published": "2018-06-07",
     "source": "NASA NTRS",
-    "id": 30,
+    "id": 24,
     "topic": "space",
     "seed_name": "CAESAR Center for Autonomous Space Exploration and Research"
   },
@@ -275,68 +245,8 @@
     "source_url": "https://ntrs.nasa.gov/citations/20060033452",
     "published": "2018-06-07",
     "source": "NASA NTRS",
-    "id": 31,
+    "id": 25,
     "topic": "space",
     "seed_name": "CAESAR Center for Autonomous Space Exploration and Research"
-  },
-  {
-    "title": "Physics-Informed Neural Network for the Transient Diffusivity Equation in Reservoir Engineering",
-    "summary": "Physics-Informed machine learning models have recently emerged with some interesting and unique features that can be applied to reservoir engineering. In particular, physics-informed neural networks (PINN) leverage the fact that neural networks are a type of universal function approximators that can embed the knowledge of any physical laws that govern a given data-set in the learning process, and can be described by partial differential equations. The transient diffusivity equation is a fundamental equation in reservoir engineering and the general solution to this equation forms the basis for Pressure Transient Analysis (PTA). The diffusivity equation is derived by combining three physical principles, the continuity equation, Darcy's equation, and the equation of state for a slightly compressible liquid. Obtaining general solutions to this equation is imperative to understand flow regimes in porous media. Analytical solutions of the transient diffusivity equation are usually hard to obtain due to the stiff nature of the equation caused by the steep gradients of the pressure near the well. In this work we apply physics-informed neural networks to the one and two dimensional diffusivity equation and demonstrate that decomposing the space domain into very few subdomains can overcome the stiffness problem of the equation. Additionally, we demonstrate that the inverse capabilities of PINNs can estimate missing physics such as permeability and distance from sealing boundary similar to buildup tests without shutting in the well.",
-    "source_url": "https://arxiv.org/abs/2309.17345v3",
-    "published": "2023-09-29",
-    "source": "arXiv",
-    "id": 32,
-    "topic": "space",
-    "seed_name": "Physics-Informed Neural Networks for LEO Ephemerides"
-  },
-  {
-    "title": "Lecture notes on Physics Informed Neural Networks, Neural Operators, and their applications",
-    "summary": "This is the set of lecture notes for the PhD course \\href{https://www.unibz.it/en/faculties/engineering/phd-computer-science/study-course-offering/2025/36967}{\\textit{Physics Informed Neural Network}, held at the University of Bozen/Bolzano} in the academic year 2025/2026. The goal of the course was to introduce the concept of Physics Informed Deep Neural Networks (PINN) and Neural Operators (NOs), discuss their implementation from scratch in PyTorch and using advanced ad-hoc developed open-source libraries such as NVIDia PhysicsNeMo to address real-world problems in various fields (engineering, physics, petroleum reservoir). We discuss recent topics such as Mixture-of-Models, Fourier Neural Operators, Physics-Informed Kolmogorov-Arnold Networks (PIKANs) and Fourier Neural Operators.",
-    "source_url": "https://arxiv.org/abs/2609.17638v1",
-    "published": "2026-09-15",
-    "source": "arXiv",
-    "id": 33,
-    "topic": "space",
-    "seed_name": "Physics-Informed Neural Networks for LEO Ephemerides"
-  },
-  {
-    "title": "Edge Computing in Low-Earth Orbit -- What Could Possibly Go Wrong?",
-    "summary": "Large low-Earth orbit (LEO) satellite networks are being built to provide low-latency broadband Internet access to a global subscriber base. In addition to network transmissions, researchers have proposed embedding compute resources in satellites to support LEO edge computing. To make software systems ready for the LEO edge, they need to be adapted for its unique execution environment, e.g., to support handovers in face of satellite mobility. So far, research around LEO edge software systems has focused on the predictable behavior of satellite networks, such as orbital movements. Additionally, we must also consider failure patterns, e.g., effects of radiation on compute hardware in space. In this paper, we present a taxonomy of failures that may occur in LEO edge computing and how they could affect software systems. From there, we derive considerations for LEO edge software systems and lay out avenues for future work.",
-    "source_url": "https://arxiv.org/abs/2302.08952v2",
-    "published": "2023-02-17",
-    "source": "arXiv",
-    "id": 34,
-    "topic": "space",
-    "seed_name": "Physics-Informed Neural Networks for LEO Ephemerides"
-  },
-  {
-    "title": "Digital Twin as a Service (DTaaS): A Platform for Digital Twin Developers and Users",
-    "summary": "Establishing digital twins is a non-trivial endeavour especially when users face significant challenges in creating them from scratch. Ready availability of reusable models, data and tool assets, can help with creation and use of digital twins. A number of digital twin frameworks exist to facilitate creation and use of digital twins. In this paper we propose a digital twin framework to author digital twin assets, create digital twins from reusable assets and make the digital twins available as a service to other users. The proposed framework automates the management of reusable assets, storage, provision of compute infrastructure, communication and monitoring tasks. The users operate at the level of digital twins and delegate rest of the work to the digital twin as a service framework.",
-    "source_url": "https://arxiv.org/abs/2305.07244v2",
-    "published": "2023-05-12",
-    "source": "arXiv",
-    "id": 35,
-    "topic": "space",
-    "seed_name": "Earth Digital Twin and Space-Based Solar Power"
-  },
-  {
-    "title": "SEP environment in the inner heliosphere from Solar Orbiter and Parker Solar Probe",
-    "summary": "The Sun drives a supersonic wind which inflates a giant plasma bubble in our very local interstellar neighborhood, the heliosphere. It is bathed in an extremely variable background of energetic ions and electrons which originate from a number of sources. Solar energetic particles (SEPs) are accelerated in the vicinity of the Sun, whereas shocks driven by solar disturbances are observed to accelerate energetic storm particles (ESPs). Moreover, a dilute population with a distinct composition forms the anomalous cosmic rays (ACRs) which are of a mixed interstellar-heliospheric origin. Particles are also accelerated at planetary bow shocks. We will present recent observations of energetic particles by Solar Orbiter and Parker Solar Probe, as well as other spacecraft that allow us to study the acceleration and transport of energetic particles at multiple locations in the inner heliosphere.",
-    "source_url": "https://arxiv.org/abs/2408.02330v1",
-    "published": "2024-08-05",
-    "source": "arXiv",
-    "id": 36,
-    "topic": "space",
-    "seed_name": "Earth Digital Twin and Space-Based Solar Power"
-  },
-  {
-    "title": "Digital Twin As A Cost Reduction Method",
-    "summary": "Many fields have been affected by the introduction of concepts such as sensors, industry 4.0, internet of things, machine learning and artificial intelligence in recent years. As a result of the interaction of cyber physical systems with these concepts, digital twin model has emerged. The concept of digital twin has been used in many areas with its emergence. The use of this model has made significant gains, especially in decision making processes. The gains in decision making processes contribute to every field and cause changes in terms of cost. In this study, the historical development of the concept of digital twin has been mentioned and general information about the usage areas of digital twin has been given. In the light of this information, the cost effect of the digital twin model, therefore its appearance from the cost accounting window and its use as a cost reduction method were evaluated. This study was carried out in order to shed light on the studies with the insufficient resources in the Turkish literature and the cost accounting perspective.",
-    "source_url": "https://arxiv.org/abs/2107.14109v1",
-    "published": "2021-07-10",
-    "source": "arXiv",
-    "id": 37,
-    "topic": "space",
-    "seed_name": "Earth Digital Twin and Space-Based Solar Power"
   }
 ]
