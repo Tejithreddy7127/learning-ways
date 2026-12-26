@@ -1,0 +1,18 @@
+# Papers that collect_data.py must always skip. One link per line.
+# Text after the link and lines starting with # are ignored.
+
+# near-duplicate of "A Deployable 40 kWe Lunar Fission Surface Power Concept"
+https://ntrs.nasa.gov/citations/20220012395   # 40kW FSPS Deployability
+
+# abstract has no findings, only motivation
+https://ntrs.nasa.gov/citations/20220006749   # Influence of the Space Environment on Geopolymer Lunar Concrete
+
+# course lecture overview, not a research result
+https://ntrs.nasa.gov/citations/20240001073   # Cryogenic Propellant Tank Self-Pressurization (AIAA lecture)
+
+# off-topic for the LEO orbit topic
+https://arxiv.org/abs/2401.15485              # Hamilton-Dirac Neural Networks
+https://ntrs.nasa.gov/citations/20210013917   # Physics Guided Optical Flow (atmospheric winds)
+
+# optional: about inspecting concrete for voids, only loosely tied to its topic
+# https://ntrs.nasa.gov/citations/20240006441

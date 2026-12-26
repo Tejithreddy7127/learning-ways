@@ -1,0 +1,183 @@
+{
+  "https://ntrs.nasa.gov/citations/20260003332": {
+    "article_id": 1,
+    "title": "Preliminary Findings of the Experimental Development Unit Cold Flow Test for a Generation Zero Nuclear Propulsion Engine",
+    "source_url": "https://ntrs.nasa.gov/citations/20260003332",
+    "topic": "space",
+    "seed_name": "DRACO Nuclear Thermal Propulsion Program",
+    "valid": true,
+    "problems": [],
+    "warnings": [],
+    "breakdown": {
+      "one_line_summary": "Researchers performed cold flow tests on a full-scale nuclear thermal propulsion test reactor to characterize flow behavior and vibration risks.",
+      "problem": "Developing a generation zero nuclear thermal propulsion engine requires gathering on-ground performance data to characterize flow induced vibrations, inform control algorithms, and measure pressure drop and flow distribution across the reactor.",
+      "method": "A full-scale flight-like experimental design unit reactor was built and tested through over 100 runs using gaseous nitrogen or gaseous helium across varying flow rates and pressures, with dynamic responses recorded by sensors at 20 kHz and steady-state parameters modeled computationally.",
+      "key_result": "No significant flow induced vibrations occurred, and structural responses of the reactor tend to be enveloped by typical launch vehicle ascent vibration environments up to 2 kHz, although significant energy is present at higher frequencies.",
+      "why_it_matters": "Nuclear thermal propulsion technology will greatly benefit human travel to Mars by shortening transit times, improving crew safety, and increasing mission flexibility, while these tests validated flow behavior, boosted subsystem readiness levels, informed design iterations, and reduced future testing costs.",
+      "key_terms": [
+        {
+          "term": "Nuclear thermal propulsion (NTP)",
+          "meaning": "An engine technology designed to improve space mission flexibility, crew safety, and transit times for human travel to Mars."
+        },
+        {
+          "term": "Flow induced vibrations (FIV)",
+          "meaning": "Vibrations in reactor structures caused by the movement of fluid through the system."
+        },
+        {
+          "term": "Experimental design unit (EDU)",
+          "meaning": "A full-scale, flight-like test model used to collect on-ground performance data."
+        }
+      ],
+      "key_numbers": [
+        "Over 100 tests were executed during the experimental program.",
+        "Dynamic environment sensors were sampled at a frequency of 20 kHz.",
+        "Typical launch vehicle ascent vibration environments are defined up to 2 kHz."
+      ]
+    }
+  },
+  "https://ntrs.nasa.gov/citations/20240006441": {
+    "article_id": 4,
+    "title": "Material Inspectability Assessment Related to Lunar Construction Technology Development",
+    "source_url": "https://ntrs.nasa.gov/citations/20240006441",
+    "topic": "space",
+    "seed_name": "POSITIVE Porous Lightweight Material Development",
+    "valid": true,
+    "problems": [],
+    "warnings": [],
+    "breakdown": {
+      "one_line_summary": "Researchers compared different nondestructive evaluation methods to detect void defects in cementitious lunar construction materials.",
+      "problem": "Ensuring the structural integrity of lunar structures built from lunar regolith-based construction materials and finding optimal methods for that task.",
+      "method": "Compared the detectability of simulated void defects (foam spheres introduced during fabrication) and smaller, unintended void defects in a cementitious-based lunar construction material using different nondestructive evaluation (NDE) methods, especially those with potential for space qualification.",
+      "key_result": "The findings highlight trade-offs among the evaluated NDE methods regarding detection limits, correct size indication, penetration depth, and potential to reduce size, weight, and power (SWaP).",
+      "why_it_matters": "Ensuring structural integrity and employing optimal methods is crucial for building lunar structures on the Moon using lunar regolith-based construction materials.",
+      "key_terms": [
+        {
+          "term": "lunar regolith",
+          "meaning": "Moon soil or material used as a base for lunar construction"
+        },
+        {
+          "term": "nondestructive evaluation (NDE)",
+          "meaning": "testing methods used to examine materials for defects without causing damage"
+        },
+        {
+          "term": "void defects",
+          "meaning": "empty spaces or pockets inside a material"
+        },
+        {
+          "term": "SWaP",
+          "meaning": "size, weight, and power considerations for instruments"
+        }
+      ],
+      "key_numbers": []
+    }
+  },
+  "https://arxiv.org/abs/2510.23680v1": {
+    "article_id": 3,
+    "title": "Rheological Lunar Regolith Simulants",
+    "source_url": "https://arxiv.org/abs/2510.23680v1",
+    "topic": "space",
+    "seed_name": "POSITIVE Porous Lightweight Material Development",
+    "valid": true,
+    "problems": [],
+    "warnings": [],
+    "breakdown": {
+      "one_line_summary": "Researchers developed a method to modify lunar regolith simulants so their physical and mechanical properties better match real Moon soil in reduced gravity.",
+      "problem": "The physical properties of regolith simulants often differ from true planetary soil, especially compared to in-situ regolith under reduced gravity, where measured cohesion is often higher.",
+      "method": "The researchers explored techniques to increase the cohesion of existing simulants, evaluated their mechanical behavior using standardized geotechnical shear tests, and validated the results using the Mohr-Coulomb model framework against in-situ data from Luna and Apollo missions.",
+      "key_result": "The friction angle of most simulants is generally close to true regolith, but cohesion is often higher on the Moon due to reduced gravity, and the proposed cohesion-enhancement method provides a quantitative basis for evaluating simulant fidelity.",
+      "why_it_matters": "Regolith simulants are essential for space research and technology development.",
+      "key_terms": [
+        {
+          "term": "Regolith simulants",
+          "meaning": "Materials created to replicate the physical properties of true planetary soil."
+        },
+        {
+          "term": "In-situ tests",
+          "meaning": "Testing conducted directly on location, such as on the Moon during Apollo and Luna missions."
+        },
+        {
+          "term": "Cohesion",
+          "meaning": "A mechanical property reflecting how soil holds together, which is often higher in real Moon regolith due to reduced gravity."
+        },
+        {
+          "term": "Friction angle",
+          "meaning": "A soil property analyzed in the Mohr-Coulomb framework that is generally close between most simulants and true lunar soil."
+        }
+      ],
+      "key_numbers": []
+    }
+  },
+  "https://ntrs.nasa.gov/citations/20220013413": {
+    "article_id": 5,
+    "title": "Geopolymer Lunar Concrete under Reduced-Pressure Curing and Vacuum Exposure",
+    "source_url": "https://ntrs.nasa.gov/citations/20220013413",
+    "topic": "space",
+    "seed_name": "Lunar Concrete with Visual Indicator of Radiation Damage",
+    "valid": true,
+    "problems": [],
+    "warnings": [],
+    "breakdown": {
+      "one_line_summary": "Researchers tested how reduced pressure during curing and vacuum exposure affect the strength of geopolymer concrete made from lunar regolith simulants.",
+      "problem": "Data are needed to set benchmark conditions for temporary environmental enclosures during lunar printing and to determine the resulting material properties of geopolymer lunar concrete after the enclosure is removed.",
+      "method": "Researchers created geopolymer lunar concrete using two regolith simulants, tested the effect of reduced atmospheric pressure during initial curing, and placed samples cured for different durations into a 100 mTorr vacuum chamber for up to 56 days to monitor weight change and compressive strength alongside laboratory control samples.",
+      "key_result": "Lower pressure during initial curing led to a noticeable decline in compressive strength and visible degradation, while exposure to a vacuum environment limits further reaction and strength gain compared to control samples left in a standard laboratory environment.",
+      "why_it_matters": "This research provides necessary data on geopolymer lunar concrete material to support safe and sustainable options for maintaining a human presence on the Moon.",
+      "key_terms": [
+        {
+          "term": "Geopolymer concrete",
+          "meaning": "A material for building infrastructure that can be made on the Moon by mixing local regolith with an alkaline solution."
+        },
+        {
+          "term": "In-situ resource utilization (ISRU)",
+          "meaning": "The practice of using materials found directly at a mission site, such as using lunar soil as it is found."
+        },
+        {
+          "term": "Deployable environmental enclosure",
+          "meaning": "A temporary structure used to shield construction materials from harsh lunar pressures and temperatures during printing and curing."
+        }
+      ],
+      "key_numbers": [
+        "The vacuum chamber was capable of achieving a pressure of 100 mTorr.",
+        "Samples were monitored in the vacuum chamber for up to 56 days."
+      ]
+    }
+  },
+  "https://ntrs.nasa.gov/citations/20220004670": {
+    "article_id": 7,
+    "title": "A Deployable 40 kWe Lunar Fission Surface Power Concept",
+    "source_url": "https://ntrs.nasa.gov/citations/20220004670",
+    "topic": "space",
+    "seed_name": "Fission Surface Power Initiative",
+    "valid": true,
+    "problems": [],
+    "warnings": [
+      "numbers not found in the abstract: ['1']"
+    ],
+    "breakdown": {
+      "one_line_summary": "Researchers evaluated concepts for 10 kWe and 40 kWe lunar fission surface power systems deployed using a repurposed rover chassis.",
+      "problem": "Future lunar users, including crew infrastructure, science, and in-situ resource utilization, will imperatively require continuous power at the kilowatt level.",
+      "method": "The Compass Team evaluated 10 kWe and 40 kWe concepts assuming planned lander and rover capabilities, using a repurposed crew pressurized rover chassis to deploy reactor power components.",
+      "key_result": "The rover chassis could place a fission surface power system at least one kilometer from users, but while the 10 kWe system fits into a single unit, the 40 kWe system requires multiple trips.",
+      "why_it_matters": "Continuous power at the kilowatt level will be imperative for future lunar users, including crew infrastructure, future science, and in-situ resource utilization.",
+      "key_terms": [
+        {
+          "term": "fission surface power system (FSPS)",
+          "meaning": "A system designed to generate electricity on the lunar surface using nuclear fission."
+        },
+        {
+          "term": "in-situ resource utilization (ISRU)",
+          "meaning": "Using materials and resources found directly on the lunar surface."
+        },
+        {
+          "term": "HALEU",
+          "meaning": "High-assay low-enriched uranium, a material used to fuel the reactor."
+        }
+      ],
+      "key_numbers": [
+        "The studied concepts provided power levels of 10 kWe and 40 kWe.",
+        "The power system can be placed at a distance of at least 1 km from users.",
+        "Power conversion and transmission are designed to operate at ±2800 VDC."
+      ]
+    }
+  }
+}

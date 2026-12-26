@@ -32,6 +32,7 @@ DATA = Path("data")
 CSV_FILE = DATA / "research_list.csv"
 OUT_FILE = DATA / "articles.json"
 MISSING_FILE = DATA / "not_found.txt"
+EXCLUDE_FILE = DATA / "exclude.txt"   # links of papers you never want (one per line)
 
 HEADERS = {"User-Agent": "LearningWays-student-project/1.0"}
 
@@ -154,6 +155,23 @@ def parse_keywords(cell):
     return [k.strip().lower() for k in (cell or "").split(";") if k.strip()]
 
 
+def url_key(url):
+    """Normalise a link so arXiv version suffixes (v1, v2) do not matter."""
+    return re.sub(r"v\d+$", "", url.strip().rstrip("/"))
+
+
+def load_excludes():
+    """Read data/exclude.txt: one link per line, '#' lines are comments."""
+    if not EXCLUDE_FILE.exists():
+        return set()
+    keys = set()
+    for line in EXCLUDE_FILE.read_text(encoding="utf-8").splitlines():
+        line = line.strip()
+        if line and not line.startswith("#"):
+            keys.add(url_key(line.split()[0]))
+    return keys
+
+
 # ---------- main ----------
 
 def main():
@@ -191,8 +209,13 @@ def main():
             next_id += 1
 
     # remove duplicates by link and by title
+    excluded = load_excludes()
+    skipped = 0
     seen_links, seen_titles, unique = set(), set(), []
     for a in articles:
+        if url_key(a["source_url"]) in excluded:
+            skipped += 1
+            continue
         tk = title_key(a["title"])
         if a["source_url"] in seen_links or tk in seen_titles:
             continue
@@ -203,6 +226,8 @@ def main():
     OUT_FILE.write_text(json.dumps(unique, indent=2, ensure_ascii=False), encoding="utf-8")
     MISSING_FILE.write_text("\n".join(missing), encoding="utf-8")
     print(f"\nDone: {len(unique)} papers saved to {OUT_FILE}")
+    if skipped:
+        print(f"{skipped} paper(s) skipped because they are in {EXCLUDE_FILE}")
     if missing:
         print(f"{len(missing)} topic(s) need better search words, see {MISSING_FILE}")
 

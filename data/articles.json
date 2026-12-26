@@ -40,32 +40,12 @@
     "seed_name": "Lunar Concrete with Visual Indicator of Radiation Damage"
   },
   {
-    "title": "Influence of the Space Environment on Geopolymer Lunar Concrete",
-    "summary": "NASA is set to embark on the next era of human space exploration on the Artemis program. An eventual goal of the program is to maintain a human presence on the lunar surface. With such a goal comes the challenge of providing durable infrastructure that is suitable for the Moon and utilizes in-situ resources. Bringing materials form Earth poses a financial burden and increased safety concern. The composition of the lunar soil makes it advantageous to create a geopolymer concrete material. The lunar regolith can be used in the as found condition on the lunar surface and most of the mixing solution can be extracted form the regolith. It is envisioned than any concrete infrastructure would make use of additive manufacturing techniques with a temporary controlled environment enclosure to mitigate the harsh lunar conditions. Data is needed to benchmark how the material behaves once exposed to such an extreme environment so structural failures are mitigated.",
-    "source_url": "https://ntrs.nasa.gov/citations/20220006749",
-    "published": "2022-05-27",
-    "source": "NASA NTRS",
-    "id": 6,
-    "topic": "space",
-    "seed_name": "Lunar Concrete with Visual Indicator of Radiation Damage"
-  },
-  {
     "title": "A Deployable 40 kWe Lunar Fission Surface Power Concept",
     "summary": "Continuous power at the kilowatt level will be imperative for future lunar users including crew infrastructure, future science, and in-situ resource utilization (ISRU). The Compass Team explored both 10 kWe and 40 kWe concepts, assuming planned lander and rover capabilities. Both concepts found that a crew pressurized rover chassis, repurposed for deploying reactor power components, could place a fission surface power system (FSPS) at least one km from users. While the 10 kWe fission power system (FPS) could be deployed as a single unit, the 40 kWe system was too large and had to be deployed in multiple trips with the same rover. Key technologies and design approaches included a high-assay low-enriched uranium (HALEU), yttrium hydride (YH) moderated heat pipe reactor, Stirling convertors, deployable radiators based on International Space Station (ISS) designs, and power conversion/transmission at ±2800 VDC for a one km remote distance.",
     "source_url": "https://ntrs.nasa.gov/citations/20220004670",
     "published": "2022-05-12",
     "source": "NASA NTRS",
     "id": 7,
-    "topic": "space",
-    "seed_name": "Fission Surface Power Initiative"
-  },
-  {
-    "title": "40kW Fission Surface Power System (FSPS) Deployability",
-    "summary": "Continuous power at the kilowatt level will be imperative for future lunar users including crew infrastructure, future science, and in-situ resource utilization (ISRU). The Compass Team explored both 10 kilowatt electric (kWe) and 40 kWe concepts, assuming planned lander and rover capabilities. Both concepts found that a crew pressurized rover chassis, repurposed for deploying reactor power components, could place a fission surface power system (FSPS) at least one kilometer from users. While the 10 kWe fission power system (FPS) could be deployed as a single unit, the 40 kWe system was too large and had to be deployed in multiple trips with the same rover. Key technologies and design approaches included a high-assay low-enriched uranium (HALEU), yttrium hydride (YH) moderated heat pipe reactor, Stirling convertors, deployable radiators based on International Space Station (ISS) designs, and power conversion/transmission at ±2800 volts of direct current (VDC).",
-    "source_url": "https://ntrs.nasa.gov/citations/20220012395",
-    "published": "2022-11-08",
-    "source": "NASA NTRS",
-    "id": 8,
     "topic": "space",
     "seed_name": "Fission Surface Power Initiative"
   },
@@ -96,16 +76,6 @@
     "published": "2026-12-01",
     "source": "NASA NTRS",
     "id": 11,
-    "topic": "space",
-    "seed_name": "Cryogenic Orbital Refueling and Zero Boil-Off Storage"
-  },
-  {
-    "title": "Cryogenic Propellant Tank Self-Pressurization and Active Pressure Control",
-    "summary": "This AIAA Short Course lecture will present an overview of different experiments and computational modeling work that has been done to examine different aspects of pressurization and pressure control of a Cryogenic propellant tank. The lecture will cover several large-scale ground-based liquid Hydrogen cryogenic self-pressurization experiments that were performed at NASA Glenn and NASA Marshall, LN2 Nitrogen autogenous pressurization experiments, pressure control experiments using both subcooled jet mixing and subcooled droplet injection, and experiments that examined pressure drops that occur during tank sloshing. Numerical modeling and simulations that were done in association to these experiments as part of a comprehensive model validation effort will also be presented and discussed. Finally, the results of two simulant fluid pressurization and pressure control microgravity investigations performed as part of the Tank Pressure Control Experiment (TCPE) and The Zero-Boil-Off Tank (ZBOT)Experiment will also be presented.",
-    "source_url": "https://ntrs.nasa.gov/citations/20240001073",
-    "published": "2024-03-01",
-    "source": "NASA NTRS",
-    "id": 12,
     "topic": "space",
     "seed_name": "Cryogenic Orbital Refueling and Zero Boil-Off Storage"
   },
@@ -160,16 +130,6 @@
     "seed_name": "Physics-Informed Neural Networks for LEO Ephemerides"
   },
   {
-    "title": "Constrained Hamiltonian Systems and Physics-Informed Neural Networks: Hamilton-Dirac Neural Networks",
-    "summary": "The effectiveness of the Physics Informed Neural Networks (PINNs) for learning the dynamics of constrained Hamiltonian systems is demonstrated using the Dirac theory of constraints for regular systems with holonomic constraints and systems with non-standard Lagrangians. By utilizing Dirac brackets, we derive the Hamilton-Dirac equations and minimize their residuals, incorporating also energy conservation and the Dirac constraints, using appropriate regularization terms in the loss function. The resulting PINNs, referred to as Hamilton-Dirac Neural Networks (HDNNs), successfully learn constrained dynamics without deviating from the constraint manifold. Two examples with holonomic constraints are presented: the nonlinear pendulum in Cartesian coordinates and a two-dimensional, elliptically restricted harmonic oscillator. In both cases, HDNNs exhibit superior performance in preserving energy and constraints compared to traditional explicit solvers. To demonstrate applicability in systems with singular Lagrangians, we computed the guiding center motion in a strong magnetic field starting from the guiding center Lagrangian. The imposition of energy conservation during the neural network training proved essential for accurately determining the orbits of the guiding center. The HDNN architecture enables the learning of parametric dependencies in constrained dynamics by incorporating a problem-specific parameter as an input, in addition to the time variable. Additionally, an example of semi-supervised, data-driven learning of guiding center dynamics with parameter inference is presented.",
-    "source_url": "https://arxiv.org/abs/2401.15485v3",
-    "published": "2024-01-27",
-    "source": "arXiv",
-    "id": 18,
-    "topic": "space",
-    "seed_name": "Physics-Informed Neural Networks for LEO Ephemerides"
-  },
-  {
     "title": "Tracking an Untracked Space Debris After an Inelastic Collision Using Physics Informed Neural Network",
     "summary": "With the sustained rise in satellite deployment in Low Earth Orbits, the collision risk from untracked space debris is also increasing. Often small-sized space debris (below 10 cm) are hard to track using the existing state-of-the-art methods. However, knowing such space debris' trajectory is crucial to avoid future collisions. We present a Physics Informed Neural Network (PINN) - based approach for estimation of the trajectory of space debris after a collision event between active satellite and space debris. In this work, we have simulated 8565 inelastic collision events between active satellites and space debris. Using the velocities of the colliding objects before the collision, we calculate the post-collision velocities and record the observations. The state (position and velocity), coefficient of restitution, and mass estimation of un-tracked space debris after an inelastic collision event along with the tracked active satellite can be posed as an optimization problem by observing the deviation of the active satellite from the trajectory. We have applied the classical optimization method, the Lagrange multiplier approach, for solving the above optimization problem and observed that its state estimation is not satisfactory as the system is under-determined. Subsequently, we have designed Deep Neural network-based methods and Physics Informed Neural Network (PINN )based methods for solving the above optimization problem. We have compared the performance of the models using root mean square error (RMSE) and interquartile range of the predictions. It has been observed that the PINN-based methods provide a better prediction for position, velocity, mass and coefficient of restitution of the space debris compared to other methods.",
     "source_url": "https://arxiv.org/abs/2307.09938v2",
@@ -181,11 +141,11 @@
   },
   {
     "title": "Towards Physics Guided Optical Flow for Tracking Atmospheric Motion",
-    "summary": "Atmospheric 3D winds in the horizontal and vertical directions are critical for improving short-range and long-range forecasting. Such advancement in forecasting directly applies to research in a number of areas including convective processes, wildfire plumes and tornado prediction. Atmospheric Motion Vectors (AMVs) provide a passively sensed approach to quantifying horizontal motion and cloud heights, which are typically sourced from geostationary sensors due to the availability of high frequency observations. Recent work has shown that estimating AMVs by tracking individual pixels with dense optical flow is a promising new direction. In this work, we use a state-of-the-art convolutional neural network for optical flow (FlowNetS) in a physics-guided deep learning framework for predicting AMVs in the horizontal direction. The approach is semi-supervised and uses physically informed wind vectors from high-resolution numerical simulations (DYAMOND) for supervised learning followed by fine-tuning though warping and reconstruction of full-disk geostationary images (GOES-16). In the vertical direction, we use labels from the CALIPSO low-earth orbit satellite to predict cloud height from 16-band geostationary images with a neural network. We present results for both tasks on held-out time periods and secondary datasets.",
-    "source_url": "https://ntrs.nasa.gov/citations/20210013917",
-    "published": "2021-08-01",
+    "summary": "Observations of atmospheric 3D winds are critical for improving short-range and long-range forecasting. Such advancement in forecasting directly applies to research in a number of areas including convective processes, wildfire plumes and tornado prediction. Atmospheric Motion Vectors (AMVs) provide a passively sensed approach to quantifying horizontal motion and cloud heights, which are typically sourced from geostationary sensors due to the availability of high frequency observations. Recent work has shown that estimating AMVs by tracking individual pixels with dense optical flow is a promising new direction. In this work, we compare state-of-the-art convolutional neural networks for optical flow in a physics-guided deep learning framework for predicting AMVs. The approach is semi-supervised and uses physically informed wind vectors from high-resolution numerical simulations for supervised learning followed by fine-tuning though warping and reconstruction of full-disk geostationary images (GOES-16). In the vertical direction, we use labels from the CALIPSO low-earth orbit satellite to predict cloud height from 16-band geostationary images with a neural network. We present results for both tasks on held-out time periods and secondary datasets.",
+    "source_url": "https://ntrs.nasa.gov/citations/20210020630",
+    "published": "2021-12-01",
     "source": "NASA NTRS",
-    "id": 20,
+    "id": 21,
     "topic": "space",
     "seed_name": "Physics-Informed Neural Networks for LEO Ephemerides"
   },
