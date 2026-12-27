@@ -1,45 +1,34 @@
 """
-collect_data.py  -  Phase 2 of Learning Ways (research only), version 2
+collect_data.py  -  Phase 2 of Learning Ways (research only), version 3
 
 Reads data/research_list.csv and builds data/articles.json by searching
 arXiv and NASA NTRS (both free, no API key) for each research topic.
 
-New in version 2 (Day 4):
-  * keeps only papers from the last 5 years
-  * drops papers with very short or missing abstracts
-  * optional keyword check: the CSV column "must_include" lists words
-    (separated by ;) and a paper is kept only if its title or abstract
-    contains at least one of them
-  * removes duplicates by link and by title
-  * prints how many papers were found and kept for every source
+CSV columns:  id, name, topic, search_query, must_include, must_exclude
+  must_include  (optional) words separated by ;  a paper needs at least one.
+                Papers that mention MORE of them are ranked first.
+  must_exclude  (optional) words separated by ;  a paper with any of them is dropped.
+
+Other filters: last 5 years only, abstract long enough, no duplicates,
+and nothing listed in data/exclude.txt.   Settings live in scripts/config.py.
 
 Install once:   pip install requests feedparser
 Run from the project root:   python scripts/collect_data.py
 """
 
 import csv
-import json
 import re
 import time
-from datetime import date
-from pathlib import Path
 from urllib.parse import quote
 
 import feedparser
 import requests
 
-DATA = Path("data")
-CSV_FILE = DATA / "research_list.csv"
-OUT_FILE = DATA / "articles.json"
-MISSING_FILE = DATA / "not_found.txt"
-EXCLUDE_FILE = DATA / "exclude.txt"   # links of papers you never want (one per line)
+import config
+from common import get_logger, save_json
 
-HEADERS = {"User-Agent": "LearningWays-student-project/1.0"}
-
-MIN_YEAR = date.today().year - 5   # "last 5 years"
-FETCH_PER_SOURCE = 10              # ask for more, then filter down
-KEEP_PER_SOURCE = 3                # keep the best few per source, per topic
-MIN_ABSTRACT_CHARS = 200           # shorter abstracts make poor questions
+log = get_logger("collect")
+HEADERS = {"User-Agent": config.USER_AGENT}
 
 
 # ---------- searching ----------
@@ -54,13 +43,13 @@ def fetch_arxiv(search_query):
     url = (
         "https://export.arxiv.org/api/query?search_query="
         + quote(search_query)
-        + f"&max_results={FETCH_PER_SOURCE}&sortBy=relevance"
+        + f"&max_results={config.FETCH_PER_SOURCE}&sortBy=relevance"
     )
     try:
-        r = requests.get(url, headers=HEADERS, timeout=30)
+        r = requests.get(url, headers=HEADERS, timeout=config.REQUEST_TIMEOUT_SECONDS)
         r.raise_for_status()
     except Exception as err:
-        print(f"   arXiv failed: {err}")
+        log.warning("   arXiv failed: %s", err)
         return []
     feed = feedparser.parse(r.text)
     items = []
@@ -79,7 +68,7 @@ def search_arxiv(query):
     """First require ALL words (precise). If that finds few papers, also try ANY word."""
     items = fetch_arxiv(build_arxiv_query(query, "AND"))
     if len(items) < 3:
-        time.sleep(3)
+        time.sleep(config.ARXIV_PAUSE_SECONDS)
         seen = {i["source_url"] for i in items}
         for extra in fetch_arxiv(build_arxiv_query(query, "OR")):
             if extra["source_url"] not in seen:
@@ -91,14 +80,14 @@ def search_ntrs(query):
     url = (
         "https://ntrs.nasa.gov/api/citations/search?q="
         + quote(query)
-        + f"&page.size={FETCH_PER_SOURCE}"
+        + f"&page.size={config.FETCH_PER_SOURCE}"
     )
     try:
-        r = requests.get(url, headers=HEADERS, timeout=30)
+        r = requests.get(url, headers=HEADERS, timeout=config.REQUEST_TIMEOUT_SECONDS)
         r.raise_for_status()
         results = r.json().get("results", [])
     except Exception as err:
-        print(f"   NTRS failed: {err}")
+        log.warning("   NTRS failed: %s", err)
         return []
     items = []
     for c in results:
@@ -123,28 +112,32 @@ def year_of(item):
 
 def is_recent(item):
     year = year_of(item)
-    return year is None or year >= MIN_YEAR   # unknown date: keep, you can check by hand
+    return year is None or year >= config.MIN_YEAR   # unknown date: keep, check by hand
 
 
-def mentions_keyword(item, keywords):
-    if not keywords:
-        return True
+def keyword_score(item, keywords):
+    """How many of the keywords appear in the title or abstract."""
     text = (item["title"] + " " + item["summary"]).lower()
-    return any(k in text for k in keywords)
+    return sum(1 for k in keywords if k in text)
 
 
-def clean(items, keywords):
-    """Apply all filters and keep the first few that pass."""
+def clean(items, keywords, banned=()):
+    """Apply every filter, rank by keyword hits, and keep the best few."""
     kept = []
     for item in items:
-        if len(item["summary"]) < MIN_ABSTRACT_CHARS:
+        text = (item["title"] + " " + item["summary"]).lower()
+        if len(item["summary"]) < config.MIN_ABSTRACT_CHARS:
             continue
         if not is_recent(item):
             continue
-        if not mentions_keyword(item, keywords):
+        if keywords and keyword_score(item, keywords) == 0:
+            continue
+        if any(b in text for b in banned):
             continue
         kept.append(item)
-    return kept[:KEEP_PER_SOURCE]
+    if keywords:
+        kept.sort(key=lambda i: -keyword_score(i, keywords))   # stable: ties keep search order
+    return kept[: config.KEEP_PER_SOURCE]
 
 
 def title_key(title):
@@ -160,12 +153,13 @@ def url_key(url):
     return re.sub(r"v\d+$", "", url.strip().rstrip("/"))
 
 
-def load_excludes():
+def load_excludes(path=None):
     """Read data/exclude.txt: one link per line, '#' lines are comments."""
-    if not EXCLUDE_FILE.exists():
+    path = path or config.EXCLUDE_FILE
+    if not path.exists():
         return set()
     keys = set()
-    for line in EXCLUDE_FILE.read_text(encoding="utf-8").splitlines():
+    for line in path.read_text(encoding="utf-8").splitlines():
         line = line.strip()
         if line and not line.startswith("#"):
             keys.add(url_key(line.split()[0]))
@@ -174,33 +168,41 @@ def load_excludes():
 
 # ---------- main ----------
 
-def main():
+def main(csv_file=None, out_file=None, missing_file=None, exclude_file=None,
+         arxiv=None, ntrs=None):
+    csv_file = csv_file or config.RESEARCH_LIST
+    out_file = out_file or config.ARTICLES_FILE
+    missing_file = missing_file or config.NOT_FOUND_FILE
+    arxiv = arxiv or search_arxiv
+    ntrs = ntrs or search_ntrs
+
     articles, missing = [], []
     next_id = 1
 
-    with open(CSV_FILE, newline="", encoding="utf-8") as f:
+    with open(csv_file, newline="", encoding="utf-8") as f:
         rows = list(csv.DictReader(f))
 
     for row in rows:
-        print(f"[{row['id']}] {row['name']}")
+        log.info("[%s] %s", row["id"], row["name"])
         keywords = parse_keywords(row.get("must_include"))
+        banned = parse_keywords(row.get("must_exclude"))
         found = []
 
-        raw = search_arxiv(row["search_query"])
-        kept = clean(raw, keywords)
-        print(f"   arXiv: {len(raw)} found, {len(kept)} kept")
+        raw = arxiv(row["search_query"])
+        kept = clean(raw, keywords, banned)
+        log.info("   arXiv: %d found, %d kept", len(raw), len(kept))
         found += kept
 
-        time.sleep(3)  # arXiv asks for a pause between requests
+        time.sleep(config.ARXIV_PAUSE_SECONDS)
 
-        raw = search_ntrs(row["search_query"])
-        kept = clean(raw, keywords)
-        print(f"   NASA:  {len(raw)} found, {len(kept)} kept")
+        raw = ntrs(row["search_query"])
+        kept = clean(raw, keywords, banned)
+        log.info("   NASA:  %d found, %d kept", len(raw), len(kept))
         found += kept
 
         if not found:
             missing.append(row["name"])
-            print("   -> nothing usable: improve this topic's search_query or must_include")
+            log.info("   -> nothing usable: improve this topic's search_query or must_include")
             continue
 
         for item in found:
@@ -208,8 +210,7 @@ def main():
             articles.append(item)
             next_id += 1
 
-    # remove duplicates by link and by title
-    excluded = load_excludes()
+    excluded = load_excludes(exclude_file)
     skipped = 0
     seen_links, seen_titles, unique = set(), set(), []
     for a in articles:
@@ -223,13 +224,14 @@ def main():
         seen_titles.add(tk)
         unique.append(a)
 
-    OUT_FILE.write_text(json.dumps(unique, indent=2, ensure_ascii=False), encoding="utf-8")
-    MISSING_FILE.write_text("\n".join(missing), encoding="utf-8")
-    print(f"\nDone: {len(unique)} papers saved to {OUT_FILE}")
+    save_json(unique, out_file)
+    missing_file.write_text("\n".join(missing), encoding="utf-8")
+    log.info("\nDone: %d papers saved to %s", len(unique), out_file)
     if skipped:
-        print(f"{skipped} paper(s) skipped because they are in {EXCLUDE_FILE}")
+        log.info("%d paper(s) skipped because they are in the exclude list", skipped)
     if missing:
-        print(f"{len(missing)} topic(s) need better search words, see {MISSING_FILE}")
+        log.info("%d topic(s) need better search words, see %s", len(missing), missing_file)
+    return unique
 
 
 if __name__ == "__main__":
