@@ -254,3 +254,31 @@ every Gemini model refused with 429, so the free quota (per minute or per day) l
 Summary: 36 questions from 9 of 19 papers (easy 9, medium 18, hard 9)
 2026-12-27 18:35:43,644 [questions] 1 question(s) have warnings, 0 were rejected by the checks
 2026-12-27 18:35:43,644 [questions] Saved to data\questions.json
+2026-12-27 19:12:59,423 [questions] 19 papers: 9 finished, 10 to do, 0 waiting for a breakdown
+
+2026-12-27 19:12:59,424 [questions] [1/10] Geopolymer Lunar Concrete under Reduced-Pressure Curing and Vacuum Exposure
+2026-12-27 19:13:00,436 [breakdowns]    gemini-3.5-flash: limit reached (429). You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, h
+2026-12-27 19:13:32,398 [breakdowns]    gemini-3.7-flash: limit reached (429). You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, h
+2026-12-27 19:14:03,028 [breakdowns]    gemini-3.8-flash: limit reached (429). You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, h
+2026-12-27 19:14:20,009 [questions] 
+Stopped by you. Progress is saved; run the script again to continue.
+2026-12-27 19:14:20,015 [questions] 
+Summary: 36 questions from 9 of 19 papers (easy 9, medium 18, hard 9)
+2026-12-27 19:14:20,015 [questions] 1 question(s) have warnings, 0 were rejected by the checks
+2026-12-27 19:14:20,015 [questions] Saved to data\questions.json
+2026-12-27 19:46:17,059 [questions] 19 papers: 9 finished, 10 to do, 0 waiting for a breakdown
+
+2026-12-27 19:46:17,060 [questions] [1/10] Geopolymer Lunar Concrete under Reduced-Pressure Curing and Vacuum Exposure
+2026-12-27 19:46:17,945 [breakdowns]    gemini-3.5-flash: limit reached (429). You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, h
+2026-12-27 19:46:48,416 [breakdowns]    gemini-3.7-flash: limit reached (429). You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, h
+2026-12-27 19:47:18,892 [breakdowns]    gemini-3.8-flash: limit reached (429). You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, h
+2026-12-27 19:47:48,893 [questions] 
+every Gemini model refused with 429, so the free quota (per minute or per day) looks used up
+2026-12-27 19:47:48,893 [questions] Waiting 90 seconds, then trying again (round 2 of 6). Press Ctrl+C to stop; progress is saved.
+
+2026-12-27 19:48:12,789 [questions] 
+Stopped by you. Progress is saved; run the script again to continue.
+2026-12-27 19:48:12,795 [questions] 
+Summary: 36 questions from 9 of 19 papers (easy 9, medium 18, hard 9)
+2026-12-27 19:48:12,795 [questions] 1 question(s) have warnings, 0 were rejected by the checks
+2026-12-27 19:48:12,795 [questions] Saved to data\questions.json
