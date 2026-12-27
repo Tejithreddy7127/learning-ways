@@ -1,0 +1,724 @@
+[
+  {
+    "id": "q_b5537a0609",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is a major advantage of nuclear thermal propulsion (NTP) technology for human travel to Mars compared to traditional chemical rockets?",
+    "options": [
+      "It significantly shortens transit times, improves crew safety, and provides more mission flexibility.",
+      "It eliminates the risk of high-frequency pressure oscillations during reactor startup.",
+      "It completely removes the need for ground-based cold flow testing.",
+      "It reduces launch vehicle ascent vibration energy to under 2 kHz."
+    ],
+    "answer": "It significantly shortens transit times, improves crew safety, and provides more mission flexibility.",
+    "explanation": "NTP technology benefits Mars missions by reducing travel times, enhancing safety for the crew, and increasing overall mission flexibility compared to traditional chemical rockets.",
+    "evidence": "Nuclear thermal propulsion (NTP) technology will greatly benefit human travel to Mars by significantly shortening transit times, improving crew safety, and providing more mission flexibility",
+    "warnings": [],
+    "topic": "space",
+    "seed_name": "DRACO Nuclear Thermal Propulsion Program",
+    "paper_title": "Preliminary Findings of the Experimental Development Unit Cold Flow Test for a Generation Zero Nuclear Propulsion Engine",
+    "source_url": "https://ntrs.nasa.gov/citations/20260003332"
+  },
+  {
+    "id": "q_fab7ce9322",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which gases were used during the experimental design unit (EDU) cold flow testing program?",
+    "options": [
+      "Liquid nitrogen or liquid hydrogen",
+      "Gaseous methane or liquid helium",
+      "Gaseous oxygen or compressed air",
+      "Gaseous nitrogen (GN2) or gaseous helium (GHe)"
+    ],
+    "answer": "Gaseous nitrogen (GN2) or gaseous helium (GHe)",
+    "explanation": "The test program involved executing over 100 tests by flowing either gaseous nitrogen (GN2) or gaseous helium (GHe) through the EDU at varying pressures and flow rates.",
+    "evidence": "Over 100 tests were executed, flowing either GN2 or GHe through the EDU at varying flow rates and pressures.",
+    "warnings": [],
+    "topic": "space",
+    "seed_name": "DRACO Nuclear Thermal Propulsion Program",
+    "paper_title": "Preliminary Findings of the Experimental Development Unit Cold Flow Test for a Generation Zero Nuclear Propulsion Engine",
+    "source_url": "https://ntrs.nasa.gov/citations/20260003332"
+  },
+  {
+    "id": "q_46d2bca451",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What did the cold flow tests reveal about flow induced vibrations (FIV) in the reactor structure?",
+    "options": [
+      "Significant FIV occurred, requiring complete structural redesigns.",
+      "High levels of FIV were present across all narrow-band frequencies up to 2 kHz.",
+      "FIV completely disappeared once sampling rates reached 20 kHz.",
+      "No significant FIV occurred, and structural responses tend to be enveloped by typical launch vehicle ascent environments."
+    ],
+    "answer": "No significant FIV occurred, and structural responses tend to be enveloped by typical launch vehicle ascent environments.",
+    "explanation": "Although narrow-band oscillations were detected, no significant flow induced vibrations occurred, and reactor structural responses were generally within standard launch vehicle ascent vibration limits.",
+    "evidence": "While many narrow-band oscillations were identified, no significant FIV occurred; the reactor structural responses tend to be enveloped by typical launch vehicle ascent vibration environments",
+    "warnings": [
+      "the correct answer is much longer than the other options"
+    ],
+    "topic": "space",
+    "seed_name": "DRACO Nuclear Thermal Propulsion Program",
+    "paper_title": "Preliminary Findings of the Experimental Development Unit Cold Flow Test for a Generation Zero Nuclear Propulsion Engine",
+    "source_url": "https://ntrs.nasa.gov/citations/20260003332"
+  },
+  {
+    "id": "q_06b9d71919",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "How were the fluid conditions for the cold flow test program designed to simulate realistic reactor behavior?",
+    "options": [
+      "They were designed to achieve system responses equivalent to an operational engine across all phases of operation.",
+      "They were set to replicate nuclear heat generation during mainstage operation only.",
+      "They were calibrated to eliminate high-frequency energy above typical launch vehicle ascent environments.",
+      "They were held constant across all tests to prevent pressure drop variations."
+    ],
+    "answer": "They were designed to achieve system responses equivalent to an operational engine across all phases of operation.",
+    "explanation": "The test fluid conditions were tailored so that system responses matched those of a fully functioning engine throughout startup, mainstage operation, shutdown, and cooldown.",
+    "evidence": "The fluid conditions for the test program were designed to achieve system responses equivalent to that of an operational engine through all phases of engine operation",
+    "warnings": [],
+    "topic": "space",
+    "seed_name": "DRACO Nuclear Thermal Propulsion Program",
+    "paper_title": "Preliminary Findings of the Experimental Development Unit Cold Flow Test for a Generation Zero Nuclear Propulsion Engine",
+    "source_url": "https://ntrs.nasa.gov/citations/20260003332"
+  },
+  {
+    "id": "q_c34d8f81a5",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In the Mohr-Coulomb model framework, how does the friction angle of most lunar regolith simulants compare to that of true lunar soil?",
+    "options": [
+      "It cannot be compared to that of true regolith.",
+      "It is generally close to that of true regolith.",
+      "It is noticeably higher than that of true regolith.",
+      "It is significantly lower than that of true regolith."
+    ],
+    "answer": "It is generally close to that of true regolith.",
+    "explanation": "When analyzed using the Mohr-Coulomb model framework, the friction angle of most simulants is generally close to that of true lunar regolith.",
+    "evidence": "the friction angle of most simulants is generally close to that of true regolith",
+    "warnings": [],
+    "topic": "space",
+    "seed_name": "POSITIVE Porous Lightweight Material Development",
+    "paper_title": "Rheological Lunar Regolith Simulants",
+    "source_url": "https://arxiv.org/abs/2510.23680v1"
+  },
+  {
+    "id": "q_7be5737000",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which data set was used to validate the physical properties of the enhanced lunar regolith simulants?",
+    "options": [
+      "Data from thermal imaging measurements taken by deep-space probes",
+      "Data from automated drill samples collected by modern Mars rovers",
+      "Data from in-situ tests conducted during the Luna and Apollo missions",
+      "Data from satellite remote sensing performed by recent orbital missions"
+    ],
+    "answer": "Data from in-situ tests conducted during the Luna and Apollo missions",
+    "explanation": "Researchers validated their results by comparing enhanced simulants against in-situ test data gathered during Luna and Apollo missions.",
+    "evidence": "data from in-situ tests conducted during the Luna and Apollo missions",
+    "warnings": [],
+    "topic": "space",
+    "seed_name": "POSITIVE Porous Lightweight Material Development",
+    "paper_title": "Rheological Lunar Regolith Simulants",
+    "source_url": "https://arxiv.org/abs/2510.23680v1"
+  },
+  {
+    "id": "q_ab858b937c",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which testing method was used to assess the mechanical behavior of the modified rheological regolith simulant?",
+    "options": [
+      "A vacuum-chamber micro-gravimetry test",
+      "A high-impact projectile penetration test",
+      "A standardized geotechnical, shear test",
+      "A cyclic thermal shock resistance test"
+    ],
+    "answer": "A standardized geotechnical, shear test",
+    "explanation": "The mechanical behavior of the simulant was measured using a standardized geotechnical shear test.",
+    "evidence": "using a standardized geotechnical, shear test.",
+    "warnings": [],
+    "topic": "space",
+    "seed_name": "POSITIVE Porous Lightweight Material Development",
+    "paper_title": "Rheological Lunar Regolith Simulants",
+    "source_url": "https://arxiv.org/abs/2510.23680v1"
+  },
+  {
+    "id": "q_4fda839e80",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Why is the measured cohesion of lunar regolith often higher on the Moon compared to un-modified simulants tested on Earth?",
+    "options": [
+      "The notably reduced gravity environment",
+      "The significantly lower friction angle of lunar soil",
+      "The higher moisture content present in lunar soil",
+      "The extreme atmospheric pressure on the lunar surface"
+    ],
+    "answer": "The notably reduced gravity environment",
+    "explanation": "Cohesion measured on the Moon is often higher than in simulants primarily because of the reduced gravity environment.",
+    "evidence": "the measured cohesion is often higher on the Moon, notably due to the reduced gravity environment.",
+    "warnings": [],
+    "topic": "space",
+    "seed_name": "POSITIVE Porous Lightweight Material Development",
+    "paper_title": "Rheological Lunar Regolith Simulants",
+    "source_url": "https://arxiv.org/abs/2510.23680v1"
+  },
+  {
+    "id": "q_4054128d5a",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What was the main purpose of evaluating different nondestructive evaluation (NDE) methods for lunar construction materials?",
+    "options": [
+      "To measure the chemical decomposition rate of regolith at extreme temperatures.",
+      "To determine the maximum mechanical load capacity of lunar buildings.",
+      "To melt lunar regolith into solid bricks without producing structural voids.",
+      "To test their ability to detect void defects in a cementitious-based lunar material."
+    ],
+    "answer": "To test their ability to detect void defects in a cementitious-based lunar material.",
+    "explanation": "The primary objective was to compare how effectively various NDE methods could detect void defects in cementitious-based lunar construction materials.",
+    "evidence": "the detectability of simulated void defects in a cementitious-based lunar construction material is compared between different nondestructive evaluation (NDE) methods",
+    "warnings": [],
+    "topic": "space",
+    "seed_name": "POSITIVE Porous Lightweight Material Development",
+    "paper_title": "Material Inspectability Assessment Related to Lunar Construction Technology Development",
+    "source_url": "https://ntrs.nasa.gov/citations/20240006441"
+  },
+  {
+    "id": "q_6f1ccf47a7",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "How were the primary simulated void defects introduced into the lunar construction material during fabrication?",
+    "options": [
+      "By drilling precise micro-holes into cured material samples.",
+      "As trapped air pockets created by gas injection.",
+      "As foam spheres added during fabrication.",
+      "By inserting removable metal rods prior to setting."
+    ],
+    "answer": "As foam spheres added during fabrication.",
+    "explanation": "Foam spheres were incorporated during the fabrication process to create the primary simulated void defects for the evaluation.",
+    "evidence": "Primarily, simulated voids, introduced during fabrication as foam spheres, were used for this evaluation.",
+    "warnings": [],
+    "topic": "space",
+    "seed_name": "POSITIVE Porous Lightweight Material Development",
+    "paper_title": "Material Inspectability Assessment Related to Lunar Construction Technology Development",
+    "source_url": "https://ntrs.nasa.gov/citations/20240006441"
+  },
+  {
+    "id": "q_d41d14ae88",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In addition to foam spheres, what other defects were evaluated to assess NDE detectability?",
+    "options": [
+      "Smaller, unintended void defects.",
+      "Foreign material impurities in the regolith mix.",
+      "Surface cracks caused by thermal expansion.",
+      "Deformities resulting from structural strain."
+    ],
+    "answer": "Smaller, unintended void defects.",
+    "explanation": "Researchers also used smaller, unintended void defects to test the detection limits of the NDE methods.",
+    "evidence": "Furthermore, smaller, unintended void defects were used to assess the detectability.",
+    "warnings": [],
+    "topic": "space",
+    "seed_name": "POSITIVE Porous Lightweight Material Development",
+    "paper_title": "Material Inspectability Assessment Related to Lunar Construction Technology Development",
+    "source_url": "https://ntrs.nasa.gov/citations/20240006441"
+  },
+  {
+    "id": "q_1cfb6da066",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "What specific trade-offs among the evaluated nondestructive evaluation (NDE) methods were highlighted by the results?",
+    "options": [
+      "Trade-offs in thermal resistance, radiation shielding performance, density, and tensile strength.",
+      "Trade-offs in operator skill level, surface roughness tolerance, toxicity, and chemical stability.",
+      "Trade-offs in detection limit, size indication accuracy, penetration depth, and SWaP reduction potential.",
+      "Trade-offs in raw material cost, labor requirements, environmental impact, and setting speed."
+    ],
+    "answer": "Trade-offs in detection limit, size indication accuracy, penetration depth, and SWaP reduction potential.",
+    "explanation": "The evaluation demonstrated that different NDE methods involve trade-offs regarding their detection limits, ability to correctly indicate size, penetration depth, and potential to reduce size, weight, and power (SWaP).",
+    "evidence": "highlights trade-offs between the NDE methods in terms of detection limit, correct size indication, penetration depth",
+    "warnings": [],
+    "topic": "space",
+    "seed_name": "POSITIVE Porous Lightweight Material Development",
+    "paper_title": "Material Inspectability Assessment Related to Lunar Construction Technology Development",
+    "source_url": "https://ntrs.nasa.gov/citations/20240006441"
+  },
+  {
+    "id": "q_b194935511",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What vehicle was repurposed to deploy the reactor power components on the lunar surface?",
+    "options": [
+      "A crew pressurized rover chassis",
+      "An unpressurized science rover",
+      "An automated excavation hauler",
+      "A heavy cargo landing platform"
+    ],
+    "answer": "A crew pressurized rover chassis",
+    "explanation": "The concepts evaluated repurposing a crew pressurized rover chassis to deploy fission surface power system components.",
+    "evidence": "a crew pressurized rover chassis, repurposed for deploying reactor power components",
+    "warnings": [],
+    "topic": "space",
+    "seed_name": "Fission Surface Power Initiative",
+    "paper_title": "A Deployable 40 kWe Lunar Fission Surface Power Concept",
+    "source_url": "https://ntrs.nasa.gov/citations/20220004670"
+  },
+  {
+    "id": "q_440a208341",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "How did the deployment approach for the 40 kWe fission power system differ from that of the 10 kWe system?",
+    "options": [
+      "It was integrated and delivered directly as a single stationary unit.",
+      "It required multiple trips with the same rover due to its large size.",
+      "It had to be deployed by a lander crane rather than a rover chassis.",
+      "It needed to be installed within one hundred meters of user infrastructure."
+    ],
+    "answer": "It required multiple trips with the same rover due to its large size.",
+    "explanation": "Unlike the 10 kWe system which could be deployed as a single unit, the 40 kWe system was too large and required multiple rover trips.",
+    "evidence": "While the 10 kWe fission power system (FPS) could be deployed as a single unit, the 40 kWe system was too large and had to be deployed in multiple trips with the same rover.",
+    "warnings": [],
+    "topic": "space",
+    "seed_name": "Fission Surface Power Initiative",
+    "paper_title": "A Deployable 40 kWe Lunar Fission Surface Power Concept",
+    "source_url": "https://ntrs.nasa.gov/citations/20220004670"
+  },
+  {
+    "id": "q_cd3e1aca4b",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What voltage was planned for remote power conversion and transmission across a one-kilometer distance?",
+    "options": [
+      "±4500 VDC",
+      "±120 VDC",
+      "±800 VDC",
+      "±2800 VDC"
+    ],
+    "answer": "±2800 VDC",
+    "explanation": "The system design specified power conversion and transmission at ±2800 VDC to send power across a one-kilometer distance.",
+    "evidence": "power conversion/transmission at ±2800 VDC for a one km remote distance.",
+    "warnings": [],
+    "topic": "space",
+    "seed_name": "Fission Surface Power Initiative",
+    "paper_title": "A Deployable 40 kWe Lunar Fission Surface Power Concept",
+    "source_url": "https://ntrs.nasa.gov/citations/20220004670"
+  },
+  {
+    "id": "q_94e8c07bc9",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which combination of reactor fuel and heat-rejection technology was incorporated into the power system designs?",
+    "options": [
+      "A depleted uranium liquid metal reactor and deployable solar dynamic arrays",
+      "A highly enriched uranium gas-cooled reactor and fixed thermoelectric panels",
+      "A high-assay low-enriched uranium heat pipe reactor and ISS-based deployable radiators",
+      "A low-enriched plutonium fast reactor and lunar regolith thermal heat sinks"
+    ],
+    "answer": "A high-assay low-enriched uranium heat pipe reactor and ISS-based deployable radiators",
+    "explanation": "The design utilized a high-assay low-enriched uranium (HALEU), yttrium hydride moderated heat pipe reactor along with deployable radiators based on International Space Station designs.",
+    "evidence": "a high-assay low-enriched uranium (HALEU), yttrium hydride (YH) moderated heat pipe reactor, Stirling convertors, deployable radiators based on International Space Station (ISS) designs",
+    "warnings": [],
+    "topic": "space",
+    "seed_name": "Fission Surface Power Initiative",
+    "paper_title": "A Deployable 40 kWe Lunar Fission Surface Power Concept",
+    "source_url": "https://ntrs.nasa.gov/citations/20220004670"
+  },
+  {
+    "id": "q_e80be3ce81",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What power rating was targeted in the 2023 Phase 1 conceptual design studies for the lunar Fission Surface Power system?",
+    "options": [
+      "250 kWe",
+      "100 kWe",
+      "10 kWe",
+      "40 kWe"
+    ],
+    "answer": "40 kWe",
+    "explanation": "In 2023, three contractor teams finished Phase 1 conceptual design studies centered on a 40 kWe lunar FSP system.",
+    "evidence": "three contractor teams completed Phase 1 conceptual design studies on a 40 kWe lunar FSP system",
+    "warnings": [],
+    "topic": "space",
+    "seed_name": "Fission Surface Power Initiative",
+    "paper_title": "Key Design Trades for a Near-term Lunar Fission Surface Power System",
+    "source_url": "https://ntrs.nasa.gov/citations/20250000841"
+  },
+  {
+    "id": "q_8925a3b54f",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In the independent government study for the lunar Fission Surface Power system, which technical areas were assigned to Los Alamos National Laboratory (LANL) and Idaho National Laboratory (INL)?",
+    "options": [
+      "The reactor and shielding",
+      "Mission integration and launch packaging",
+      "Power conversion and heat rejection",
+      "Power management and distribution (PMAD)"
+    ],
+    "answer": "The reactor and shielding",
+    "explanation": "LANL and INL provided the expertise, analysis, and design decisions specifically for the reactor and shielding components.",
+    "evidence": "LANL and INL provided expertise, analysis, and design decisions for the reactor and shielding.",
+    "warnings": [],
+    "topic": "space",
+    "seed_name": "Fission Surface Power Initiative",
+    "paper_title": "Key Design Trades for a Near-term Lunar Fission Surface Power System",
+    "source_url": "https://ntrs.nasa.gov/citations/20250000841"
+  },
+  {
+    "id": "q_16eeae086e",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which organization was responsible for heat rejection, power conversion, and mission integration in the government lunar design study?",
+    "options": [
+      "Los Alamos National Laboratory (LANL)",
+      "Department of Energy Headquarters (DOE)",
+      "Idaho National Laboratory (INL)",
+      "NASA Glenn Research Center (GRC)"
+    ],
+    "answer": "NASA Glenn Research Center (GRC)",
+    "explanation": "NASA GRC made the design decisions and provided analysis for power conversion, heat rejection, PMAD, and mission integration.",
+    "evidence": "GRC provided expertise, analysis, and design decisions for the power conversion, heat rejection, power management & distribution (PMAD), and mission integration.",
+    "warnings": [],
+    "topic": "space",
+    "seed_name": "Fission Surface Power Initiative",
+    "paper_title": "Key Design Trades for a Near-term Lunar Fission Surface Power System",
+    "source_url": "https://ntrs.nasa.gov/citations/20250000841"
+  },
+  {
+    "id": "q_612ac26d80",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "What was a primary goal of the independent government study on the lunar Fission Surface Power system?",
+    "options": [
+      "To evaluate non-nuclear surface energy technologies as substitutes for reactor power systems",
+      "To develop representative concepts that inform future requirements and technology investments",
+      "To replace contractor designs with flight-ready hardware built entirely in government facilities",
+      "To establish permanent operational nuclear fission stations on both the Moon and Mars simultaneously"
+    ],
+    "answer": "To develop representative concepts that inform future requirements and technology investments",
+    "explanation": "The government team aimed to create representative concepts to assist NASA architecture studies, direct technology investments, and refine requirements.",
+    "evidence": "develop representative concepts that could be used in NASA architecture studies, guide government technology investments, and inform future requirements definition.",
+    "warnings": [],
+    "topic": "space",
+    "seed_name": "Fission Surface Power Initiative",
+    "paper_title": "Key Design Trades for a Near-term Lunar Fission Surface Power System",
+    "source_url": "https://ntrs.nasa.gov/citations/20250000841"
+  },
+  {
+    "id": "q_5510a86b91",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What distinct advantages does capacitance mass gauging offer for space applications?",
+    "options": [
+      "Low mass, non-intrusiveness, and whole volume interrogation",
+      "Direct chemical sensing, self-pressurization, and active cooling",
+      "Complete insensitivity to gravity and zero calibration requirements",
+      "High mechanical stiffness, rapid heating, and optical transparency"
+    ],
+    "answer": "Low mass, non-intrusiveness, and whole volume interrogation",
+    "explanation": "Capacitance mass gauging is advantageous because of its low mass, its non-intrusive design, and its ability to interrogate the whole volume.",
+    "evidence": "capacitance mass gauging has several distinct advantages due to its low mass, non-intrusiveness, and whole volume interrogation technique.",
+    "warnings": [],
+    "topic": "space",
+    "seed_name": "Cryogenic Orbital Refueling and Zero Boil-Off Storage",
+    "paper_title": "Electrical capacitance volume sensor for microgravity mass gauging: Advancements in sensor calibration for microgravity fluid configurations and propellant management devices",
+    "source_url": "https://arxiv.org/abs/2409.10344v1"
+  },
+  {
+    "id": "q_93f46ccc67",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What factor makes the ground testing and calibration of capacitance mass gauging sensors difficult?",
+    "options": [
+      "The extreme volatility and spontaneous boiling of liquid nitrogen",
+      "The effects of gravity on fluid behavior",
+      "The electrical interference generated by propellant management devices",
+      "The rapid chemical decomposition of cryogenic propellants"
+    ],
+    "answer": "The effects of gravity on fluid behavior",
+    "explanation": "Testing and calibrating these sensors on the ground is difficult because gravity alters fluid behavior compared to microgravity.",
+    "evidence": "However, the effects of gravity on fluid behavior make the calibration and testing of these sensors difficult on the ground.",
+    "warnings": [],
+    "topic": "space",
+    "seed_name": "Cryogenic Orbital Refueling and Zero Boil-Off Storage",
+    "paper_title": "Electrical capacitance volume sensor for microgravity mass gauging: Advancements in sensor calibration for microgravity fluid configurations and propellant management devices",
+    "source_url": "https://arxiv.org/abs/2409.10344v1"
+  },
+  {
+    "id": "q_7d70ffc842",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What was developed using the expanded dataset of propellant fills and drains combined with past simulations?",
+    "options": [
+      "A physical propellant management device optimized for earth gravity",
+      "A machine learning model capable of calculating fluid mass in tanks",
+      "A specialized coating preventing cryogenic leaks during transfer",
+      "A mechanical valve capable of autonomous tank venting maneuvers"
+    ],
+    "answer": "A machine learning model capable of calculating fluid mass in tanks",
+    "explanation": "The experimental fill and drain dataset and previous simulation results were used to build a machine learning model to calculate tank fluid mass.",
+    "evidence": "used to construct a machine learning model capable of calculating the fluid mass in tanks both with and without propellant management devices.",
+    "warnings": [],
+    "topic": "space",
+    "seed_name": "Cryogenic Orbital Refueling and Zero Boil-Off Storage",
+    "paper_title": "Electrical capacitance volume sensor for microgravity mass gauging: Advancements in sensor calibration for microgravity fluid configurations and propellant management devices",
+    "source_url": "https://arxiv.org/abs/2409.10344v1"
+  },
+  {
+    "id": "q_cf8e66fe00",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Why was a simulant fluid selected for the experimental fill and drain procedures?",
+    "options": [
+      "It prevents gravity from altering fluid behavior inside the prototype sensor.",
+      "It possesses electrical properties similar to cryogenic propellants.",
+      "It maintains stable mass readings without requiring a machine learning model.",
+      "It eliminates the need for periodic venting during propellant transfers."
+    ],
+    "answer": "It possesses electrical properties similar to cryogenic propellants.",
+    "explanation": "The simulant fluid was utilized in experimental fills and drains because its electrical properties match those of cryogenic propellants.",
+    "evidence": "Experimental propellant fills and drains are conducted using a simulant fluid with similar electrical properties to cryogenic propellants.",
+    "warnings": [],
+    "topic": "space",
+    "seed_name": "Cryogenic Orbital Refueling and Zero Boil-Off Storage",
+    "paper_title": "Electrical capacitance volume sensor for microgravity mass gauging: Advancements in sensor calibration for microgravity fluid configurations and propellant management devices",
+    "source_url": "https://arxiv.org/abs/2409.10344v1"
+  },
+  {
+    "id": "q_834da55a43",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is a potential purpose of using noncondensable gases in future space and refueling depot operations?",
+    "options": [
+      "To act as chemical catalysts that accelerate combustion inside the rocket engine",
+      "To cool the exterior walls of the propellant tank during launch and orbital transit",
+      "To completely eliminate vapor generation and prevent fluid boiling under high heat",
+      "To extract liquid propellant for tank-to-tank transfer and engine start-up operations"
+    ],
+    "answer": "To extract liquid propellant for tank-to-tank transfer and engine start-up operations",
+    "explanation": "Noncondensable gases may serve as pressurants to help extract liquid propellant during tank transfers and engine start-ups.",
+    "evidence": "noncondensable gases (NCG)s may be used as pressurants to extract liquid propellant for tank-to-tank transfer and engine start-up operations.",
+    "warnings": [],
+    "topic": "space",
+    "seed_name": "Cryogenic Orbital Refueling and Zero Boil-Off Storage",
+    "paper_title": "The Zero-Boil-Off Tank Experiment – Effect of Noncondensable Gas Pressurants",
+    "source_url": "https://ntrs.nasa.gov/citations/20260008683"
+  },
+  {
+    "id": "q_f55e70eeae",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which gases were selected as the simulant noncondensable gases for the ZBOT-NC Experiment?",
+    "options": [
+      "Hydrogen and Oxygen",
+      "Helium and Argon",
+      "Krypton and Nitrogen",
+      "Xenon and Neon"
+    ],
+    "answer": "Xenon and Neon",
+    "explanation": "The experiment used Xenon and Neon as simulant noncondensable gases alongside Perfluoro-n-Pentane.",
+    "evidence": "Xenon and Neon as the simulant noncondensable gases.",
+    "warnings": [],
+    "topic": "space",
+    "seed_name": "Cryogenic Orbital Refueling and Zero Boil-Off Storage",
+    "paper_title": "The Zero-Boil-Off Tank Experiment – Effect of Noncondensable Gas Pressurants",
+    "source_url": "https://ntrs.nasa.gov/citations/20260008683"
+  },
+  {
+    "id": "q_26e26ad76f",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "How do noncondensable gases affect nucleate boiling during tank self-pressurization?",
+    "options": [
+      "It suppresses bubble formation entirely by maintaining a uniform liquid temperature.",
+      "It allows vapor bubbles to merge more rapidly and easily with the main ullage space.",
+      "It delays the onset of nucleate boiling and leads to much smaller bubble formation.",
+      "It promotes a faster transition to nucleate boiling that produces larger bubbles."
+    ],
+    "answer": "It promotes a faster transition to nucleate boiling that produces larger bubbles.",
+    "explanation": "Noncondensable gases speed up the transition to nucleate boiling and cause bubbles to become larger and merge less easily with the main ullage.",
+    "evidence": "They can also promote faster transition to nucleate boiling that result in larger bubbles that have more difficulty merging with the main ullage",
+    "warnings": [],
+    "topic": "space",
+    "seed_name": "Cryogenic Orbital Refueling and Zero Boil-Off Storage",
+    "paper_title": "The Zero-Boil-Off Tank Experiment – Effect of Noncondensable Gas Pressurants",
+    "source_url": "https://ntrs.nasa.gov/citations/20260008683"
+  },
+  {
+    "id": "q_15f9fb3968",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Why do noncondensable gases decrease condensation rates during jet mixing pressure control?",
+    "options": [
+      "By creating a transport barrier at the interface and deflecting the subcooled jet",
+      "By shrinking the ullage volume to limit surface area contact with injected fluid",
+      "By increasing the velocity of the liquid jet to break apart the surface interface",
+      "By dissolving into the liquid phase and raising the overall propellant temperature"
+    ],
+    "answer": "By creating a transport barrier at the interface and deflecting the subcooled jet",
+    "explanation": "Noncondensable gases impede condensation by acting as an interfacial transport barrier and deflecting the subcooled jet, preventing it from fully engulfing the ullage.",
+    "evidence": "create a transport barrier to vapor condensation at the interface and decrease the condensation rates further by deflecting the subcooled jet",
+    "warnings": [],
+    "topic": "space",
+    "seed_name": "Cryogenic Orbital Refueling and Zero Boil-Off Storage",
+    "paper_title": "The Zero-Boil-Off Tank Experiment – Effect of Noncondensable Gas Pressurants",
+    "source_url": "https://ntrs.nasa.gov/citations/20260008683"
+  },
+  {
+    "id": "q_45420d7a85",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the primary objective of developing advanced predictive computational models in ongoing cryogenic fluid management programs?",
+    "options": [
+      "To monitor long-duration solar radiation exposure on lunar landers",
+      "To enhance the storage and transfer of cryogenic propellant",
+      "To replace orbital communication networks across lunar missions",
+      "To design solid propellant booster stages for deep space probes"
+    ],
+    "answer": "To enhance the storage and transfer of cryogenic propellant",
+    "explanation": "Predictive computational models are specifically advanced to improve and support the storage and transfer of cryogenic propellants for sustained lunar missions.",
+    "evidence": "predictive computational models tailored to enhance the storage and transfer of cryogenic propellant",
+    "warnings": [],
+    "topic": "space",
+    "seed_name": "Cryogenic Orbital Refueling and Zero Boil-Off Storage",
+    "paper_title": "Addressing CFM Modeling Gaps for Application into NASA’S Future Cutting Edge Missions",
+    "source_url": "https://ntrs.nasa.gov/citations/20240004293"
+  },
+  {
+    "id": "q_0d3792f57d",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which spaceflight experiment demonstrated the on-orbit storage of liquid methane for an extended duration of five months?",
+    "options": [
+      "The SpaceX propellant transfer test",
+      "The Zero-Boil-Off Tank series",
+      "The Apollo/Saturn Era drain test",
+      "The Robotic Refueling Mission 3 test"
+    ],
+    "answer": "The Robotic Refueling Mission 3 test",
+    "explanation": "Liquid methane was stored on-orbit for five months during the Robotic Refueling Mission 3 (RRM3) test.",
+    "evidence": "RRM3 test during which liquid methane was stored on-orbit for an extended period of five months",
+    "warnings": [],
+    "topic": "space",
+    "seed_name": "Cryogenic Orbital Refueling and Zero Boil-Off Storage",
+    "paper_title": "Addressing CFM Modeling Gaps for Application into NASA’S Future Cutting Edge Missions",
+    "source_url": "https://ntrs.nasa.gov/citations/20240004293"
+  },
+  {
+    "id": "q_7dcc360b99",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Data collected during SpaceX's large-scale liquid oxygen test was used to correlate which type of model?",
+    "options": [
+      "A two-phase propellant transfer model",
+      "A high-pressure combustion chamber model",
+      "An atmospheric aerocapture trajectory model",
+      "A lunar surface dust mitigation model"
+    ],
+    "answer": "A two-phase propellant transfer model",
+    "explanation": "Measurements from SpaceX's liquid oxygen transfer test aided in correlating a two-phase propellant transfer model.",
+    "evidence": "liquid oxygen propellant transfer test conducted by SpaceX were also used to help correlate a two-phase propellant transfer model",
+    "warnings": [],
+    "topic": "space",
+    "seed_name": "Cryogenic Orbital Refueling and Zero Boil-Off Storage",
+    "paper_title": "Addressing CFM Modeling Gaps for Application into NASA’S Future Cutting Edge Missions",
+    "source_url": "https://ntrs.nasa.gov/citations/20240004293"
+  },
+  {
+    "id": "q_18f2440dcd",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which testing effort was undertaken by NASA to validate In-Situ-Resource-Utilization (ISRU) technologies for a sustained lunar presence?",
+    "options": [
+      "A pressurized liquid methane drain test",
+      "A substantial oxygen liquefaction test",
+      "A microgravity liquid hydrogen sloshing test",
+      "A long-duration orbital boil-off test"
+    ],
+    "answer": "A substantial oxygen liquefaction test",
+    "explanation": "NASA performed an oxygen liquefaction test to validate ISRU technologies needed for sustained operations on the Moon.",
+    "evidence": "substantial oxygen liquefaction test undertaken by NASA to validate In-Situ-Resource-Utilization (ISRU) technologies",
+    "warnings": [],
+    "topic": "space",
+    "seed_name": "Cryogenic Orbital Refueling and Zero Boil-Off Storage",
+    "paper_title": "Addressing CFM Modeling Gaps for Application into NASA’S Future Cutting Edge Missions",
+    "source_url": "https://ntrs.nasa.gov/citations/20240004293"
+  },
+  {
+    "id": "q_be8c48b809",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Why is testing spacecraft autonomy directly on-orbit considered challenging?",
+    "options": [
+      "It causes severe physical congestion in terrestrial labs.",
+      "It requires completely uncrewed ground control stations.",
+      "It prevents the use of linearized dynamic models.",
+      "It can be high risk and prohibitively expensive."
+    ],
+    "answer": "It can be high risk and prohibitively expensive.",
+    "explanation": "On-orbit testing of spacecraft autonomy presents significant challenges because it is high risk and can be prohibitively expensive.",
+    "evidence": "Testing spacecraft autonomy on-orbit can be high risk and prohibitively expensive.",
+    "warnings": [],
+    "topic": "space",
+    "seed_name": "CAESAR Center for Autonomous Space Exploration and Research",
+    "paper_title": "Testing Spacecraft Formation Flying with Crazyflie Drones as Satellite Surrogates",
+    "source_url": "https://arxiv.org/abs/2402.14750v1"
+  },
+  {
+    "id": "q_8833d18e3f",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Under what mathematical framework were Crazyflie drone models used to simulate spacecraft relative motion dynamics?",
+    "options": [
+      "Relativistic orbital perturbation dynamics",
+      "Linearized Clohessy-Wiltshire dynamics",
+      "Newtonian gravitational three-body dynamics",
+      "Nonlinear Keplerian orbit propagation dynamics"
+    ],
+    "answer": "Linearized Clohessy-Wiltshire dynamics",
+    "explanation": "The models of the Crazyflie drones simulated the spacecraft's relative motion dynamics under linearized Clohessy-Wiltshire dynamics.",
+    "evidence": "simulate the relative motion dynamics of spacecraft under linearized Clohessy-Wiltshire dynamics",
+    "warnings": [],
+    "topic": "space",
+    "seed_name": "CAESAR Center for Autonomous Space Exploration and Research",
+    "paper_title": "Testing Spacecraft Formation Flying with Crazyflie Drones as Satellite Surrogates",
+    "source_url": "https://arxiv.org/abs/2402.14750v1"
+  },
+  {
+    "id": "q_676c024748",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which set of trajectories was simulated using Crazyflie drone models to test relative motion dynamics?",
+    "options": [
+      "Circular geostationary transfer, emergency de-orbit, and manual escape trajectories",
+      "Hyperbolic flyby, station-keeping drift, and solar sail propulsion trajectories",
+      "Direct lunar injection, aerodynamic re-entry, and ballistic capture trajectories",
+      "Elliptical natural motion, pre-generated docking, and neural network control trajectories"
+    ],
+    "answer": "Elliptical natural motion, pre-generated docking, and neural network control trajectories",
+    "explanation": "The simulations tested relative motion under elliptical natural motion trajectories, pre-generated docking trajectories, and trajectories produced by neural network control systems.",
+    "evidence": "in elliptical natural motion trajectories, in pre-generated docking trajectories, and via trajectories output by neural network control systems.",
+    "warnings": [],
+    "topic": "space",
+    "seed_name": "CAESAR Center for Autonomous Space Exploration and Research",
+    "paper_title": "Testing Spacecraft Formation Flying with Crazyflie Drones as Satellite Surrogates",
+    "source_url": "https://arxiv.org/abs/2402.14750v1"
+  },
+  {
+    "id": "q_8d9c17b4e2",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Why are Crazyflie drones increasingly prevalent in flight testing laboratories?",
+    "options": [
+      "They are certified for direct on-orbit satellite servicing and space debris remediation missions.",
+      "They are affordable, open source, readily available, and support expansion decks for features like sensors and AI.",
+      "They replace traditional air bearings by functioning exclusively in vacuum chambers.",
+      "They eliminate the need for ground operators to manage large satellite constellations."
+    ],
+    "answer": "They are affordable, open source, readily available, and support expansion decks for features like sensors and AI.",
+    "explanation": "Crazyflie drones are widely adopted because they are accessible, affordable, open source, and accept expansion decks for sensors, positioning, and AI capabilities.",
+    "evidence": "they are affordable, open source, readily available, and include expansion decks which allow for features such as positioning systems",
+    "warnings": [],
+    "topic": "space",
+    "seed_name": "CAESAR Center for Autonomous Space Exploration and Research",
+    "paper_title": "Testing Spacecraft Formation Flying with Crazyflie Drones as Satellite Surrogates",
+    "source_url": "https://arxiv.org/abs/2402.14750v1"
+  }
+]
