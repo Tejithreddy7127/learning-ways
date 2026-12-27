@@ -179,5 +179,484 @@
         "Power conversion and transmission are designed to operate at ±2800 VDC."
       ]
     }
+  },
+  "https://arxiv.org/abs/2409.10344v1": {
+    "article_id": 10,
+    "title": "Electrical capacitance volume sensor for microgravity mass gauging: Advancements in sensor calibration for microgravity fluid configurations and propellant management devices",
+    "source_url": "https://arxiv.org/abs/2409.10344v1",
+    "topic": "space",
+    "seed_name": "Cryogenic Orbital Refueling and Zero Boil-Off Storage",
+    "valid": true,
+    "problems": [],
+    "warnings": [],
+    "breakdown": {
+      "one_line_summary": "Researchers created a prototype capacitance sensor and machine learning model to calculate fluid mass in tanks for both microgravity and Earth gravity conditions.",
+      "problem": "The effects of gravity on fluid behavior make it difficult to test and calibrate mass gauging sensors on the ground.",
+      "method": "The researchers built a prototype sensor that emulates fluid positions in Earth gravity and microgravity, performed fill and drain experiments using a simulant fluid, compared the results with past simulations, and created a machine learning model.",
+      "key_result": "They constructed a machine learning model capable of calculating fluid mass in tanks both with and without propellant management devices.",
+      "why_it_matters": "Accurate mass gauging is increasingly important due to planning for long-term space missions, in-space refueling, transfer operations, and managing cryogenic propellants during periodic tank venting and leak detection.",
+      "key_terms": [
+        {
+          "term": "Capacitance mass gauging",
+          "meaning": "A non-intrusive, low-mass measurement technique that measures an entire volume of fluid."
+        },
+        {
+          "term": "Simulant fluid",
+          "meaning": "A test fluid with electrical properties similar to cryogenic propellants."
+        },
+        {
+          "term": "Propellant management devices",
+          "meaning": "Structures inside tanks designed to help handle and manage liquid propellant."
+        }
+      ],
+      "key_numbers": []
+    }
+  },
+  "https://ntrs.nasa.gov/citations/20260008683": {
+    "article_id": 11,
+    "title": "The Zero-Boil-Off Tank Experiment – Effect of Noncondensable Gas Pressurants",
+    "source_url": "https://ntrs.nasa.gov/citations/20260008683",
+    "topic": "space",
+    "seed_name": "Cryogenic Orbital Refueling and Zero Boil-Off Storage",
+    "valid": true,
+    "problems": [],
+    "warnings": [],
+    "breakdown": {
+      "one_line_summary": "Preliminary results from an experiment on the International Space Station show that noncondensable gases significantly alter fluid tank pressurization and depressurization dynamics.",
+      "problem": "Noncondensable gases in a tank's ullage can affect the interfacial evaporation and condensation processes that control tank self-pressurization and depressurization rates.",
+      "method": "Researchers conducted the Zero-Boil-Off-Tank-Noncondensable (ZBOT-NC) Experiment aboard the International Space Station in early 2026, using Perfluoro-n-Pentane (PnP) as a simulant phase change fluid alongside Xenon and Neon as simulant noncondensable gases.",
+      "key_result": "Preliminary results show that noncondensable gases can significantly affect self-pressurization and jet mixing pressure control by causing nonintuitive ullage movements, promoting faster transitions to nucleate boiling with larger bubbles, creating transport barriers to condensation, and deflecting subcooled jets.",
+      "why_it_matters": "Understanding these effects matters because noncondensable gases may be used as pressurants to extract liquid propellant for tank-to-tank transfer and engine start-up operations in future refueling depot and space operations.",
+      "key_terms": [
+        {
+          "term": "Noncondensable gas (NCG)",
+          "meaning": "A gas that may be used as a pressurant to help extract liquid propellant from a tank."
+        },
+        {
+          "term": "Ullage",
+          "meaning": "The gas or vapor space inside a propellant tank."
+        },
+        {
+          "term": "Perfluoro-n-Pentane (PnP)",
+          "meaning": "A low-boiling point phase change fluid used in the experiment to simulate liquid propellant."
+        },
+        {
+          "term": "Jet mixing pressure control",
+          "meaning": "A pressure control process involving a subcooled liquid jet directed at the ullage."
+        }
+      ],
+      "key_numbers": []
+    }
+  },
+  "https://ntrs.nasa.gov/citations/20240004293": {
+    "article_id": 12,
+    "title": "Addressing CFM Modeling Gaps for Application into NASA’S Future Cutting Edge Missions",
+    "source_url": "https://ntrs.nasa.gov/citations/20240004293",
+    "topic": "space",
+    "seed_name": "Cryogenic Orbital Refueling and Zero Boil-Off Storage",
+    "valid": true,
+    "problems": [],
+    "warnings": [],
+    "breakdown": {
+      "one_line_summary": "This paper highlights recent advancements in modeling cryogenic fluid management and their correlations with space and ground tests for sustained lunar missions.",
+      "problem": "Predictive computational models need to be advanced to enhance the storage and transfer of cryogenic propellant for sustained lunar missions.",
+      "method": "The authors reviewed recent advancements in cryogenic fluid management model development and correlated predictive computational models with data from microgravity and large-scale cryogenic ground experiments.",
+      "key_result": "The paper demonstrated computational model correlations and anchoring against multiple experiments, including on-orbit liquid methane storage, historical and recent sloshing tests, a liquid oxygen transfer test, and an oxygen liquefaction test.",
+      "why_it_matters": "The model developments and tested technologies will prove pivotal for a sustained lunar presence.",
+      "key_terms": [
+        {
+          "term": "cryogenic propellant",
+          "meaning": "Extremely cold liquid fuels used to power spacecraft."
+        },
+        {
+          "term": "In-Situ-Resource-Utilization (ISRU)",
+          "meaning": "Technologies that collect and use local resources found on celestial bodies like the Moon."
+        },
+        {
+          "term": "sloshing",
+          "meaning": "The movement of liquid inside a container or tank."
+        }
+      ],
+      "key_numbers": [
+        "Liquid methane was stored on-orbit for an extended period of five months."
+      ]
+    }
+  },
+  "https://arxiv.org/abs/2402.14750v1": {
+    "article_id": 14,
+    "title": "Testing Spacecraft Formation Flying with Crazyflie Drones as Satellite Surrogates",
+    "source_url": "https://arxiv.org/abs/2402.14750v1",
+    "topic": "space",
+    "seed_name": "CAESAR Center for Autonomous Space Exploration and Research",
+    "valid": true,
+    "problems": [],
+    "warnings": [],
+    "breakdown": {
+      "one_line_summary": "Researchers developed a method to test autonomous spacecraft behavior on Earth using Crazyflie 2.1 drones as satellite substitutes.",
+      "problem": "Testing novel spacecraft autonomy in space can be high risk and prohibitively expensive.",
+      "method": "The researchers used models of Crazyflie 2.1 micro-quadcopter drones to simulate the relative motion dynamics of spacecraft under linearized Clohessy-Wiltshire dynamics in elliptical natural motion, pre-generated docking, and neural network control trajectories.",
+      "key_result": "The authors successfully developed an approach to evaluate autonomous spacecraft behavior using Crazyflie micro-quadcopter drones as terrestrial surrogate platforms.",
+      "why_it_matters": "Autonomy can enable small numbers of human ground operators to manage large satellite constellations and complex missions, and using ground-based drone surrogates provides a way to test this autonomy without the high risk and extreme cost of space testing.",
+      "key_terms": [
+        {
+          "term": "satellite surrogates",
+          "meaning": "Earth-based platforms, like drones, used to stand in for satellites during testing"
+        },
+        {
+          "term": "autonomy",
+          "meaning": "the ability of spacecraft to perform tasks without direct human control"
+        },
+        {
+          "term": "Clohessy-Wiltshire dynamics",
+          "meaning": "a mathematical model used to simulate how spacecraft move relative to each other"
+        }
+      ],
+      "key_numbers": []
+    }
+  },
+  "https://arxiv.org/abs/2507.20034v3": {
+    "article_id": 15,
+    "title": "Digital and Robotic Twinning for Validation of Proximity Operations and Formation Flying",
+    "source_url": "https://arxiv.org/abs/2507.20034v3",
+    "topic": "space",
+    "seed_name": "CAESAR Center for Autonomous Space Exploration and Research",
+    "valid": true,
+    "problems": [],
+    "warnings": [],
+    "breakdown": {
+      "one_line_summary": "Researchers created a unified digital and robotic testing framework to reliably evaluate and verify spacecraft guidance, navigation, and control systems.",
+      "problem": "Verifying spacecraft guidance, navigation, and control (GNC) performance is challenging because the space environment is complex and inaccessible, creating a need to bridge simulation and real-world behavior.",
+      "method": "The authors developed a unified, closed-loop digital and robotic twinning framework featuring a faster-than-real-time digital twin and hardware robotic testbeds (GRAND for RF-based navigation, and TRON/OS for vision-based navigation) to test an integrated multi-modal GNC software stack in a Low Earth Orbit scenario.",
+      "key_result": "The testing showed consistency between software- and hardware-in-the-loop tests with clearly explainable performance deviations, validating the hybrid framework for realistic GNC system verification.",
+      "why_it_matters": "This framework offers a reliable method for realistic assessment and validation of safety-critical spacecraft GNC systems by bridging the gap between simulation and real-world behavior.",
+      "key_terms": [
+        {
+          "term": "GNC",
+          "meaning": "Guidance, Navigation, and Control systems used to direct and stabilize spacecraft."
+        },
+        {
+          "term": "Digital twin",
+          "meaning": "A virtual computer model of a system used for rapid simulation and testing."
+        },
+        {
+          "term": "Robotic testbeds",
+          "meaning": "Physical robotic setups used to test real hardware and sensors under realistic conditions."
+        },
+        {
+          "term": "RPO",
+          "meaning": "Rendezvous and Proximity Operations, referring to maneuvers where spacecraft meet or operate close to one another."
+        }
+      ],
+      "key_numbers": []
+    }
+  },
+  "https://arxiv.org/abs/2509.15491v1": {
+    "article_id": 16,
+    "title": "Explainable AI-Enhanced Supervisory Control for Robust Multi-Agent Robotic Systems",
+    "source_url": "https://arxiv.org/abs/2509.15491v1",
+    "topic": "space",
+    "seed_name": "CAESAR Center for Autonomous Space Exploration and Research",
+    "valid": true,
+    "problems": [],
+    "warnings": [],
+    "breakdown": {
+      "one_line_summary": "Researchers created an explainable AI supervisory control framework to help multi-agent robots operate safely, efficiently, and precisely.",
+      "problem": "Multi-agent robotic systems face uncertain six degrees of freedom rigid-body dynamics, relative motion, and tight tracking needs in safety-critical, resource-constrained environments.",
+      "method": "The researchers combined a timed-automata supervisor, Lyapunov-based and sliding-mode continuous controllers, and an explainable predictor trained on Monte Carlo optimization data, then validated the system using spacecraft formation flying and autonomous underwater vehicles.",
+      "key_result": "In spacecraft validation, the sliding-mode controller achieved submillimeter alignment with 21.7% lower tracking error and 81.4% lower energy consumption compared to Proportional-Derivative baselines, while maintaining bounded errors under stochastic currents in underwater vehicle tests.",
+      "why_it_matters": "The results highlight both the portability and the interpretability of the framework for safety-critical, resource-constrained multi-agent robotics.",
+      "key_terms": [
+        {
+          "term": "timed-automata supervisor",
+          "meaning": "A system component used for safe and auditable switching between operational modes."
+        },
+        {
+          "term": "sliding-mode controller (SMC)",
+          "meaning": "A type of control system used for high precision and rejecting disturbances."
+        },
+        {
+          "term": "six degrees of freedom (6-DOF)",
+          "meaning": "The ability of an object to move in three dimensional space by shifting along three axes and rotating around them."
+        }
+      ],
+      "key_numbers": [
+        "Alignment was achieved at a submillimeter level in spacecraft validation.",
+        "Tracking error was 21.7% lower compared to baseline controllers.",
+        "Energy consumption was 81.4% lower compared to baseline controllers."
+      ]
+    }
+  },
+  "https://arxiv.org/abs/2307.09938v2": {
+    "article_id": 17,
+    "title": "Tracking an Untracked Space Debris After an Inelastic Collision Using Physics Informed Neural Network",
+    "source_url": "https://arxiv.org/abs/2307.09938v2",
+    "topic": "space",
+    "seed_name": "Physics-Informed Neural Networks for LEO Ephemerides",
+    "valid": true,
+    "problems": [],
+    "warnings": [],
+    "breakdown": {
+      "one_line_summary": "Researchers developed a Physics Informed Neural Network approach to track untracked space debris after an inelastic collision with an active satellite.",
+      "problem": "Small-sized space debris below 10 cm is often hard to track with existing methods, increasing the collision risk for satellites in Low Earth Orbits.",
+      "method": "Researchers simulated 8565 inelastic collisions, calculated post-collision velocities, posed state estimation as an optimization problem based on active satellite trajectory deviations, and evaluated Lagrange multiplier, Deep Neural Network, and Physics Informed Neural Network (PINN) methods using RMSE and interquartile range.",
+      "key_result": "The Lagrange multiplier approach provided unsatisfactory state estimation because the system is under-determined, whereas PINN-based methods provided better predictions for the debris's position, velocity, mass, and coefficient of restitution compared to other methods.",
+      "why_it_matters": "Knowing the trajectory of such space debris is crucial to avoid future collisions.",
+      "key_terms": [
+        {
+          "term": "Space debris",
+          "meaning": "Untracked objects in orbit, often smaller than 10 cm, that create collision risks for active satellites."
+        },
+        {
+          "term": "Physics Informed Neural Network (PINN)",
+          "meaning": "A machine learning method designed to solve optimization problems by integrating physical principles."
+        },
+        {
+          "term": "Inelastic collision",
+          "meaning": "A collision event between objects where pre-collision velocities are used to compute post-collision velocities."
+        },
+        {
+          "term": "Coefficient of restitution",
+          "meaning": "A property estimated during collision optimization that describes how objects bounce during an inelastic collision."
+        }
+      ],
+      "key_numbers": [
+        "Small-sized space debris is often below 10 cm."
+      ]
+    }
+  },
+  "https://arxiv.org/abs/2403.19736v1": {
+    "article_id": 18,
+    "title": "Physics-Informed Neural Networks for Satellite State Estimation",
+    "source_url": "https://arxiv.org/abs/2403.19736v1",
+    "topic": "space",
+    "seed_name": "Physics-Informed Neural Networks for LEO Ephemerides",
+    "valid": true,
+    "problems": [],
+    "warnings": [],
+    "breakdown": {
+      "one_line_summary": "Physics-Informed Neural Networks improve satellite state estimation and orbit propagation by modeling unknown anomalous accelerations alongside physics models.",
+      "problem": "High-quality physics models do not well-model several classes of anomalous accelerations experienced by satellites, such as low-thrust electric propulsion used to modify orbits.",
+      "method": "Researchers combined physics models with Deep Neural Networks into Physics-Informed Neural Networks (PINNs) and trained the network to learn unknown accelerations by minimizing observation mean square error.",
+      "key_result": "In a simulation, the PINN outperformed the best-fit physics model by orders of magnitude in both observation residuals and propagation accuracy beyond the observation fit span.",
+      "why_it_matters": "Combining a physics model with a neural network means the machine learning model does not need to learn astrodynamics, leading to more efficient and effective use of machine learning resources.",
+      "key_terms": [
+        {
+          "term": "Physics-Informed Neural Networks (PINNs)",
+          "meaning": "Tools that combine physics models with deep neural networks to approximate functions."
+        },
+        {
+          "term": "Space Domain Awareness (SDA)",
+          "meaning": "The practice or community involved in routinely tracking satellites in orbit."
+        },
+        {
+          "term": "Observation residuals",
+          "meaning": "The differences between observed data points and predicted values from a model."
+        },
+        {
+          "term": "Propagation accuracy",
+          "meaning": "How accurately a model predicts a satellite's orbital state over time past the fitted data."
+        }
+      ],
+      "key_numbers": [
+        "A two-day simulation evaluated an unmodeled acceleration profile on the order of 10^-8 km/s^2.",
+        "The observation residual was 1.00 arcsec for the physics-informed neural network model compared to 123 arcsec for the best-fit physics model.",
+        "After five days, propagation accuracy was 164 km for the physics-informed neural network model compared to 3860 km for the best-fit physics model."
+      ]
+    }
+  },
+  "https://arxiv.org/abs/2606.18386v1": {
+    "article_id": 19,
+    "title": "Reconstructing Galactic Gravitational Potentials from Stellar Kinematics with Physics-Informed Neural Networks",
+    "source_url": "https://arxiv.org/abs/2606.18386v1",
+    "topic": "space",
+    "seed_name": "Physics-Informed Neural Networks for LEO Ephemerides",
+    "valid": true,
+    "problems": [],
+    "warnings": [],
+    "breakdown": {
+      "one_line_summary": "Researchers introduced a physics-informed neural network framework called GalactoPINNS to accurately and interpretably model galactic gravitational potentials.",
+      "problem": "Analytic gravitational potential models struggle to capture complex, non-axisymmetric structures and time-dependent perturbations, whereas neural networks can handle complexity but lack interpretability.",
+      "method": "The researchers developed a physics-informed neural network (PINN) framework, available as the open-source package GalactoPINNS, trained on acceleration measurements. It combines data-driven learning with physical constraints by treating an analytic model as a prior and learning corrections on top of it, while also including a Bayesian neural network for uncertainty estimates and a time-dependent extension.",
+      "key_result": "The framework achieved sub-percent acceleration errors and orbit reconstruction that consistently outperformed analytic baselines when tested on systems ranging from controlled analytic halos to cosmological simulations of Milky Way-like galaxies.",
+      "why_it_matters": "The approach retains physical interpretability while flexibly representing realistic galactic potentials, making it well suited for Milky Way modeling and dynamical inference in current and upcoming large-scale surveys.",
+      "key_terms": [
+        {
+          "term": "physics-informed neural network (PINN)",
+          "meaning": "A neural network framework that combines data-driven learning with embedded physical constraints."
+        },
+        {
+          "term": "gravitational potential",
+          "meaning": "A feature of a galaxy that encodes its mass distribution, formation history, and dark matter halo structure."
+        },
+        {
+          "term": "GalactoPINNS",
+          "meaning": "An open-source package that implements the researchers' physics-informed neural network framework."
+        }
+      ],
+      "key_numbers": []
+    }
+  },
+  "https://ntrs.nasa.gov/citations/20210020630": {
+    "article_id": 21,
+    "title": "Towards Physics Guided Optical Flow for Tracking Atmospheric Motion",
+    "source_url": "https://ntrs.nasa.gov/citations/20210020630",
+    "topic": "space",
+    "seed_name": "Physics-Informed Neural Networks for LEO Ephemerides",
+    "valid": true,
+    "problems": [],
+    "warnings": [],
+    "breakdown": {
+      "one_line_summary": "Researchers evaluated physics-guided convolutional neural networks using satellite data and optical flow to predict atmospheric wind motion and cloud heights.",
+      "problem": "Observing atmospheric 3D winds is critical for improving short-range and long-range weather forecasting.",
+      "method": "The researchers compared state-of-the-art convolutional neural networks for optical flow in a semi-supervised, physics-guided deep learning framework. They used wind vectors from high-resolution numerical simulations for supervised learning, fine-tuned the model by warping and reconstructing full-disk GOES-16 satellite images, and used CALIPSO satellite labels to predict cloud height from 16-band geostationary images.",
+      "key_result": "The authors presented evaluation results for predicting both horizontal atmospheric motion vectors and vertical cloud heights on held-out time periods and secondary datasets.",
+      "why_it_matters": "Improvements in short-range and long-range forecasting directly apply to research in areas such as convective processes, wildfire plumes, and tornado prediction.",
+      "key_terms": [
+        {
+          "term": "Atmospheric Motion Vectors (AMVs)",
+          "meaning": "A passively sensed measurement used to quantify horizontal atmospheric movement and cloud heights."
+        },
+        {
+          "term": "Dense optical flow",
+          "meaning": "A technique used to estimate motion by tracking individual pixels across images."
+        },
+        {
+          "term": "Semi-supervised learning",
+          "meaning": "A training approach that combines supervised learning on simulation data with fine-tuning on image reconstruction."
+        }
+      ],
+      "key_numbers": []
+    }
+  },
+  "https://ntrs.nasa.gov/citations/20230018600": {
+    "article_id": 22,
+    "title": "Space Based Solar Power",
+    "source_url": "https://ntrs.nasa.gov/citations/20230018600",
+    "topic": "space",
+    "seed_name": "Earth Digital Twin and Space-Based Solar Power",
+    "valid": true,
+    "problems": [],
+    "warnings": [],
+    "breakdown": {
+      "one_line_summary": "This study evaluates the potential benefits, challenges, and options for NASA to engage with growing global interest in space based solar power.",
+      "problem": "NASA needs to determine whether and how to engage with space based solar power amid growing global interest, competing views from experts, and current technical and cost barriers.",
+      "method": "Researchers evaluated the potential benefits, challenges, and options for NASA, specifically assessing the operation of space based solar power systems in the year 2050 through the lens of NASA's mission to innovate for humanity's benefit.",
+      "key_result": "While space based solar power is generally understood to be technically infeasible and cost prohibitive today, the study assesses its future operation in 2050 to help NASA weigh whether and how to support its development.",
+      "why_it_matters": "Part of NASA's mission is to innovate for the benefit of humanity, which serves as the lens for deciding whether and how the Agency should support space based solar power development.",
+      "key_terms": [
+        {
+          "term": "space based solar power (SBSP)",
+          "meaning": "A process that involves collecting solar energy in space, transmitting it to Earth, converting it to electricity, and storing or delivering it to the grid."
+        },
+        {
+          "term": "proponents",
+          "meaning": "People who argue that SBSP could deliver large amounts of electricity with lower greenhouse gas emissions and boost the space economy."
+        },
+        {
+          "term": "skeptics",
+          "meaning": "People who argue that SBSP lacks a clear development path, causes environmental damage, and diverts money from existing Earth-based solutions."
+        }
+      ],
+      "key_numbers": []
+    }
+  },
+  "https://ntrs.nasa.gov/citations/20220014049": {
+    "article_id": 23,
+    "title": "Methodology Report of Cost Benefit Analysis of Space Based Solar Power",
+    "source_url": "https://ntrs.nasa.gov/citations/20220014049",
+    "topic": "space",
+    "seed_name": "Earth Digital Twin and Space-Based Solar Power",
+    "valid": true,
+    "problems": [],
+    "warnings": [],
+    "breakdown": {
+      "one_line_summary": "This report presents a methodology for comparing the fiscal and environmental costs and benefits of space-based solar power to other sustainable energy sources.",
+      "problem": "With renewed interest in space-based solar power, key system parameters need to be updated to current performance levels, and its financial and environmental impacts compared to other energy sources must be evaluated.",
+      "method": "The researchers developed a methodology and approach using models to evaluate fiscal and environmental impacts, identify sensitive design parameters, and update key system parameters.",
+      "key_result": "The models identify sensitive design parameters and evaluate costs and benefits to help provide leadership with context on the relative value of pursuing space-based solar power technologies.",
+      "why_it_matters": "Understanding the value of space-based solar power matters because governments, businesses, and universities are interested in using it for persistent space operations and achieving carbon neutrality targets.",
+      "key_terms": [
+        {
+          "term": "Space-based solar power (SBSP)",
+          "meaning": "The concept of collecting power in space and transmitting it wirelessly to Earth or other locations in space."
+        },
+        {
+          "term": "Grid-scale energy sources",
+          "meaning": "Energy sources capable of supplying power to a large electricity grid."
+        }
+      ],
+      "key_numbers": [
+        "Hundreds of millions of dollars have been donated to universities to advance the technical state of the art."
+      ]
+    }
+  },
+  "https://ntrs.nasa.gov/citations/20240008752": {
+    "article_id": 24,
+    "title": "Space Based Solar Power Study",
+    "source_url": "https://ntrs.nasa.gov/citations/20240008752",
+    "topic": "space",
+    "seed_name": "Earth Digital Twin and Space-Based Solar Power",
+    "valid": true,
+    "problems": [],
+    "warnings": [],
+    "breakdown": {
+      "one_line_summary": "A study evaluated space-based solar power designs and found that while their greenhouse gas emissions may be comparable to terrestrial alternatives, their costs may be 12 to 80 times higher.",
+      "problem": "Evaluating the potential benefits, challenges, and options for NASA to engage with growing global interest in space-based solar power as experts debate its benefits.",
+      "method": "Researchers performed a first order lifecycle study comparing two representative 2 GW space-based solar power designs presumed to begin in 2050 against terrestrial renewable electricity technologies in terms of lifecycle cost of electricity and greenhouse gas emission intensity.",
+      "key_result": "Space-based solar power designs may produce lifecycle greenhouse gas emissions comparable to terrestrial alternatives, but they may have lifecycle costs 12 to 80 times higher unless significant cost and capability improvements in launch and manufacturing are achieved.",
+      "why_it_matters": "More organizations globally are beginning space-based solar power technology development programs while experts in the aerospace and energy sectors debate its benefits.",
+      "key_terms": [
+        {
+          "term": "Space based solar power (SBSP)",
+          "meaning": "Collecting solar energy in space, transmitting it to Earth, converting it to electricity, and delivering it to the grid or batteries."
+        },
+        {
+          "term": "Lifecycle GHG emission intensity",
+          "meaning": "The total amount of greenhouse gas emissions released per unit of electricity produced over the full life of a system."
+        },
+        {
+          "term": "Terrestrial renewable electricity",
+          "meaning": "Electricity generated on Earth using renewable energy sources."
+        }
+      ],
+      "key_numbers": [
+        "The representative space-based solar power designs were evaluated for 2 GW of utility-scale power generation.",
+        "The lifecycle costs per unit of electricity for the space-based solar power designs may be 12 to 80 times higher than terrestrial alternatives."
+      ]
+    }
+  },
+  "https://ntrs.nasa.gov/citations/20250000841": {
+    "article_id": 9,
+    "title": "Key Design Trades for a Near-term Lunar Fission Surface Power System",
+    "source_url": "https://ntrs.nasa.gov/citations/20250000841",
+    "topic": "space",
+    "seed_name": "Fission Surface Power Initiative",
+    "valid": true,
+    "problems": [],
+    "warnings": [],
+    "breakdown": {
+      "one_line_summary": "A government team developed an independent design approach and evaluated design trades for a 40 kWe lunar fission surface power system.",
+      "problem": "NASA needed an independent government design approach for a 40 kWe lunar fission surface power system that followed the same requirements and goals given to contractor teams.",
+      "method": "A government team formed by NASA GRC, LANL, and INL developed an independent design concept, where GRC handled power conversion, heat rejection, power management & distribution, and mission integration, while LANL and INL handled the reactor and shielding.",
+      "key_result": "The paper provides a summary of the key technology options, system-level trades, and mission-level concept-of-operations for the power system.",
+      "why_it_matters": "The representative concepts developed in the study can be used in NASA architecture studies, help guide government technology investments, and inform future requirements definition.",
+      "key_terms": [
+        {
+          "term": "Fission Surface Power (FSP)",
+          "meaning": "A system that uses nuclear fission to produce electrical power on a planetary surface."
+        },
+        {
+          "term": "Heat rejection",
+          "meaning": "The process of getting rid of unused or waste heat from a power system."
+        },
+        {
+          "term": "Concept-of-operations",
+          "meaning": "A description of how a system will be used and operated during a mission."
+        }
+      ],
+      "key_numbers": [
+        "The conceptual design study targeted a power output of 40 kWe."
+      ]
+    }
   }
 }

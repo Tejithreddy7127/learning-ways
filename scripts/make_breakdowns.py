@@ -84,10 +84,21 @@ def is_retryable(code):
     return code == 429 or (isinstance(code, int) and code >= 500)
 
 
+class QuotaExhausted(RuntimeError):
+    """Every model answered 429: the free quota (per minute or per day) is used up."""
+
+
+def short_reason(err):
+    text = str(getattr(err, "message", "") or err)
+    return " ".join(text.split())[:200]
+
+
 def ask_json(prompt, retries=None):
-    """Ask Gemini for JSON; retry when busy and fall back to the next model."""
+    """Ask Gemini for JSON; retry when busy and fall back to the next model.
+    A 429 (quota) is NOT retried on the same model, because that only wastes quota."""
     retries = retries or config.RETRIES_PER_MODEL
     gen_config = types.GenerateContentConfig(response_mime_type="application/json")
+    rate_limited = 0
     for model in config.GEMINI_MODELS:
         for attempt in range(retries):
             try:
@@ -99,16 +110,23 @@ def ask_json(prompt, retries=None):
                 log.warning("   %s: reply was not valid JSON (attempt %d/%d)",
                             model, attempt + 1, retries)
             except (errors.ServerError, errors.ClientError) as err:
+                if err.code == 429:
+                    rate_limited += 1
+                    log.warning("   %s: limit reached (429). %s", model, short_reason(err))
+                    time.sleep(config.RATE_LIMIT_WAIT_SECONDS)
+                    break   # try the next model instead of hammering this one
                 if not is_retryable(err.code):
                     raise
                 log.warning("   %s busy, code %s (attempt %d/%d)",
                             model, err.code, attempt + 1, retries)
-                base = config.RATE_LIMIT_WAIT_SECONDS if err.code == 429 else config.RETRY_WAIT_SECONDS
-                time.sleep(base * (attempt + 1))
+                time.sleep(config.RETRY_WAIT_SECONDS * (attempt + 1))
             except Exception as err:  # timeouts and network problems
                 log.warning("   %s: %s (attempt %d/%d)",
                             model, type(err).__name__, attempt + 1, retries)
                 time.sleep(config.RETRY_WAIT_SECONDS)
+    if rate_limited == len(config.GEMINI_MODELS):
+        raise QuotaExhausted("every Gemini model refused with 429, so the free quota "
+                             "(per minute or per day) looks used up")
     raise RuntimeError("no usable answer from any model right now")
 
 
@@ -170,26 +188,35 @@ def check_warnings(breakdown, title, abstract):
 
 # ---------- running ----------
 
-def process_once(articles, results, out_file, pause):
-    """One pass over the papers that are not done yet. Returns True if it stopped early."""
+def process_once(articles, results, out_file, pause, limit=None):
+    """One pass over the papers that are not done yet.
+    Returns (status, completed). status is 'done', 'limit', 'quota' or 'failed'."""
     todo = [a for a in articles if not results.get(a["source_url"], {}).get("valid")]
     log.info("%d papers: %d already done, %d to do\n",
              len(articles), len(articles) - len(todo), len(todo))
 
     failures = 0
+    completed = 0
     for n, a in enumerate(todo, 1):
+        if limit is not None and completed >= limit:
+            log.info("\nReached the limit of %d new papers for this run.", limit)
+            return "limit", completed
         log.info("[%d/%d] %s", n, len(todo), a["title"][:80])
         prompt = PROMPT.replace("<<TITLE>>", a["title"]).replace("<<ABSTRACT>>", a["summary"])
         try:
             breakdown = ask_json(prompt)
+        except QuotaExhausted as err:
+            log.warning("\n%s", err)
+            return "quota", completed
         except Exception as err:
             failures += 1
             log.warning("   failed (%s): %s", type(err).__name__, err)
             if failures >= config.STOP_AFTER_FAILURES:
                 log.warning("\nGemini keeps failing in this round.")
-                return True
+                return "failed", completed
             continue
         failures = 0
+        completed += 1
 
         problems = validate_breakdown(breakdown)
         warnings = [] if problems else check_warnings(breakdown, a["title"], a["summary"])
@@ -208,29 +235,42 @@ def process_once(articles, results, out_file, pause):
         status = "ok" if not problems else f"INVALID {problems}"
         log.info("   %s%s", status, f"  | CHECK BY HAND: {warnings}" if warnings else "")
         time.sleep(pause)
-    return False
+    return "done", completed
 
 
-def main(articles_file=None, out_file=None, pause=None, wait=None, max_rounds=None):
+def main(articles_file=None, out_file=None, pause=None, wait=None, max_rounds=None, limit=None):
     articles_file = articles_file or config.ARTICLES_FILE
     out_file = out_file or config.BREAKDOWNS_FILE
     pause = config.PAUSE_BETWEEN_PAPERS if pause is None else pause
     wait = config.ROUND_WAIT_SECONDS if wait is None else wait
     max_rounds = config.MAX_ROUNDS if max_rounds is None else max_rounds
+    limit = config.MAX_NEW_PER_RUN if limit is None else limit
 
     articles = load_json(articles_file)
     results = load_json(out_file, {})
 
     try:
+        quota_strikes = 0
         for round_no in range(1, max_rounds + 1):
-            stopped = process_once(articles, results, out_file, pause)
-            if not stopped:
+            status, completed = process_once(articles, results, out_file, pause, limit)
+            if status in ("done", "limit"):
                 break
+            if status == "quota":
+                quota_strikes = quota_strikes + 1 if completed == 0 else 1
+                if quota_strikes >= 2:
+                    log.warning("Your free Gemini quota looks used up. Stopping so no more "
+                                "of it is wasted. Progress is saved; run the script again "
+                                "later today or tomorrow.")
+                    break
+                pause_before_retry = config.QUOTA_COOLDOWN_SECONDS
+            else:
+                quota_strikes = 0
+                pause_before_retry = wait
             if round_no < max_rounds:
-                log.info("Waiting %d minutes, then trying again (round %d of %d). "
+                log.info("Waiting %d seconds, then trying again (round %d of %d). "
                          "Press Ctrl+C to stop; progress is saved.\n",
-                         wait // 60, round_no + 1, max_rounds)
-                time.sleep(wait)
+                         pause_before_retry, round_no + 1, max_rounds)
+                time.sleep(pause_before_retry)
             else:
                 log.warning("Gave up after %d rounds. Run the script again later.", max_rounds)
     except KeyboardInterrupt:

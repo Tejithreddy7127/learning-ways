@@ -38,3 +38,5 @@ PAUSE_BETWEEN_PAPERS = 10
 STOP_AFTER_FAILURES = 2          # end a round early after this many failures in a row
 ROUND_WAIT_SECONDS = 600         # then wait 10 minutes and try the remaining papers
 MAX_ROUNDS = 6                   # about an hour of trying; Ctrl+C stops sooner
+QUOTA_COOLDOWN_SECONDS = 90      # after a 429 from every model, wait this long and try once more
+MAX_NEW_PER_RUN = None           # e.g. 4 = process at most 4 new papers per run (protects a small daily quota)

@@ -293,5 +293,94 @@ class BreakdownRunTests(unittest.TestCase):
         self.assertEqual(sum(r["valid"] for r in results.values()), 1)
 
 
+class QuotaTests(unittest.TestCase):
+    def setUp(self):
+        patcher = mock.patch.object(mb.time, "sleep", lambda *_: None)
+        patcher.start()
+        self.addCleanup(patcher.stop)
+        self.original_client = mb.client
+        self.addCleanup(setattr, mb, "client", self.original_client)
+        self.original_ask = mb.ask_json
+        self.addCleanup(setattr, mb, "ask_json", self.original_ask)
+
+    def make_files(self, n):
+        tmp = Path(tempfile.mkdtemp())
+        arts = [{"id": i, "title": f"Paper {i}", "summary": "Samples ran for 56 days.",
+                 "source_url": f"https://x/{i}", "topic": "t", "seed_name": "s"}
+                for i in range(1, n + 1)]
+        (tmp / "a.json").write_text(json.dumps(arts), encoding="utf-8")
+        return tmp
+
+    def fake_client(self, function):
+        mb.client = pytypes.SimpleNamespace(
+            models=pytypes.SimpleNamespace(generate_content=function))
+
+    def test_429_on_every_model_raises_quota_exhausted_without_hammering(self):
+        calls = []
+
+        def generate(model, contents, config):
+            calls.append(model)
+            raise FakeClientError(429)
+
+        self.fake_client(generate)
+        with self.assertRaises(mb.QuotaExhausted):
+            mb.ask_json("prompt")
+        self.assertEqual(len(calls), len(config.GEMINI_MODELS))   # one call per model, no retries
+
+    def test_429_on_first_model_falls_back_to_the_second(self):
+        calls = []
+
+        def generate(model, contents, config):
+            calls.append(model)
+            if len(calls) == 1:
+                raise FakeClientError(429)
+            return pytypes.SimpleNamespace(text=json.dumps(GOOD_BREAKDOWN))
+
+        self.fake_client(generate)
+        self.assertEqual(mb.ask_json("prompt"), GOOD_BREAKDOWN)
+        self.assertEqual(len(calls), 2)
+
+    def test_run_stops_early_when_quota_is_used_up(self):
+        tmp = self.make_files(3)
+        calls = []
+
+        def quota(prompt):
+            calls.append(prompt)
+            raise mb.QuotaExhausted("used up")
+
+        mb.ask_json = quota
+        results = mb.main(tmp / "a.json", tmp / "o.json", pause=0, wait=0, max_rounds=6)
+        self.assertEqual(results, {})
+        self.assertEqual(len(calls), 2)   # one try, one cooldown retry, then it stops
+
+    def test_quota_after_some_progress_gets_one_more_try(self):
+        tmp = self.make_files(3)
+        state = {"n": 0}
+
+        def sometimes(prompt):
+            state["n"] += 1
+            if state["n"] == 2:
+                raise mb.QuotaExhausted("per-minute limit")
+            return GOOD_BREAKDOWN
+
+        mb.ask_json = sometimes
+        results = mb.main(tmp / "a.json", tmp / "o.json", pause=0, wait=0, max_rounds=6)
+        self.assertEqual(len(results), 3)
+        self.assertTrue(all(r["valid"] for r in results.values()))
+
+    def test_limit_caps_the_number_of_new_papers_per_run(self):
+        tmp = self.make_files(5)
+        asked = []
+
+        def ok(prompt):
+            asked.append(prompt)
+            return GOOD_BREAKDOWN
+
+        mb.ask_json = ok
+        results = mb.main(tmp / "a.json", tmp / "o.json", pause=0, wait=0, max_rounds=1, limit=2)
+        self.assertEqual(len(asked), 2)
+        self.assertEqual(sum(r["valid"] for r in results.values()), 2)
+
+
 if __name__ == "__main__":
     unittest.main()

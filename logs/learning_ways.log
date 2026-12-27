@@ -1,0 +1,183 @@
+2026-12-27 11:07:45,268 [collect] [1] DRACO Nuclear Thermal Propulsion Program
+2026-12-27 11:07:50,145 [collect]    arXiv: 10 found, 0 kept
+2026-12-27 11:07:55,330 [collect]    NASA:  9 found, 2 kept
+2026-12-27 11:07:55,330 [collect] [2] POSITIVE Porous Lightweight Material Development
+2026-12-27 11:07:59,373 [collect]    arXiv: 10 found, 1 kept
+2026-12-27 11:08:03,914 [collect]    NASA:  5 found, 1 kept
+2026-12-27 11:08:03,915 [collect] [3] Lunar Concrete with Visual Indicator of Radiation Damage
+2026-12-27 11:08:08,198 [collect]    arXiv: 11 found, 0 kept
+2026-12-27 11:08:12,671 [collect]    NASA:  10 found, 2 kept
+2026-12-27 11:08:12,671 [collect] [4] Fission Surface Power Initiative
+2026-12-27 11:08:17,274 [collect]    arXiv: 10 found, 0 kept
+2026-12-27 11:08:22,129 [collect]    NASA:  10 found, 3 kept
+2026-12-27 11:08:22,129 [collect] [5] Cryogenic Orbital Refueling and Zero Boil-Off Storage
+2026-12-27 11:08:26,608 [collect]    arXiv: 10 found, 1 kept
+2026-12-27 11:08:31,252 [collect]    NASA:  10 found, 3 kept
+2026-12-27 11:08:31,253 [collect] [6] CAESAR Center for Autonomous Space Exploration and Research
+2026-12-27 11:08:31,903 [collect]    arXiv: 9 found, 3 kept
+2026-12-27 11:08:36,354 [collect]    NASA:  10 found, 0 kept
+2026-12-27 11:08:36,355 [collect] [7] Physics-Informed Neural Networks for LEO Ephemerides
+2026-12-27 11:08:37,002 [collect]    arXiv: 10 found, 3 kept
+2026-12-27 11:08:41,316 [collect]    NASA:  2 found, 2 kept
+2026-12-27 11:08:41,317 [collect] [8] Earth Digital Twin and Space-Based Solar Power
+2026-12-27 11:08:42,759 [collect]    arXiv: 10 found, 0 kept
+2026-12-27 11:08:47,627 [collect]    NASA:  10 found, 3 kept
+2026-12-27 11:08:47,641 [collect] 
+Done: 19 papers saved to data\articles.json
+2026-12-27 11:08:47,641 [collect] 4 paper(s) skipped because they are in the exclude list
+2026-12-27 11:09:05,034 [breakdowns] 19 papers: 5 already done, 14 to do
+
+2026-12-27 11:09:05,035 [breakdowns] [1/14] Key Design Trades for a Near-term Lunar Fission Surface Power System
+2026-12-27 11:09:05,783 [breakdowns]    gemini-3.5-flash busy, code 429 (attempt 1/3)
+2026-12-27 11:09:36,498 [breakdowns]    gemini-3.5-flash busy, code 429 (attempt 2/3)
+2026-12-27 11:10:36,791 [breakdowns]    gemini-3.5-flash busy, code 429 (attempt 3/3)
+2026-12-27 11:12:07,347 [breakdowns]    gemini-3.7-flash busy, code 429 (attempt 1/3)
+2026-12-27 11:12:37,754 [breakdowns]    gemini-3.7-flash busy, code 429 (attempt 2/3)
+2026-12-27 11:13:38,115 [breakdowns]    gemini-3.7-flash busy, code 429 (attempt 3/3)
+2026-12-27 11:15:08,571 [breakdowns]    gemini-3.8-flash busy, code 429 (attempt 1/3)
+2026-12-27 11:15:38,864 [breakdowns]    gemini-3.8-flash busy, code 429 (attempt 2/3)
+2026-12-27 11:16:39,179 [breakdowns]    gemini-3.8-flash busy, code 429 (attempt 3/3)
+2026-12-27 11:18:09,180 [breakdowns]    failed (RuntimeError): no usable answer from any model right now
+2026-12-27 11:18:09,180 [breakdowns] [2/14] Electrical capacitance volume sensor for microgravity mass gauging: Advancements
+2026-12-27 11:18:09,625 [breakdowns]    gemini-3.5-flash busy, code 429 (attempt 1/3)
+2026-12-27 11:18:40,150 [breakdowns]    gemini-3.5-flash busy, code 429 (attempt 2/3)
+2026-12-27 11:19:40,441 [breakdowns]    gemini-3.5-flash busy, code 429 (attempt 3/3)
+2026-12-27 11:21:10,775 [breakdowns]    gemini-3.7-flash busy, code 429 (attempt 1/3)
+2026-12-27 11:21:41,215 [breakdowns]    gemini-3.7-flash busy, code 429 (attempt 2/3)
+2026-12-27 11:22:41,511 [breakdowns]    gemini-3.7-flash busy, code 429 (attempt 3/3)
+2026-12-27 11:24:11,816 [breakdowns]    gemini-3.8-flash busy, code 429 (attempt 1/3)
+2026-12-27 11:24:42,064 [breakdowns]    gemini-3.8-flash busy, code 429 (attempt 2/3)
+2026-12-27 11:25:42,493 [breakdowns]    gemini-3.8-flash busy, code 429 (attempt 3/3)
+2026-12-27 11:27:12,493 [breakdowns]    failed (RuntimeError): no usable answer from any model right now
+2026-12-27 11:27:12,494 [breakdowns] 
+Gemini keeps failing in this round.
+2026-12-27 11:27:12,494 [breakdowns] Waiting 10 minutes, then trying again (round 2 of 6). Press Ctrl+C to stop; progress is saved.
+
+2026-12-27 11:27:39,836 [breakdowns] 
+Stopped by you. Progress is saved; run the script again to continue.
+2026-12-27 11:27:39,839 [breakdowns] 
+Summary: 5 of 19 papers have a valid breakdown (14 still to do)
+2026-12-27 11:27:39,839 [breakdowns] 1 breakdown(s) have warnings, check these against the abstract:
+2026-12-27 11:27:39,839 [breakdowns]   - A Deployable 40 kWe Lunar Fission Surface Power Concept
+2026-12-27 11:27:39,840 [breakdowns] Saved to data\breakdowns.json
+2026-12-27 11:28:27,844 [collect] [1] DRACO Nuclear Thermal Propulsion Program
+2026-12-27 11:28:31,200 [collect]    arXiv: 10 found, 0 kept
+2026-12-27 11:28:36,258 [collect]    NASA:  9 found, 2 kept
+2026-12-27 11:28:36,258 [collect] [2] POSITIVE Porous Lightweight Material Development
+2026-12-27 11:28:39,569 [collect]    arXiv: 10 found, 1 kept
+2026-12-27 11:28:44,144 [collect]    NASA:  5 found, 1 kept
+2026-12-27 11:28:44,144 [collect] [3] Lunar Concrete with Visual Indicator of Radiation Damage
+2026-12-27 11:28:47,405 [collect]    arXiv: 11 found, 0 kept
+2026-12-27 11:28:51,944 [collect]    NASA:  10 found, 2 kept
+2026-12-27 11:28:51,944 [collect] [4] Fission Surface Power Initiative
+2026-12-27 11:28:55,210 [collect]    arXiv: 10 found, 0 kept
+2026-12-27 11:28:59,968 [collect]    NASA:  10 found, 3 kept
+2026-12-27 11:28:59,969 [collect] [5] Cryogenic Orbital Refueling and Zero Boil-Off Storage
+2026-12-27 11:29:03,238 [collect]    arXiv: 10 found, 1 kept
+2026-12-27 11:29:07,747 [collect]    NASA:  10 found, 3 kept
+2026-12-27 11:29:07,747 [collect] [6] CAESAR Center for Autonomous Space Exploration and Research
+2026-12-27 11:29:07,876 [collect]    arXiv: 9 found, 3 kept
+2026-12-27 11:29:12,466 [collect]    NASA:  10 found, 0 kept
+2026-12-27 11:29:12,467 [collect] [7] Physics-Informed Neural Networks for LEO Ephemerides
+2026-12-27 11:29:12,607 [collect]    arXiv: 10 found, 3 kept
+2026-12-27 11:29:16,797 [collect]    NASA:  2 found, 2 kept
+2026-12-27 11:29:16,798 [collect] [8] Earth Digital Twin and Space-Based Solar Power
+2026-12-27 11:29:16,952 [collect]    arXiv: 10 found, 0 kept
+2026-12-27 11:29:21,482 [collect]    NASA:  10 found, 3 kept
+2026-12-27 11:29:21,485 [collect] 
+Done: 19 papers saved to data\articles.json
+2026-12-27 11:29:21,485 [collect] 4 paper(s) skipped because they are in the exclude list
+2026-12-27 11:31:04,589 [collect] [1] DRACO Nuclear Thermal Propulsion Program
+2026-12-27 11:31:07,977 [collect]    arXiv: 10 found, 0 kept
+2026-12-27 11:31:12,932 [collect]    NASA:  9 found, 2 kept
+2026-12-27 11:31:12,932 [collect] [2] POSITIVE Porous Lightweight Material Development
+2026-12-27 11:31:16,220 [collect]    arXiv: 10 found, 1 kept
+2026-12-27 11:31:20,593 [collect]    NASA:  5 found, 1 kept
+2026-12-27 11:31:20,593 [collect] [3] Lunar Concrete with Visual Indicator of Radiation Damage
+2026-12-27 11:31:23,883 [collect]    arXiv: 11 found, 0 kept
+2026-12-27 11:31:28,383 [collect]    NASA:  10 found, 2 kept
+2026-12-27 11:31:28,383 [collect] [4] Fission Surface Power Initiative
+2026-12-27 11:31:31,682 [collect]    arXiv: 10 found, 0 kept
+2026-12-27 11:31:36,455 [collect]    NASA:  10 found, 3 kept
+2026-12-27 11:31:36,455 [collect] [5] Cryogenic Orbital Refueling and Zero Boil-Off Storage
+2026-12-27 11:31:39,823 [collect]    arXiv: 10 found, 1 kept
+2026-12-27 11:31:44,407 [collect]    NASA:  10 found, 3 kept
+2026-12-27 11:31:44,407 [collect] [6] CAESAR Center for Autonomous Space Exploration and Research
+2026-12-27 11:31:44,554 [collect]    arXiv: 9 found, 3 kept
+2026-12-27 11:31:49,035 [collect]    NASA:  10 found, 0 kept
+2026-12-27 11:31:49,035 [collect] [7] Physics-Informed Neural Networks for LEO Ephemerides
+2026-12-27 11:31:49,172 [collect]    arXiv: 10 found, 3 kept
+2026-12-27 11:31:53,399 [collect]    NASA:  2 found, 2 kept
+2026-12-27 11:31:53,400 [collect] [8] Earth Digital Twin and Space-Based Solar Power
+2026-12-27 11:31:53,541 [collect]    arXiv: 10 found, 0 kept
+2026-12-27 11:31:58,174 [collect]    NASA:  10 found, 3 kept
+2026-12-27 11:31:58,178 [collect] 
+Done: 19 papers saved to data\articles.json
+2026-12-27 11:31:58,178 [collect] 4 paper(s) skipped because they are in the exclude list
+2026-12-27 11:32:40,073 [breakdowns] 19 papers: 5 already done, 14 to do
+
+2026-12-27 11:32:40,073 [breakdowns] [1/14] Key Design Trades for a Near-term Lunar Fission Surface Power System
+2026-12-27 11:32:40,621 [breakdowns]    gemini-3.5-flash: limit reached (429). You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, h
+2026-12-27 11:33:10,900 [breakdowns]    gemini-3.7-flash: limit reached (429). You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, h
+2026-12-27 11:33:17,817 [breakdowns] 
+Stopped by you. Progress is saved; run the script again to continue.
+2026-12-27 11:33:17,818 [breakdowns] 
+Summary: 5 of 19 papers have a valid breakdown (14 still to do)
+2026-12-27 11:33:17,819 [breakdowns] 1 breakdown(s) have warnings, check these against the abstract:
+2026-12-27 11:33:17,819 [breakdowns]   - A Deployable 40 kWe Lunar Fission Surface Power Concept
+2026-12-27 11:33:17,819 [breakdowns] Saved to data\breakdowns.json
+2026-12-27 13:48:01,124 [breakdowns] 19 papers: 5 already done, 14 to do
+
+2026-12-27 13:48:01,126 [breakdowns] [1/14] Key Design Trades for a Near-term Lunar Fission Surface Power System
+2026-12-27 13:48:08,149 [breakdowns]    gemini-3.5-flash busy, code 503 (attempt 1/3)
+2026-12-27 13:48:14,316 [breakdowns]    gemini-3.5-flash busy, code 503 (attempt 2/3)
+2026-12-27 13:48:28,766 [breakdowns]    gemini-3.5-flash busy, code 503 (attempt 3/3)
+2026-12-27 13:49:42,747 [breakdowns]    gemini-3.7-flash busy, code 504 (attempt 1/3)
+2026-12-27 13:49:50,824 [breakdowns]    gemini-3.7-flash busy, code 503 (attempt 2/3)
+2026-12-27 13:50:20,136 [breakdowns]    gemini-3.7-flash: reply was not valid JSON (attempt 3/3)
+2026-12-27 13:51:18,916 [breakdowns]    gemini-3.8-flash busy, code 504 (attempt 1/3)
+2026-12-27 13:51:26,633 [breakdowns]    gemini-3.8-flash busy, code 503 (attempt 2/3)
+2026-12-27 13:52:35,324 [breakdowns]    gemini-3.8-flash busy, code 504 (attempt 3/3)
+2026-12-27 13:52:50,325 [breakdowns]    failed (RuntimeError): no usable answer from any model right now
+2026-12-27 13:52:50,325 [breakdowns] [2/14] Electrical capacitance volume sensor for microgravity mass gauging: Advancements
+2026-12-27 13:53:12,078 [breakdowns]    ok
+2026-12-27 13:53:22,079 [breakdowns] [3/14] The Zero-Boil-Off Tank Experiment – Effect of Noncondensable Gas Pressurants
+2026-12-27 13:53:40,539 [breakdowns]    ok
+2026-12-27 13:53:50,540 [breakdowns] [4/14] Addressing CFM Modeling Gaps for Application into NASA’S Future Cutting Edge Mis
+2026-12-27 13:54:15,904 [breakdowns]    ok
+2026-12-27 13:54:25,905 [breakdowns] [5/14] Testing Spacecraft Formation Flying with Crazyflie Drones as Satellite Surrogate
+2026-12-27 13:55:02,919 [breakdowns]    ok
+2026-12-27 13:55:12,920 [breakdowns] [6/14] Digital and Robotic Twinning for Validation of Proximity Operations and Formatio
+2026-12-27 13:55:56,021 [breakdowns]    ok
+2026-12-27 13:56:06,022 [breakdowns] [7/14] Explainable AI-Enhanced Supervisory Control for Robust Multi-Agent Robotic Syste
+2026-12-27 13:56:28,623 [breakdowns]    ok
+2026-12-27 13:56:38,624 [breakdowns] [8/14] Tracking an Untracked Space Debris After an Inelastic Collision Using Physics In
+2026-12-27 13:57:37,798 [breakdowns]    gemini-3.5-flash busy, code 504 (attempt 1/3)
+2026-12-27 13:58:19,625 [breakdowns]    ok
+2026-12-27 13:58:29,626 [breakdowns] [9/14] Physics-Informed Neural Networks for Satellite State Estimation
+2026-12-27 13:58:53,971 [breakdowns]    ok
+2026-12-27 13:59:03,971 [breakdowns] [10/14] Reconstructing Galactic Gravitational Potentials from Stellar Kinematics with Ph
+2026-12-27 13:59:41,985 [breakdowns]    ok
+2026-12-27 13:59:51,986 [breakdowns] [11/14] Towards Physics Guided Optical Flow for Tracking Atmospheric Motion
+2026-12-27 14:00:28,518 [breakdowns]    ok
+2026-12-27 14:00:38,519 [breakdowns] [12/14] Space Based Solar Power
+2026-12-27 14:01:07,735 [breakdowns]    ok
+2026-12-27 14:01:17,736 [breakdowns] [13/14] Methodology Report of Cost Benefit Analysis of Space Based Solar Power
+2026-12-27 14:02:17,342 [breakdowns]    gemini-3.5-flash busy, code 504 (attempt 1/3)
+2026-12-27 14:02:50,910 [breakdowns]    ok
+2026-12-27 14:03:00,910 [breakdowns] [14/14] Space Based Solar Power Study
+2026-12-27 14:03:27,418 [breakdowns]    ok
+2026-12-27 14:03:37,421 [breakdowns] 
+Summary: 18 of 19 papers have a valid breakdown (1 still to do)
+2026-12-27 14:03:37,421 [breakdowns] 1 breakdown(s) have warnings, check these against the abstract:
+2026-12-27 14:03:37,422 [breakdowns]   - A Deployable 40 kWe Lunar Fission Surface Power Concept
+2026-12-27 14:03:37,422 [breakdowns] Saved to data\breakdowns.json
+2026-12-27 14:04:53,706 [breakdowns] 19 papers: 18 already done, 1 to do
+
+2026-12-27 14:04:53,707 [breakdowns] [1/1] Key Design Trades for a Near-term Lunar Fission Surface Power System
+2026-12-27 14:05:20,515 [breakdowns]    ok
+2026-12-27 14:05:30,519 [breakdowns] 
+Summary: 19 of 19 papers have a valid breakdown (0 still to do)
+2026-12-27 14:05:30,520 [breakdowns] 1 breakdown(s) have warnings, check these against the abstract:
+2026-12-27 14:05:30,520 [breakdowns]   - A Deployable 40 kWe Lunar Fission Surface Power Concept
+2026-12-27 14:05:30,520 [breakdowns] Saved to data\breakdowns.json
