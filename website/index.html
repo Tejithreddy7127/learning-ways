@@ -1,12 +1,128 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Learning Ways</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Learning Ways</title>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700&family=Source+Serif+4:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#eef1f7;--card:#fff;--ink:#14203a;--soft:#56617a;--line:#c6cede;--accent:#2b47c9;--good:#146c4a;--goodbg:#dcf3e8;--bad:#a8323e;--badbg:#fae2e4;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--bg:#0e1628;--card:#17223a;--ink:#e8ecf6;--soft:#a3adc4;--line:#34425f;--accent:#8ea2ff;--good:#7ddcb0;--goodbg:#143a2e;--bad:#ff9da5;--badbg:#43202a;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:1.05rem/1.55 'Source Serif 4',Georgia,serif}
+main{max-width:40rem;margin:0 auto;padding:1.5rem 1rem 3rem}
+h1,h2,button{font-family:Sora,system-ui,sans-serif}
+h1{font-size:2rem;margin:.5rem 0}
+h2{font-size:1.25rem;line-height:1.4}
+p{color:var(--soft)}
+button{display:block;width:100%;text-align:left;margin:.6rem 0;padding:.85rem 1rem;font-size:.95rem;font-weight:500;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:8px;cursor:pointer}
+button:hover:enabled{border-color:var(--accent)}
+button:focus-visible,a:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+button:disabled{cursor:default}
+button.primary{background:var(--accent);border-color:var(--accent);color:var(--bg);text-align:center;font-weight:700}
+button.right{background:var(--goodbg);border-color:var(--good);color:var(--good)}
+button.wrong{background:var(--badbg);border-color:var(--bad);color:var(--bad)}
+a{color:var(--accent)}
+.row{display:flex;justify-content:space-between;color:var(--soft);font-family:Sora,sans-serif;font-size:.85rem}
+.orbit{position:relative;height:2px;background:var(--line);margin:1rem 0 1.5rem}
+.orbit i{position:absolute;top:-5px;width:12px;height:12px;border-radius:50%;background:var(--accent);transform:translateX(-50%);transition:left .4s}
+@media (prefers-reduced-motion:reduce){.orbit i{transition:none}}
+</style>
 </head>
 <body>
-  <h1>Learning Ways</h1>
-  <p>Learn new space and engineering research through quizzes. Coming soon.</p>
+<main id="app"><p>Loading questions…</p></main>
+<script>
+const app = document.getElementById('app');
+const POINTS = {easy:10, medium:20, hard:30};
+const ORDER = {easy:0, medium:1, hard:2};
+const ROUND = 10;
+let all = [], round = [], at = 0, score = 0, correct = 0, topic = '';
+
+function el(tag, text, cls){
+  const e = document.createElement(tag);
+  if (text !== undefined) e.textContent = text;
+  if (cls) e.className = cls;
+  return e;
+}
+function show(...nodes){ app.replaceChildren(...nodes); window.scrollTo(0,0); }
+function shuffle(list){
+  const a = [...list];
+  for (let i = a.length - 1; i > 0; i--){
+    const j = Math.floor(Math.random() * (i + 1));
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
+}
+function button(text, action, cls){
+  const b = el('button', text, cls);
+  b.type = 'button';
+  b.onclick = action;
+  return b;
+}
+
+function home(){
+  const names = [...new Set(all.map(q => q.seed_name))];
+  const count = n => all.filter(q => q.seed_name === n).length;
+  show(el('h1','Learning Ways'),
+       el('p','Pick a topic and test what you know about real space and engineering research.'),
+       button(`All topics (${all.length} questions)`, () => start(''), 'primary'),
+       ...names.map(n => button(`${n} (${count(n)})`, () => start(n))));
+}
+
+function start(name){
+  topic = name;
+  const pool = name ? all.filter(q => q.seed_name === name) : all;
+  // random pick, then easy first and hard last
+  round = shuffle(pool).slice(0, ROUND).sort((a,b) => ORDER[a.difficulty] - ORDER[b.difficulty]);
+  at = 0; score = 0; correct = 0;
+  ask();
+}
+
+function ask(){
+  const q = round[at];
+  const top = el('div', undefined, 'row');
+  top.append(el('span', `Question ${at+1} of ${round.length}, ${q.difficulty}`), el('span', `${score} points`));
+  const orbit = el('div', undefined, 'orbit');
+  const dot = el('i');
+  dot.style.left = (round.length > 1 ? at / (round.length - 1) * 100 : 100) + '%';
+  orbit.append(dot);
+  const after = el('div');
+  after.setAttribute('aria-live','polite');
+  const options = shuffle(q.options).map(text => button(text, () => answer(text)));
+
+  function answer(chosen){
+    options.forEach(b => {
+      b.disabled = true;
+      if (b.textContent === q.answer) b.classList.add('right');
+      else if (b.textContent === chosen) b.classList.add('wrong');
+    });
+    const ok = chosen === q.answer;
+    if (ok){ score += POINTS[q.difficulty]; correct++; top.lastChild.textContent = `${score} points`; }
+    after.append(el('h2', ok ? `Correct, +${POINTS[q.difficulty]} points` : 'Not quite'), el('p', q.explanation));
+    if (/^https?:\/\//.test(q.source_url)){
+      const link = el('a', 'Read the paper: ' + q.paper_title);
+      link.href = q.source_url; link.target = '_blank'; link.rel = 'noopener';
+      after.append(link);
+    }
+    const last = at === round.length - 1;
+    after.append(button(last ? 'See my result' : 'Next question',
+                        () => { at++; last ? result() : ask(); }, 'primary'));
+  }
+  show(top, orbit, el('h2', q.question), ...options, after);
+}
+
+function result(){
+  show(el('h1', `${score} points`),
+       el('p', `You answered ${correct} of ${round.length} correctly.`),
+       button('Play this topic again', () => start(topic), 'primary'),
+       button('Choose another topic', home));
+}
+
+fetch('questions.json')
+  .then(r => { if (!r.ok) throw new Error(); return r.json(); })
+  .then(data => { all = data; if (!all.length) throw new Error(); home(); })
+  .catch(() => show(el('h1','Questions did not load'),
+    el('p','Check that questions.json is in the website folder, and open this page through localhost or your Netlify link, not by double-clicking the file.')));
+</script>
 </body>
 </html>
