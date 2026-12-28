@@ -335,3 +335,29 @@ Summary: 76 questions from 19 of 19 papers (easy 19, medium 38, hard 19)
 Summary: 67 questions from 19 of 19 papers (easy 17, medium 33, hard 17)
 2026-12-28 18:31:50,348 [questions] 0 question(s) have warnings, 0 were rejected by the checks
 2026-12-28 18:31:50,348 [questions] Saved to data\questions.json
+2026-12-28 18:55:30,044 [assertions] Preliminary Findings of the Experimental Development Unit Cold Flow Test for a G
+2026-12-28 18:55:31,218 [breakdowns]    gemini-3.5-flash busy, code 503 (attempt 1/3)
+2026-12-28 18:55:49,452 [breakdowns]    gemini-3.5-flash busy, code 503 (attempt 2/3)
+2026-12-28 18:56:40,436 [assertions]    kept 2 of 2
+2026-12-28 18:56:50,441 [assertions] Rheological Lunar Regolith Simulants
+2026-12-28 18:57:12,187 [assertions]    kept 2 of 2
+2026-12-28 18:57:22,187 [assertions] Material Inspectability Assessment Related to Lunar Construction Technology Deve
+2026-12-28 18:57:22,445 [breakdowns]    gemini-3.5-flash: limit reached (429). You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, h
+2026-12-28 18:58:04,859 [breakdowns]    gemini-3.7-flash busy, code 503 (attempt 1/3)
+2026-12-28 18:58:11,175 [breakdowns]    gemini-3.7-flash busy, code 503 (attempt 2/3)
+2026-12-28 18:58:28,824 [breakdowns]    gemini-3.7-flash busy, code 503 (attempt 3/3)
+2026-12-28 18:58:44,612 [breakdowns]    gemini-3.8-flash busy, code 503 (attempt 1/3)
+2026-12-28 18:59:48,600 [breakdowns]    gemini-3.8-flash busy, code 504 (attempt 2/3)
+2026-12-28 19:00:57,326 [breakdowns]    gemini-3.8-flash busy, code 504 (attempt 3/3)
+2026-12-28 19:01:12,327 [assertions]    failed: no usable answer from any model right now
+2026-12-28 19:01:12,328 [assertions] Geopolymer Lunar Concrete under Reduced-Pressure Curing and Vacuum Exposure
+2026-12-28 19:01:12,566 [breakdowns]    gemini-3.5-flash: limit reached (429). You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, h
+2026-12-28 19:01:46,130 [breakdowns]    gemini-3.7-flash busy, code 503 (attempt 1/3)
+2026-12-28 19:01:55,028 [breakdowns]    gemini-3.7-flash busy, code 503 (attempt 2/3)
+2026-12-28 19:02:07,565 [breakdowns]    gemini-3.7-flash busy, code 503 (attempt 3/3)
+2026-12-28 19:02:25,864 [breakdowns]    gemini-3.8-flash busy, code 503 (attempt 1/3)
+2026-12-28 19:02:36,020 [breakdowns]    gemini-3.8-flash busy, code 503 (attempt 2/3)
+2026-12-28 19:02:46,844 [breakdowns]    gemini-3.8-flash busy, code 503 (attempt 3/3)
+2026-12-28 19:03:01,844 [assertions]    failed: no usable answer from any model right now
+2026-12-28 19:03:01,852 [assertions] 
+4 assertion questions; website now has 71 questions (17 papers still to do)

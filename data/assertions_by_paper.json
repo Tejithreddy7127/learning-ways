@@ -1,0 +1,86 @@
+{
+  "https://ntrs.nasa.gov/citations/20260003332": [
+    {
+      "id": "q_a7566237a8",
+      "type": "assertion_reason",
+      "difficulty": "hard",
+      "question": "Assertion: A full-scale flight-like experimental design unit reactor was constructed during the development of a generation zero nuclear thermal propulsion engine.\nReason: Ground testing of the experimental design unit was required to collect performance data to characterize flow-induced vibrations and flow distribution across the reactor.",
+      "options": [
+        "Both are true, and the reason explains the assertion",
+        "Both are true, but the reason does not explain the assertion",
+        "The assertion is true, but the reason is false",
+        "The assertion is false, but the reason is true"
+      ],
+      "answer": "Both are true, and the reason explains the assertion",
+      "explanation": "Both the assertion and reason are true, and the reason explains why the experimental design unit reactor was constructed, as explicitly stated in the abstract.",
+      "evidence": "a full scale flight-like experimental design unit (EDU) reactor was constructed | to collect sufficient on-ground performance data to characterize flow induced vibrations (FIV) of critical reactor structures/components",
+      "warnings": [],
+      "topic": "space",
+      "seed_name": "DRACO Nuclear Thermal Propulsion Program",
+      "paper_title": "Preliminary Findings of the Experimental Development Unit Cold Flow Test for a Generation Zero Nuclear Propulsion Engine",
+      "source_url": "https://ntrs.nasa.gov/citations/20260003332"
+    },
+    {
+      "id": "q_8bdd68d91a",
+      "type": "assertion_reason",
+      "difficulty": "hard",
+      "question": "Assertion: Nuclear thermal propulsion technology offers key benefits for human travel to Mars compared to traditional chemical rockets.\nReason: Nuclear thermal propulsion provides less mission flexibility than traditional chemical rockets.",
+      "options": [
+        "Both are true, and the reason explains the assertion",
+        "Both are true, but the reason does not explain the assertion",
+        "The assertion is true, but the reason is false",
+        "The assertion is false, but the reason is true"
+      ],
+      "answer": "The assertion is true, but the reason is false",
+      "explanation": "The assertion is true as NTP technology benefits Mars missions by shortening transit times and improving safety, but the reason is false because the abstract states that NTP provides more mission flexibility than chemical rockets.",
+      "evidence": "Nuclear thermal propulsion (NTP) technology will greatly benefit human travel to Mars | providing more mission flexibility than traditional chemical rockets.",
+      "warnings": [],
+      "topic": "space",
+      "seed_name": "DRACO Nuclear Thermal Propulsion Program",
+      "paper_title": "Preliminary Findings of the Experimental Development Unit Cold Flow Test for a Generation Zero Nuclear Propulsion Engine",
+      "source_url": "https://ntrs.nasa.gov/citations/20260003332"
+    }
+  ],
+  "https://arxiv.org/abs/2510.23680v1": [
+    {
+      "id": "q_d0ec1f5496",
+      "type": "assertion_reason",
+      "difficulty": "hard",
+      "question": "Assertion: Regolith simulants are essential for space research and technology development.\nReason: Measured regolith cohesion is often higher on the Moon notably due to the reduced gravity environment.",
+      "options": [
+        "Both are true, and the reason explains the assertion",
+        "Both are true, but the reason does not explain the assertion",
+        "The assertion is true, but the reason is false",
+        "The assertion is false, but the reason is true"
+      ],
+      "answer": "Both are true, but the reason does not explain the assertion",
+      "explanation": "Both statements are true based on the abstract, but the higher cohesion of regolith on the Moon does not serve as the explanation for why simulants are essential for space research and technology development.",
+      "evidence": "Regolith simulants are essential for space research and technology development. | the measured cohesion is often higher on the Moon, notably due to the reduced gravity environment.",
+      "warnings": [],
+      "topic": "space",
+      "seed_name": "POSITIVE Porous Lightweight Material Development",
+      "paper_title": "Rheological Lunar Regolith Simulants",
+      "source_url": "https://arxiv.org/abs/2510.23680v1"
+    },
+    {
+      "id": "q_6344455250",
+      "type": "assertion_reason",
+      "difficulty": "hard",
+      "question": "Assertion: When analyzed in the Mohr-Coulomb model framework, the friction angle of most simulants is significantly different from that of true lunar regolith.\nReason: The physical properties of regolith simulants often differ from true planetary soil, particularly when compared to in-situ regolith under reduced gravity.",
+      "options": [
+        "Both are true, and the reason explains the assertion",
+        "Both are true, but the reason does not explain the assertion",
+        "The assertion is true, but the reason is false",
+        "The assertion is false, but the reason is true"
+      ],
+      "answer": "The assertion is false, but the reason is true",
+      "explanation": "The assertion is false because the abstract states that the friction angle of most simulants is generally close to that of true regolith in the Mohr-Coulomb framework. The reason is true as stated in the abstract.",
+      "evidence": "Analyzed in the Mohr-Coulomb model framework, the friction angle of most simulants is generally close to that of true regolith | their physical properties often differ from those of true planetary soil, particularly when compared to regolith properties in-situ, that experience notably reduced gravity.",
+      "warnings": [],
+      "topic": "space",
+      "seed_name": "POSITIVE Porous Lightweight Material Development",
+      "paper_title": "Rheological Lunar Regolith Simulants",
+      "source_url": "https://arxiv.org/abs/2510.23680v1"
+    }
+  ]
+}
