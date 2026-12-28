@@ -594,5 +594,665 @@
     "title": "Testing Spacecraft Formation Flying with Crazyflie Drones as Satellite Surrogates",
     "topic": "space",
     "seed_name": "CAESAR Center for Autonomous Space Exploration and Research"
+  },
+  "https://ntrs.nasa.gov/citations/20220013413": {
+    "attempts": 1,
+    "questions": [
+      {
+        "difficulty": "easy",
+        "question": "Why is geopolymer concrete considered effective for in-situ resource utilization on the Moon?",
+        "options": [
+          "It uses raw lunar regolith as found.",
+          "It requires entirely imported earth base materials.",
+          "It cures without using alkaline solution additives.",
+          "It avoids needing temporary environmental curing enclosures."
+        ],
+        "answer": "It uses raw lunar regolith as found.",
+        "explanation": "Geopolymer concrete supports in-situ resource utilization because lunar regolith can be used directly in its natural condition without extra processing.",
+        "evidence": "the lunar regolith can be used in the “as found” condition",
+        "warnings": []
+      },
+      {
+        "difficulty": "medium",
+        "question": "Which regolith simulants were tested to represent different lunar regions?",
+        "options": [
+          "Simulants for lunar mare and highlands regions.",
+          "Simulants for polar ice and deep mantle regions.",
+          "Simulants for crater rims and volcanic basin regions.",
+          "Simulants for far side crust and equatorial regions."
+        ],
+        "answer": "Simulants for lunar mare and highlands regions.",
+        "explanation": "The study evaluated two distinct regolith simulants designed to represent the lunar mare and lunar highlands regions.",
+        "evidence": "The simulants used in the study represent the regolith for the lunar mare (OPRL2N) and lunar highlands (OPRH2N) regions.",
+        "warnings": []
+      },
+      {
+        "difficulty": "medium",
+        "question": "What happens when geopolymer lunar concrete cures under reduced atmospheric pressure?",
+        "options": [
+          "The concrete experiences visible degradation and lower strength.",
+          "The material rapidly accelerates its overall chemical bonding.",
+          "The concrete maintains identical performance to standard curing.",
+          "The material demonstrates increased resistance to vacuum exposure."
+        ],
+        "answer": "The concrete experiences visible degradation and lower strength.",
+        "explanation": "Subjecting the concrete to lower atmospheric pressures during initial curing leads to visible degradation and a noticeable drop in strength.",
+        "evidence": "Results show a noticeable decline in strength with a reduction in pressure and visible degradation.",
+        "warnings": []
+      },
+      {
+        "difficulty": "hard",
+        "question": "How does vacuum exposure impact concrete performance compared to standard laboratory curing?",
+        "options": [
+          "It restricts further chemical reaction and strength development.",
+          "It significantly increases the overall density of concrete.",
+          "It causes control samples to lose compressive strength faster.",
+          "It allows faster curing compared to laboratory control samples."
+        ],
+        "answer": "It restricts further chemical reaction and strength development.",
+        "explanation": "Placing cured samples into a vacuum chamber limits additional chemical reactions and strength growth relative to control samples left in standard lab conditions.",
+        "evidence": "exposure to the vacuum limits further reaction and strength gain in comparison to control samples left in the laboratory environment.",
+        "warnings": []
+      }
+    ],
+    "rejected": [],
+    "done": true,
+    "title": "Geopolymer Lunar Concrete under Reduced-Pressure Curing and Vacuum Exposure",
+    "topic": "space",
+    "seed_name": "Lunar Concrete with Visual Indicator of Radiation Damage"
+  },
+  "https://arxiv.org/abs/2507.20034v3": {
+    "attempts": 1,
+    "questions": [
+      {
+        "difficulty": "easy",
+        "question": "What is the primary purpose of the proposed hybrid twinning framework?",
+        "options": [
+          "To test spacecraft guidance, navigation, and control systems.",
+          "To manufacture physical satellite components for low Earth orbit.",
+          "To replace human flight operators during deep space operations.",
+          "To repair damaged satellite navigation sensors while in orbit."
+        ],
+        "answer": "To test spacecraft guidance, navigation, and control systems.",
+        "explanation": "The primary purpose of the framework is to enable software- and hardware-in-the-loop testing for spacecraft GNC systems.",
+        "evidence": "enables software- and hardware-in-the-loop testing of spacecraft GNC systems.",
+        "warnings": []
+      },
+      {
+        "difficulty": "medium",
+        "question": "Which physical testbeds are used to validate vision-based navigation methods?",
+        "options": [
+          "TRON and the Optical Stimulator",
+          "GRAND and the Radiofrequency Testbed",
+          "SLAB and the Digital Twin",
+          "LEO and the Software Stack"
+        ],
+        "answer": "TRON and the Optical Stimulator",
+        "explanation": "The framework utilizes TRON alongside the Optical Stimulator (OS) specifically to validate vision-based navigation techniques.",
+        "evidence": "Testbed for Rendezvous and Optical Navigation (TRON) and Optical Stimulator (OS) to validate vision-based methods.",
+        "warnings": []
+      },
+      {
+        "difficulty": "medium",
+        "question": "What outcome was observed when comparing software- and hardware-in-the-loop tests?",
+        "options": [
+          "Results showed consistency between software and hardware testing.",
+          "Hardware tests failed to match software simulation models.",
+          "Software tests were consistently less accurate than hardware.",
+          "Results varied unpredictably without any clear technical explanation."
+        ],
+        "answer": "Results showed consistency between software and hardware testing.",
+        "explanation": "The testing evaluation demonstrated consistent performance across both software- and hardware-in-the-loop setups, with explainable performance variations.",
+        "evidence": "The results demonstrate consistency between software- and hardware-in-the-loop tests with clear explainability for deviations in performance",
+        "warnings": []
+      },
+      {
+        "difficulty": "hard",
+        "question": "Why does the digital twin component effectively enable rapid prototyping?",
+        "options": [
+          "It uses an event-driven faster-than-real-time simulation environment.",
+          "It uses physical hardware testbeds to bypass numerical modeling.",
+          "It relies exclusively on real-time flight telemetry from satellites.",
+          "It eliminates the need for software testing during development."
+        ],
+        "answer": "It uses an event-driven faster-than-real-time simulation environment.",
+        "explanation": "The digital twin supports rapid prototyping because it incorporates an event-driven simulation environment that runs faster than real time.",
+        "evidence": "The digital twin includes an event-driven faster-than-real-time simulation environment to support rapid prototyping.",
+        "warnings": []
+      }
+    ],
+    "rejected": [],
+    "done": true,
+    "title": "Digital and Robotic Twinning for Validation of Proximity Operations and Formation Flying",
+    "topic": "space",
+    "seed_name": "CAESAR Center for Autonomous Space Exploration and Research"
+  },
+  "https://arxiv.org/abs/2509.15491v1": {
+    "attempts": 1,
+    "questions": [
+      {
+        "difficulty": "easy",
+        "question": "What is the primary function of the timed-automata supervisor within the framework?",
+        "options": [
+          "It enables safe and auditable mode switching.",
+          "It calculates real-time trade-offs between parameters.",
+          "It handles large-angle maneuvers during system flight.",
+          "It eliminates hydrodynamic disturbance in underwater environments."
+        ],
+        "answer": "It enables safe and auditable mode switching.",
+        "explanation": "The control framework incorporates a timed-automata supervisor specifically to provide safe and auditable mode switching.",
+        "evidence": "a timed-automata supervisor for safe, auditable mode switching",
+        "warnings": []
+      },
+      {
+        "difficulty": "medium",
+        "question": "How did the sliding-mode controller perform relative to Proportional-Derivative baselines in spacecraft testing?",
+        "options": [
+          "It increased tracking error to preserve system energy.",
+          "It achieved lower tracking error and energy usage.",
+          "It eliminated all tracking errors without energy loss.",
+          "It consumed more energy while maintaining equal accuracy."
+        ],
+        "answer": "It achieved lower tracking error and energy usage.",
+        "explanation": "During spacecraft validation, the sliding-mode controller reduced tracking error by 21.7% and energy consumption by 81.4% compared to PD baselines.",
+        "evidence": "the SMC controller achieved submillimeter alignment with 21.7% lower tracking error and 81.4% lower energy consumption compared to Proportional-Derivative PD controller baselines.",
+        "warnings": []
+      },
+      {
+        "difficulty": "medium",
+        "question": "What process is used to generate training data for the explainable predictor?",
+        "options": [
+          "Optimization driven by Monte Carlo methods.",
+          "Real-time feedback from Proportional-Derivative baselines.",
+          "Calculations based on hydrodynamic current models.",
+          "Manual tuning during physical vehicle testing."
+        ],
+        "answer": "Optimization driven by Monte Carlo methods.",
+        "explanation": "The explainable predictor relies on training data that comes directly from Monte Carlo-driven optimization.",
+        "evidence": "Monte Carlo-driven optimization provides the training data, enabling transparent real-time trade-offs.",
+        "warnings": []
+      },
+      {
+        "difficulty": "hard",
+        "question": "Why can spacecraft and underwater vehicles both represent general multi-agent robotic systems?",
+        "options": [
+          "They operate in environments without any external drag.",
+          "They share uncertain 6-DOF dynamics and tight tracking.",
+          "They rely exclusively on identical PD controller baselines.",
+          "They experience the same environmental gravitational bias forces."
+        ],
+        "answer": "They share uncertain 6-DOF dynamics and tight tracking.",
+        "explanation": "Although operating in different environments, both systems share uncertain six degrees of freedom dynamics, relative motion, and tight tracking needs.",
+        "evidence": "both share uncertain six degrees of freedom (6-DOF) rigid-body dynamics, relative motion, and tight tracking needs, making them representative of general robotic systems.",
+        "warnings": []
+      }
+    ],
+    "rejected": [],
+    "done": true,
+    "title": "Explainable AI-Enhanced Supervisory Control for Robust Multi-Agent Robotic Systems",
+    "topic": "space",
+    "seed_name": "CAESAR Center for Autonomous Space Exploration and Research"
+  },
+  "https://arxiv.org/abs/2307.09938v2": {
+    "attempts": 1,
+    "questions": [
+      {
+        "difficulty": "easy",
+        "question": "What is the primary purpose of the proposed PINN-based approach?",
+        "options": [
+          "Estimate space debris trajectories after collisions",
+          "Calculate the surface temperature of active satellites",
+          "Prevent satellite collisions before entering low Earth orbit",
+          "Determine the exact atmospheric drag on space debris"
+        ],
+        "answer": "Estimate space debris trajectories after collisions",
+        "explanation": "The PINN-based approach was created to estimate the trajectories of small, untracked space debris following an inelastic collision with an active satellite.",
+        "evidence": "estimation of the trajectory of space debris after a collision event between active satellite and space debris.",
+        "warnings": []
+      },
+      {
+        "difficulty": "medium",
+        "question": "How did researchers formulate the post-collision state estimation of space debris?",
+        "options": [
+          "As an optimization problem using satellite trajectory deviations",
+          "As a direct physical measurement of satellite orbital decay",
+          "As a linear regression model based on pre-collision radar data",
+          "As a real-time tracking algorithm using ground-based telescopes"
+        ],
+        "answer": "As an optimization problem using satellite trajectory deviations",
+        "explanation": "Estimating the state, mass, and restitution coefficient of untracked space debris after a collision is posed as an optimization problem by tracking how much the active satellite deviates from its trajectory.",
+        "evidence": "can be posed as an optimization problem by observing the deviation of the active satellite from the trajectory.",
+        "warnings": []
+      },
+      {
+        "difficulty": "medium",
+        "question": "Which approach performed best at predicting the post-collision properties of space debris?",
+        "options": [
+          "PINN-based methods",
+          "Lagrange multiplier methods",
+          "Standard linear regression",
+          "Ground-based radar models"
+        ],
+        "answer": "PINN-based methods",
+        "explanation": "Physics Informed Neural Network (PINN) methods provided superior predictions for the debris's position, velocity, mass, and coefficient of restitution compared to other evaluated methods.",
+        "evidence": "PINN-based methods provide a better prediction for position, velocity, mass and coefficient of restitution of the space debris compared to other methods.",
+        "warnings": []
+      },
+      {
+        "difficulty": "hard",
+        "question": "Why did the classical Lagrange multiplier approach fail to yield satisfactory state estimations?",
+        "options": [
+          "The optimization system is under-determined",
+          "The collision events were elastic rather than inelastic",
+          "The neural network architecture contained too few layers",
+          "The active satellite experienced no trajectory deviation"
+        ],
+        "answer": "The optimization system is under-determined",
+        "explanation": "The classical Lagrange multiplier approach did not give satisfactory results because the underlying optimization system is under-determined.",
+        "evidence": "its state estimation is not satisfactory as the system is under-determined.",
+        "warnings": []
+      }
+    ],
+    "rejected": [],
+    "done": true,
+    "title": "Tracking an Untracked Space Debris After an Inelastic Collision Using Physics Informed Neural Network",
+    "topic": "space",
+    "seed_name": "Physics-Informed Neural Networks for LEO Ephemerides"
+  },
+  "https://arxiv.org/abs/2403.19736v1": {
+    "attempts": 1,
+    "questions": [
+      {
+        "difficulty": "easy",
+        "question": "What components do Physics-Informed Neural Networks (PINNs) combine for satellite state estimation?",
+        "options": [
+          "Standard physics models with deep neural networks.",
+          "Observational hardware data with empirical surveillance logs.",
+          "Pure statistical regressions with physical ground measurements.",
+          "Deep learning architectures with physical tracking databases."
+        ],
+        "answer": "Standard physics models with deep neural networks.",
+        "explanation": "PINNs integrate physics-based models directly with deep neural networks to approximate functions and estimate satellite states.",
+        "evidence": "they combine physics models with Deep Neural Networks (DNNs)",
+        "warnings": []
+      },
+      {
+        "difficulty": "medium",
+        "question": "How is a Physics-Informed Neural Network trained to identify unmodeled accelerations?",
+        "options": [
+          "By maximizing the total velocity of the satellite over time.",
+          "By minimizing the mean square error of satellite observations.",
+          "By eliminating physical force models from orbital trajectory calculations.",
+          "By comparing historical satellite trajectories across multiple space orbits."
+        ],
+        "answer": "By minimizing the mean square error of satellite observations.",
+        "explanation": "The network learns unknown accelerations by training to minimize the mean square error between predicted and observed satellite data.",
+        "evidence": "The PINN is trained to learn the unknown acceleration by minimizing the mean square error of observations.",
+        "warnings": []
+      },
+      {
+        "difficulty": "medium",
+        "question": "In the GEO satellite simulation, how did the PINN perform compared to the best-fit physics model?",
+        "options": [
+          "It produced significantly lower observation residuals and propagation errors.",
+          "It achieved identical observation residuals but worse long-term propagation accuracy.",
+          "It had higher observation residuals but improved orbital propagation precision.",
+          "It failed to improve propagation accuracy beyond the observation window."
+        ],
+        "answer": "It produced significantly lower observation residuals and propagation errors.",
+        "explanation": "The PINN outperformed the traditional best-fit physics model by orders of magnitude in both observation residuals and propagation accuracy.",
+        "evidence": "the PINN outperformed the best-fit physics model by orders of magnitude for both observation residuals",
+        "warnings": []
+      },
+      {
+        "difficulty": "hard",
+        "question": "Why does combining a physics model with a deep neural network make machine learning more efficient?",
+        "options": [
+          "The neural network is freed from learning basic astrodynamics.",
+          "The neural network no longer requires orbital observations for training.",
+          "The system completely removes low-thrust electric propulsion from calculations.",
+          "The model eliminates the need for ground-based satellite tracking networks."
+        ],
+        "answer": "The neural network is freed from learning basic astrodynamics.",
+        "explanation": "Because the physics model already accounts for standard astrodynamics, the machine learning model does not need to learn them, using resources more effectively.",
+        "evidence": "By combining a physics model with a DNN, the machine learning model need not learn astrodynamics,",
+        "warnings": []
+      }
+    ],
+    "rejected": [],
+    "done": true,
+    "title": "Physics-Informed Neural Networks for Satellite State Estimation",
+    "topic": "space",
+    "seed_name": "Physics-Informed Neural Networks for LEO Ephemerides"
+  },
+  "https://arxiv.org/abs/2606.18386v1": {
+    "attempts": 1,
+    "questions": [
+      {
+        "difficulty": "easy",
+        "question": "What is GalactoPINNS?",
+        "options": [
+          "An open-source physics-informed neural network package.",
+          "An observational database recording stellar velocity vectors.",
+          "A cosmological simulation code for dark matter halos.",
+          "An analytic model designed for symmetric galactic potentials."
+        ],
+        "answer": "An open-source physics-informed neural network package.",
+        "explanation": "GalactoPINNS is an open-source package that implements a physics-informed neural network framework combining data-driven learning with physical constraints.",
+        "evidence": "We introduce a physics-informed neural network (PINN) framework that combines data-driven learning with embedded physical constraints, available as the open-source package GalactoPINNS.",
+        "warnings": []
+      },
+      {
+        "difficulty": "medium",
+        "question": "What input data is used to train the GalactoPINNS framework?",
+        "options": [
+          "The framework is trained using acceleration measurements.",
+          "The framework is trained using photometric survey images.",
+          "The framework is trained using dark matter densities.",
+          "The framework is trained using satellite orbital positions."
+        ],
+        "answer": "The framework is trained using acceleration measurements.",
+        "explanation": "The framework learns complex potential features while maintaining physical consistency by being trained directly on acceleration measurements.",
+        "evidence": "Trained on acceleration measurements, the framework captures complex, small-scale features while preserving global physical consistency.",
+        "warnings": []
+      },
+      {
+        "difficulty": "medium",
+        "question": "How does orbit reconstruction with GalactoPINNS compare to analytic baselines?",
+        "options": [
+          "It consistently outperforms traditional analytic baseline models.",
+          "It matches the performance of traditional analytic baseline models.",
+          "It performs worse than traditional analytic baseline models overall.",
+          "It only outperforms baseline models on static systems."
+        ],
+        "answer": "It consistently outperforms traditional analytic baseline models.",
+        "explanation": "When tested on galactic systems ranging from analytic halos to cosmological simulations, GalactoPINNS achieved orbit reconstructions that consistently surpassed analytic baselines.",
+        "evidence": "orbit reconstruction that consistently outperforms analytic baselines.",
+        "warnings": []
+      },
+      {
+        "difficulty": "hard",
+        "question": "How does GalactoPINNS maintain physical interpretability while capturing complex potential features?",
+        "options": [
+          "It uses an analytic model as a prior and learns corrections.",
+          "It discards analytic models to train a completely unconstrained neural network.",
+          "It restricts its neural network predictions strictly to symmetric physical systems.",
+          "It relies entirely on cosmological simulations without using any analytic priors."
+        ],
+        "answer": "It uses an analytic model as a prior and learns corrections.",
+        "explanation": "The method retains interpretability by starting with an analytic model as a structured prior and using the neural network to learn corrections to it.",
+        "evidence": "By treating an analytic model as a structured prior and learning corrections on top of it, the method retains physical interpretability",
+        "warnings": []
+      }
+    ],
+    "rejected": [],
+    "done": true,
+    "title": "Reconstructing Galactic Gravitational Potentials from Stellar Kinematics with Physics-Informed Neural Networks",
+    "topic": "space",
+    "seed_name": "Physics-Informed Neural Networks for LEO Ephemerides"
+  },
+  "https://ntrs.nasa.gov/citations/20210020630": {
+    "attempts": 1,
+    "questions": [
+      {
+        "difficulty": "easy",
+        "question": "What do Atmospheric Motion Vectors (AMVs) primarily help quantify?",
+        "options": [
+          "Horizontal motion and cloud heights.",
+          "Surface atmospheric pressure and temperature.",
+          "Vertical precipitation levels and humidity.",
+          "Ocean surface currents and salinity."
+        ],
+        "answer": "Horizontal motion and cloud heights.",
+        "explanation": "Atmospheric Motion Vectors provide a passive sensing method specifically to measure horizontal movement and cloud heights.",
+        "evidence": "Atmospheric Motion Vectors (AMVs) provide a passively sensed approach to quantifying horizontal motion and cloud heights",
+        "warnings": []
+      },
+      {
+        "difficulty": "medium",
+        "question": "How is supervised learning initially performed in the proposed wind vector framework?",
+        "options": [
+          "By using cloud height labels from low-earth satellites.",
+          "By using wind vectors from numerical simulations.",
+          "By using full-disk images without training labels.",
+          "By using observational data from ocean surface buoys."
+        ],
+        "answer": "By using wind vectors from numerical simulations.",
+        "explanation": "The semi-supervised model begins with supervised learning using physically informed wind vectors derived from high-resolution simulations.",
+        "evidence": "uses physically informed wind vectors from high-resolution numerical simulations for supervised learning",
+        "warnings": []
+      },
+      {
+        "difficulty": "medium",
+        "question": "How does the framework predict vertical cloud height?",
+        "options": [
+          "By measuring pixel displacement over full-disk images.",
+          "By applying dense optical flow to geostationary data.",
+          "By using CALIPSO labels with a neural network.",
+          "By running high-resolution numerical simulations."
+        ],
+        "answer": "By using CALIPSO labels with a neural network.",
+        "explanation": "Vertical cloud height is predicted from 16-band geostationary images using a neural network trained with CALIPSO satellite labels.",
+        "evidence": "we use labels from the CALIPSO low-earth orbit satellite to predict cloud height from 16-band geostationary images with a neural network.",
+        "warnings": []
+      },
+      {
+        "difficulty": "hard",
+        "question": "Why are geostationary sensors typically used to derive Atmospheric Motion Vectors?",
+        "options": [
+          "They supply labels directly from low-earth orbit satellites.",
+          "They provide high frequency atmospheric observations.",
+          "They reconstruct full-disk images without optical flow models.",
+          "They eliminate the requirement for numerical simulation data."
+        ],
+        "answer": "They provide high frequency atmospheric observations.",
+        "explanation": "Geostationary sensors are preferred for AMVs because they offer high frequency observations needed to track atmospheric motion.",
+        "evidence": "which are typically sourced from geostationary sensors due to the availability of high frequency observations.",
+        "warnings": []
+      }
+    ],
+    "rejected": [],
+    "done": true,
+    "title": "Towards Physics Guided Optical Flow for Tracking Atmospheric Motion",
+    "topic": "space",
+    "seed_name": "Physics-Informed Neural Networks for LEO Ephemerides"
+  },
+  "https://ntrs.nasa.gov/citations/20220014049": {
+    "attempts": 1,
+    "questions": [
+      {
+        "difficulty": "easy",
+        "question": "What is the primary concept of space-based solar power (SBSP)?",
+        "options": [
+          "Collecting energy in space and sending it wirelessly to users.",
+          "Generating solar electricity on Earth to power spacecraft in orbit.",
+          "Reflecting sunlight from orbit directly onto solar farms on Earth.",
+          "Storing solar power in satellites for future deep-space missions."
+        ],
+        "answer": "Collecting energy in space and sending it wirelessly to users.",
+        "explanation": "Space-based solar power is defined as gathering power in space and wirelessly transmitting it to users on Earth or elsewhere in space.",
+        "evidence": "Space-based solar power (SBSP) is the concept of gathering power in space and transmitting it wirelessly to users on Earth or elsewhere in space.",
+        "warnings": []
+      },
+      {
+        "difficulty": "medium",
+        "question": "What does the paper's cost-benefit methodology compare space-based solar power against?",
+        "options": [
+          "Traditional fossil fuel power generation plants",
+          "Other sustainable and grid-scale energy sources",
+          "Ground-based nuclear energy distribution stations",
+          "Deep-space scientific exploration power systems"
+        ],
+        "answer": "Other sustainable and grid-scale energy sources",
+        "explanation": "The study develops an approach to identify the fiscal and environmental costs and benefits of SBSP by comparing it to other sustainable and grid-scale energy sources.",
+        "evidence": "costs and benefits of SBSP when compared to other sustainable and grid-scale energy sources.",
+        "warnings": []
+      },
+      {
+        "difficulty": "medium",
+        "question": "What do the models evaluated in this study identify regarding SBSP designs?",
+        "options": [
+          "The average lifespan of commercial satellites",
+          "The most sensitive design parameters of SBSP",
+          "The launch schedules of major space agencies",
+          "The total global demand for renewable electricity"
+        ],
+        "answer": "The most sensitive design parameters of SBSP",
+        "explanation": "The paper explains that its models evaluate fiscal and environmental impacts while identifying the state of the most sensitive design parameters.",
+        "evidence": "identify the state of the most sensitive parameters of the designs",
+        "warnings": []
+      },
+      {
+        "difficulty": "hard",
+        "question": "Why does this study identify and update key system parameters for SBSP?",
+        "options": [
+          "To respond to recent renewed interest and current performance levels.",
+          "To prove that SBSP is cheaper than traditional power sources.",
+          "To replace existing international regulations governing space power transmission.",
+          "To mandate specific funding allocations for university research projects."
+        ],
+        "answer": "To respond to recent renewed interest and current performance levels.",
+        "explanation": "The study updates key system parameters to match current performance levels in light of the renewed interest from governments, businesses, and universities.",
+        "evidence": "Given the renewed interest, this study will identify and update some key system parameters to current performance levels.",
+        "warnings": []
+      }
+    ],
+    "rejected": [],
+    "done": true,
+    "title": "Methodology Report of Cost Benefit Analysis of Space Based Solar Power",
+    "topic": "space",
+    "seed_name": "Earth Digital Twin and Space-Based Solar Power"
+  },
+  "https://ntrs.nasa.gov/citations/20240008752": {
+    "attempts": 1,
+    "questions": [
+      {
+        "difficulty": "easy",
+        "question": "What primary process does space-based solar power entail?",
+        "options": [
+          "Generating electricity on Earth and beaming it up to orbiting satellite batteries.",
+          "Collecting solar energy in space and transmitting it to Earth.",
+          "Storing solar energy on the Moon to power future space stations.",
+          "Replacing all terrestrial power grids with a network of solar satellites."
+        ],
+        "answer": "Collecting solar energy in space and transmitting it to Earth.",
+        "explanation": "Space-based solar power involves capturing solar energy while in space, transmitting it down to Earth stations, and converting it to electricity for storage or grid delivery.",
+        "evidence": "Space based solar power (SBSP) entails in-space collection of solar energy, transmission of that energy to one or more stations on Earth",
+        "warnings": []
+      },
+      {
+        "difficulty": "medium",
+        "question": "How do the evaluated SBSP designs compare to terrestrial alternatives regarding lifecycle greenhouse gas emissions?",
+        "options": [
+          "SBSP designs are estimated to produce significantly higher overall greenhouse gas emissions.",
+          "SBSP designs may produce emissions comparable to terrestrial renewable alternatives.",
+          "SBSP designs generate zero greenhouse gas emissions throughout their entire operating lifecycle.",
+          "SBSP designs produce lower emissions than all existing terrestrial energy technologies."
+        ],
+        "answer": "SBSP designs may produce emissions comparable to terrestrial renewable alternatives.",
+        "explanation": "The study found that SBSP designs may generate per-unit lifecycle greenhouse gas emissions that are comparable to ground-based renewable energy options, subject to further upper atmosphere research.",
+        "evidence": "Our findings indicate the SBSP designs may produce lifecycle GHG emissions per unit of electricity that are comparable to terrestrial alternatives",
+        "warnings": []
+      },
+      {
+        "difficulty": "medium",
+        "question": "What did the study conclude about the lifecycle cost of electricity for SBSP designs?",
+        "options": [
+          "SBSP designs are far cheaper than any existing terrestrial power source.",
+          "SBSP designs may have costs 12 to 80 times higher.",
+          "SBSP designs have identical power generation costs to terrestrial renewable options.",
+          "SBSP designs are slightly less expensive than terrestrial renewable power systems."
+        ],
+        "answer": "SBSP designs may have costs 12 to 80 times higher.",
+        "explanation": "The study determined that SBSP system designs are more expensive than land-based alternatives, with lifecycle electricity costs potentially being 12 to 80 times higher.",
+        "evidence": "We find the SBSP designs are more expensive than terrestrial alternatives and may have lifecycle costs per unit of electricity that are 12-80 times higher.",
+        "warnings": []
+      },
+      {
+        "difficulty": "hard",
+        "question": "Under what conditions could SBSP achieve cost competitiveness with terrestrial energy?",
+        "options": [
+          "By reducing the total utility power output capacity of each space station.",
+          "By eliminating upper atmosphere environmental impact monitoring during rocket launch events.",
+          "By relying exclusively on currently demonstrated satellite assembly and deployment technologies.",
+          "By improving launch and manufacturing capabilities beyond baseline study assumptions."
+        ],
+        "answer": "By improving launch and manufacturing capabilities beyond baseline study assumptions.",
+        "explanation": "Cost competitiveness is possible if advancements in launch and manufacturing costs and capabilities exceed those assumed in the study's baseline assessment.",
+        "evidence": "a favorable combination of cost and capability improvements related to launch and manufacturing that are beyond the advancements assumed in the baseline assessment",
+        "warnings": []
+      }
+    ],
+    "rejected": [],
+    "done": true,
+    "title": "Space Based Solar Power Study",
+    "topic": "space",
+    "seed_name": "Earth Digital Twin and Space-Based Solar Power"
+  },
+  "https://ntrs.nasa.gov/citations/20230018600": {
+    "attempts": 1,
+    "questions": [
+      {
+        "difficulty": "easy",
+        "question": "What does space based solar power entail?",
+        "options": [
+          "In-space solar collection transmitted to Earth for electricity.",
+          "Ground-based solar collection reflected into outer space orbits.",
+          "Solar power gathered on Earth to energize distant stations.",
+          "Deep-space radiation capture used exclusively for rocket fuel."
+        ],
+        "answer": "In-space solar collection transmitted to Earth for electricity.",
+        "explanation": "Space based solar power involves capturing solar energy while in space, transmitting it to Earth stations, and converting it into electrical power.",
+        "evidence": "in-space collection of solar energy, transmission of that energy to one or more stations on Earth, conversion to electricity",
+        "warnings": []
+      },
+      {
+        "difficulty": "medium",
+        "question": "What timeframe does the study assess for operating space based solar power systems?",
+        "options": [
+          "The present day.",
+          "The year 2030.",
+          "The year 2050.",
+          "The year 2100."
+        ],
+        "answer": "The year 2050.",
+        "explanation": "Because current deployment is technically and financially impractical, the study evaluates the operation of space based solar power systems in 2050.",
+        "evidence": "this study assesses operating SBSP systems in 2050.",
+        "warnings": []
+      },
+      {
+        "difficulty": "medium",
+        "question": "What is a key benefit claimed by proponents of space based solar power?",
+        "options": [
+          "Fewer greenhouse gas emissions than terrestrial renewables.",
+          "Complete elimination of electrical grid systems on Earth.",
+          "Total prevention of environmental damage across outer space.",
+          "Immediate cost savings for aerospace technology companies."
+        ],
+        "answer": "Fewer greenhouse gas emissions than terrestrial renewables.",
+        "explanation": "Advocates argue that space based solar power can generate large amounts of power while producing lower greenhouse emissions compared to ground renewables.",
+        "evidence": "fewer greenhouse gas (GHG) emissions than terrestrial renewable electricity technologies",
+        "warnings": []
+      },
+      {
+        "difficulty": "hard",
+        "question": "Through what lens does NASA evaluate whether to support space based solar power development?",
+        "options": [
+          "Its mission to innovate for the benefit of humanity.",
+          "Its goal to gain total control over energy markets.",
+          "Its plan to eliminate all terrestrial power grids.",
+          "Its focus on immediate commercial space profitability."
+        ],
+        "answer": "Its mission to innovate for the benefit of humanity.",
+        "explanation": "NASA weighs its involvement in space based solar power through its foundational mission to create innovations that help humanity.",
+        "evidence": "Part of NASA’s mission is to innovate for the benefit of humanity",
+        "warnings": []
+      }
+    ],
+    "rejected": [],
+    "done": true,
+    "title": "Space Based Solar Power",
+    "topic": "space",
+    "seed_name": "Earth Digital Twin and Space-Based Solar Power"
   }
 }

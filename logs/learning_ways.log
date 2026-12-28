@@ -282,3 +282,56 @@ Stopped by you. Progress is saved; run the script again to continue.
 Summary: 36 questions from 9 of 19 papers (easy 9, medium 18, hard 9)
 2026-12-27 19:48:12,795 [questions] 1 question(s) have warnings, 0 were rejected by the checks
 2026-12-27 19:48:12,795 [questions] Saved to data\questions.json
+2026-12-28 18:03:10,821 [questions] 19 papers: 9 finished, 10 to do, 0 waiting for a breakdown
+
+2026-12-28 18:03:10,822 [questions] [1/10] Geopolymer Lunar Concrete under Reduced-Pressure Curing and Vacuum Exposure
+2026-12-28 18:03:59,151 [questions]    kept 4, rejected 0
+2026-12-28 18:04:09,228 [questions] [2/10] Digital and Robotic Twinning for Validation of Proximity Operations and Formatio
+2026-12-28 18:04:47,481 [questions]    kept 4, rejected 0
+2026-12-28 18:04:57,483 [questions] [3/10] Explainable AI-Enhanced Supervisory Control for Robust Multi-Agent Robotic Syste
+2026-12-28 18:05:36,094 [questions]    kept 4, rejected 0
+2026-12-28 18:05:46,095 [questions] [4/10] Tracking an Untracked Space Debris After an Inelastic Collision Using Physics In
+2026-12-28 18:06:09,118 [questions]    kept 4, rejected 0
+2026-12-28 18:06:19,119 [questions] [5/10] Physics-Informed Neural Networks for Satellite State Estimation
+2026-12-28 18:07:18,681 [breakdowns]    gemini-3.5-flash busy, code 504 (attempt 1/3)
+2026-12-28 18:08:19,818 [questions]    kept 4, rejected 0
+2026-12-28 18:08:29,818 [questions] [6/10] Reconstructing Galactic Gravitational Potentials from Stellar Kinematics with Ph
+2026-12-28 18:09:29,570 [breakdowns]    gemini-3.5-flash busy, code 504 (attempt 1/3)
+2026-12-28 18:10:05,392 [questions]    kept 4, rejected 0
+2026-12-28 18:10:15,393 [questions] [7/10] Towards Physics Guided Optical Flow for Tracking Atmospheric Motion
+2026-12-28 18:11:14,843 [breakdowns]    gemini-3.5-flash busy, code 504 (attempt 1/3)
+2026-12-28 18:12:12,161 [questions]    kept 4, rejected 0
+2026-12-28 18:12:22,162 [questions] [8/10] Space Based Solar Power
+2026-12-28 18:13:21,730 [breakdowns]    gemini-3.5-flash busy, code 504 (attempt 1/3)
+2026-12-28 18:14:26,042 [breakdowns]    gemini-3.5-flash busy, code 504 (attempt 2/3)
+2026-12-28 18:15:35,680 [breakdowns]    gemini-3.5-flash busy, code 504 (attempt 3/3)
+2026-12-28 18:15:55,928 [breakdowns]    gemini-3.7-flash busy, code 503 (attempt 1/3)
+2026-12-28 18:16:04,286 [breakdowns]    gemini-3.7-flash busy, code 503 (attempt 2/3)
+2026-12-28 18:16:19,453 [breakdowns]    gemini-3.7-flash busy, code 503 (attempt 3/3)
+2026-12-28 18:16:50,841 [breakdowns]    gemini-3.8-flash busy, code 503 (attempt 1/3)
+2026-12-28 18:17:55,002 [breakdowns]    gemini-3.8-flash busy, code 504 (attempt 2/3)
+2026-12-28 18:19:04,076 [breakdowns]    gemini-3.8-flash busy, code 504 (attempt 3/3)
+2026-12-28 18:19:19,077 [questions]    failed (RuntimeError): no usable answer from any model right now
+2026-12-28 18:19:19,077 [questions] [9/10] Methodology Report of Cost Benefit Analysis of Space Based Solar Power
+2026-12-28 18:19:53,018 [questions]    kept 4, rejected 0
+2026-12-28 18:20:03,019 [questions] [10/10] Space Based Solar Power Study
+2026-12-28 18:20:45,727 [questions]    kept 4, rejected 0
+2026-12-28 18:20:55,756 [questions] 
+Summary: 72 questions from 18 of 19 papers (easy 18, medium 36, hard 18)
+2026-12-28 18:20:55,756 [questions] 1 question(s) have warnings, 0 were rejected by the checks
+2026-12-28 18:20:55,757 [questions] Saved to data\questions.json
+2026-12-28 18:26:10,309 [questions] 19 papers: 18 finished, 1 to do, 0 waiting for a breakdown
+
+2026-12-28 18:26:10,309 [questions] [1/1] Space Based Solar Power
+2026-12-28 18:26:31,381 [questions]    kept 4, rejected 0
+2026-12-28 18:26:41,393 [questions] 
+Summary: 76 questions from 19 of 19 papers (easy 19, medium 38, hard 19)
+2026-12-28 18:26:41,395 [questions] 1 question(s) have warnings, 0 were rejected by the checks
+2026-12-28 18:26:41,395 [questions] Saved to data\questions.json
+2026-12-28 18:31:50,336 [questions] 19 papers: 19 finished, 0 to do, 0 waiting for a breakdown
+
+2026-12-28 18:31:50,344 [questions] 9 question id(s) are listed in the bad-questions file and left out
+2026-12-28 18:31:50,347 [questions] 
+Summary: 67 questions from 19 of 19 papers (easy 17, medium 33, hard 17)
+2026-12-28 18:31:50,348 [questions] 0 question(s) have warnings, 0 were rejected by the checks
+2026-12-28 18:31:50,348 [questions] Saved to data\questions.json
