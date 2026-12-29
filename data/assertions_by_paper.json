@@ -376,5 +376,47 @@
       "paper_title": "Addressing CFM Modeling Gaps for Application into NASA’S Future Cutting Edge Missions",
       "source_url": "https://ntrs.nasa.gov/citations/20240004293"
     }
+  ],
+  "https://arxiv.org/abs/2507.20034v3": [
+    {
+      "id": "q_0051844275",
+      "type": "assertion_reason",
+      "difficulty": "hard",
+      "question": "Assertion: A verification and validation process bridging simulation and real-world behavior is required for spacecraft guidance, navigation, and control systems.\nReason: Directly verifying guidance, navigation, and control performance in space is difficult because of the complexity and inaccessibility of the space environment.",
+      "options": [
+        "Both are true, and the reason explains the assertion",
+        "Both are true, but the reason does not explain the assertion",
+        "The assertion is true, but the reason is false",
+        "The assertion is false, but the reason is true"
+      ],
+      "answer": "Both are true, and the reason explains the assertion",
+      "explanation": "Both statements are true, and the reason correctly explains the assertion. The difficulty, complexity, and inaccessibility of testing in the space environment directly necessitate a verification and validation process that connects simulation to real-world behavior.",
+      "evidence": "necessitating a verification and validation (V\\&V) process that bridges simulation and real-world behavior. | verifying GNC performance is challenging due to the complexity and inaccessibility of the space environment",
+      "warnings": [],
+      "topic": "space",
+      "seed_name": "CAESAR Center for Autonomous Space Exploration and Research",
+      "paper_title": "Digital and Robotic Twinning for Validation of Proximity Operations and Formation Flying",
+      "source_url": "https://arxiv.org/abs/2507.20034v3"
+    },
+    {
+      "id": "q_3692763199",
+      "type": "assertion_reason",
+      "difficulty": "hard",
+      "question": "Assertion: The proposed GNC testing framework supports rapid prototyping of spacecraft software.\nReason: The framework's digital twin is limited to real-time execution and cannot run event-driven faster-than-real-time simulations.",
+      "options": [
+        "Both are true, and the reason explains the assertion",
+        "Both are true, but the reason does not explain the assertion",
+        "The assertion is true, but the reason is false",
+        "The assertion is false, but the reason is true"
+      ],
+      "answer": "The assertion is true, but the reason is false",
+      "explanation": "The assertion is true because the digital twin framework is built to enable rapid prototyping. The reason is false because the abstract explicitly states that the digital twin includes an event-driven faster-than-real-time simulation environment.",
+      "evidence": "The digital twin includes an event-driven faster-than-real-time simulation environment to support rapid prototyping. | The digital twin includes an event-driven faster-than-real-time simulation environment to support rapid prototyping.",
+      "warnings": [],
+      "topic": "space",
+      "seed_name": "CAESAR Center for Autonomous Space Exploration and Research",
+      "paper_title": "Digital and Robotic Twinning for Validation of Proximity Operations and Formation Flying",
+      "source_url": "https://arxiv.org/abs/2507.20034v3"
+    }
   ]
 }

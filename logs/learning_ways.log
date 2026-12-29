@@ -407,3 +407,26 @@ Summary: 67 questions from 19 of 19 papers (easy 17, medium 33, hard 17)
 2026-12-29 17:56:48,328 [assertions]    failed: no usable answer from any model right now
 2026-12-29 17:56:48,386 [assertions] 
 18 assertion questions; website now has 85 questions (10 papers still to do)
+2026-12-29 18:01:05,127 [assertions] Testing Spacecraft Formation Flying with Crazyflie Drones as Satellite Surrogate
+2026-12-29 18:01:07,668 [breakdowns]    gemini-3.5-flash busy, code 503 (attempt 1/3)
+2026-12-29 18:02:12,193 [breakdowns]    gemini-3.5-flash busy, code 504 (attempt 2/3)
+2026-12-29 18:03:21,941 [breakdowns]    gemini-3.5-flash busy, code 504 (attempt 3/3)
+2026-12-29 18:04:35,806 [breakdowns]    gemini-3.7-flash busy, code 504 (attempt 1/3)
+2026-12-29 18:05:40,968 [breakdowns]    gemini-3.7-flash: ReadTimeout (attempt 2/3)
+2026-12-29 18:05:46,226 [breakdowns]    gemini-3.7-flash: limit reached (429). You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, h
+2026-12-29 18:06:20,128 [breakdowns]    gemini-3.8-flash busy, code 503 (attempt 1/3)
+2026-12-29 18:07:24,063 [breakdowns]    gemini-3.8-flash busy, code 504 (attempt 2/3)
+2026-12-29 18:07:34,389 [breakdowns]    gemini-3.8-flash: limit reached (429). You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, h
+2026-12-29 18:08:04,390 [assertions]    failed: no usable answer from any model right now
+2026-12-29 18:08:04,390 [assertions] Digital and Robotic Twinning for Validation of Proximity Operations and Formatio
+2026-12-29 18:08:08,519 [breakdowns]    gemini-3.5-flash busy, code 503 (attempt 1/3)
+2026-12-29 18:08:16,494 [breakdowns]    gemini-3.5-flash busy, code 503 (attempt 2/3)
+2026-12-29 18:08:55,267 [assertions]    kept 2 of 2
+2026-12-29 18:09:05,267 [assertions] Explainable AI-Enhanced Supervisory Control for Robust Multi-Agent Robotic Syste
+2026-12-29 18:09:05,560 [breakdowns]    gemini-3.5-flash: limit reached (429). You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, h
+2026-12-29 18:09:35,893 [breakdowns]    gemini-3.7-flash: limit reached (429). You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, h
+2026-12-29 18:11:04,616 [breakdowns]    gemini-3.8-flash busy, code 504 (attempt 1/3)
+2026-12-29 18:11:09,890 [breakdowns]    gemini-3.8-flash: limit reached (429). You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, h
+2026-12-29 18:11:39,891 [assertions] every Gemini model refused with 429, so the free quota (per minute or per day) looks used up. Run again later.
+2026-12-29 18:11:39,897 [assertions] 
+20 assertion questions; website now has 87 questions (9 papers still to do)
