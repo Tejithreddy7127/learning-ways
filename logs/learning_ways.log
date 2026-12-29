@@ -361,3 +361,49 @@ Summary: 67 questions from 19 of 19 papers (easy 17, medium 33, hard 17)
 2026-12-28 19:03:01,844 [assertions]    failed: no usable answer from any model right now
 2026-12-28 19:03:01,852 [assertions] 
 4 assertion questions; website now has 71 questions (17 papers still to do)
+2026-12-29 17:36:32,428 [assertions] Material Inspectability Assessment Related to Lunar Construction Technology Deve
+2026-12-29 17:37:12,806 [breakdowns]    gemini-3.5-flash busy, code 503 (attempt 1/3)
+2026-12-29 17:37:19,345 [breakdowns]    gemini-3.5-flash busy, code 503 (attempt 2/3)
+2026-12-29 17:37:31,855 [breakdowns]    gemini-3.5-flash busy, code 503 (attempt 3/3)
+2026-12-29 17:38:46,016 [breakdowns]    gemini-3.7-flash busy, code 504 (attempt 1/3)
+2026-12-29 17:38:52,210 [breakdowns]    gemini-3.7-flash busy, code 503 (attempt 2/3)
+2026-12-29 17:40:02,412 [breakdowns]    gemini-3.7-flash: ReadTimeout (attempt 3/3)
+2026-12-29 17:41:06,201 [breakdowns]    gemini-3.8-flash busy, code 504 (attempt 1/3)
+2026-12-29 17:42:10,095 [breakdowns]    gemini-3.8-flash busy, code 504 (attempt 2/3)
+2026-12-29 17:42:58,731 [assertions]    kept 2 of 2
+2026-12-29 17:43:08,731 [assertions] Geopolymer Lunar Concrete under Reduced-Pressure Curing and Vacuum Exposure
+2026-12-29 17:43:20,624 [assertions]    kept 2 of 2
+2026-12-29 17:43:30,625 [assertions] A Deployable 40 kWe Lunar Fission Surface Power Concept
+2026-12-29 17:44:07,300 [assertions]    kept 2 of 2
+2026-12-29 17:44:17,301 [assertions] Key Design Trades for a Near-term Lunar Fission Surface Power System
+2026-12-29 17:44:25,840 [assertions]    kept 2 of 2
+2026-12-29 17:44:35,841 [assertions] Electrical capacitance volume sensor for microgravity mass gauging: Advancements
+2026-12-29 17:44:44,104 [assertions]    kept 2 of 2
+2026-12-29 17:44:54,105 [assertions] The Zero-Boil-Off Tank Experiment – Effect of Noncondensable Gas Pressurants
+2026-12-29 17:45:08,104 [assertions]    kept 2 of 2
+2026-12-29 17:45:18,105 [assertions] Addressing CFM Modeling Gaps for Application into NASA’S Future Cutting Edge Mis
+2026-12-29 17:45:42,330 [assertions]    kept 2 of 2
+2026-12-29 17:45:52,331 [assertions] Testing Spacecraft Formation Flying with Crazyflie Drones as Satellite Surrogate
+2026-12-29 17:46:52,389 [breakdowns]    gemini-3.5-flash busy, code 504 (attempt 1/3)
+2026-12-29 17:46:58,411 [breakdowns]    gemini-3.5-flash busy, code 503 (attempt 2/3)
+2026-12-29 17:47:09,821 [breakdowns]    gemini-3.5-flash busy, code 503 (attempt 3/3)
+2026-12-29 17:47:25,876 [breakdowns]    gemini-3.7-flash busy, code 503 (attempt 1/3)
+2026-12-29 17:47:35,537 [breakdowns]    gemini-3.7-flash busy, code 503 (attempt 2/3)
+2026-12-29 17:47:47,007 [breakdowns]    gemini-3.7-flash busy, code 503 (attempt 3/3)
+2026-12-29 17:49:00,815 [breakdowns]    gemini-3.8-flash busy, code 504 (attempt 1/3)
+2026-12-29 17:49:28,777 [breakdowns]    gemini-3.8-flash busy, code 503 (attempt 2/3)
+2026-12-29 17:49:44,787 [breakdowns]    gemini-3.8-flash busy, code 503 (attempt 3/3)
+2026-12-29 17:49:59,787 [assertions]    failed: no usable answer from any model right now
+2026-12-29 17:49:59,788 [assertions] Digital and Robotic Twinning for Validation of Proximity Operations and Formatio
+2026-12-29 17:50:58,807 [breakdowns]    gemini-3.5-flash busy, code 503 (attempt 1/3)
+2026-12-29 17:52:03,440 [breakdowns]    gemini-3.5-flash busy, code 504 (attempt 2/3)
+2026-12-29 17:52:22,562 [breakdowns]    gemini-3.5-flash busy, code 503 (attempt 3/3)
+2026-12-29 17:52:41,236 [breakdowns]    gemini-3.7-flash busy, code 503 (attempt 1/3)
+2026-12-29 17:52:52,181 [breakdowns]    gemini-3.7-flash busy, code 503 (attempt 2/3)
+2026-12-29 17:54:00,910 [breakdowns]    gemini-3.7-flash busy, code 504 (attempt 3/3)
+2026-12-29 17:54:20,550 [breakdowns]    gemini-3.8-flash busy, code 503 (attempt 1/3)
+2026-12-29 17:55:24,247 [breakdowns]    gemini-3.8-flash busy, code 504 (attempt 2/3)
+2026-12-29 17:56:33,328 [breakdowns]    gemini-3.8-flash busy, code 504 (attempt 3/3)
+2026-12-29 17:56:48,328 [assertions]    failed: no usable answer from any model right now
+2026-12-29 17:56:48,386 [assertions] 
+18 assertion questions; website now has 85 questions (10 papers still to do)

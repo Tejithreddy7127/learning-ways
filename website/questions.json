@@ -1418,5 +1418,285 @@
     "seed_name": "POSITIVE Porous Lightweight Material Development",
     "paper_title": "Rheological Lunar Regolith Simulants",
     "source_url": "https://arxiv.org/abs/2510.23680v1"
+  },
+  {
+    "id": "q_2d0af534c6",
+    "type": "assertion_reason",
+    "difficulty": "hard",
+    "question": "Assertion: Foam spheres were introduced during the fabrication of cementitious lunar construction material specimens.\nReason: Foam spheres served as simulated void defects to compare defect detectability across different nondestructive evaluation methods.",
+    "options": [
+      "Both are true, and the reason explains the assertion",
+      "Both are true, but the reason does not explain the assertion",
+      "The assertion is true, but the reason is false",
+      "The assertion is false, but the reason is true"
+    ],
+    "answer": "Both are true, and the reason explains the assertion",
+    "explanation": "Foam spheres were fabricated into the cementitious material specifically to act as simulated void defects for evaluating and comparing nondestructive evaluation (NDE) methods.",
+    "evidence": "Primarily, simulated voids, introduced during fabrication as foam spheres, were used for this evaluation. | In this technical memorandum (TM) the detectability of simulated void defects in a cementitious-based lunar construction material is compared between different nondestructive evaluation (NDE) methods",
+    "warnings": [],
+    "topic": "space",
+    "seed_name": "POSITIVE Porous Lightweight Material Development",
+    "paper_title": "Material Inspectability Assessment Related to Lunar Construction Technology Development",
+    "source_url": "https://ntrs.nasa.gov/citations/20240006441"
+  },
+  {
+    "id": "q_0200804ca6",
+    "type": "assertion_reason",
+    "difficulty": "hard",
+    "question": "Assertion: Nondestructive evaluation methods tested on lunar construction materials demonstrated trade-offs regarding their detection limits and penetration depths.\nReason: The defect detectability assessment relied exclusively on fabricated simulated voids rather than unintended void defects.",
+    "options": [
+      "Both are true, and the reason explains the assertion",
+      "Both are true, but the reason does not explain the assertion",
+      "The assertion is true, but the reason is false",
+      "The assertion is false, but the reason is true"
+    ],
+    "answer": "The assertion is true, but the reason is false",
+    "explanation": "The assertion is true because the results showed trade-offs in detection limits, penetration depth, size indication, and SWaP. The reason is false because smaller, unintended void defects were also used to assess detectability.",
+    "evidence": "The results highlights trade-offs between the NDE methods in terms of detection limit, correct size indication, penetration depth | Furthermore, smaller, unintended void defects were used to assess the detectability.",
+    "warnings": [],
+    "topic": "space",
+    "seed_name": "POSITIVE Porous Lightweight Material Development",
+    "paper_title": "Material Inspectability Assessment Related to Lunar Construction Technology Development",
+    "source_url": "https://ntrs.nasa.gov/citations/20240006441"
+  },
+  {
+    "id": "q_1f940799c7",
+    "type": "assertion_reason",
+    "difficulty": "hard",
+    "question": "Assertion: Reduced atmospheric pressure during the initial curing period results in a noticeable decline in the compressive strength of geopolymer lunar concrete.\nReason: The study utilized regolith simulants representing both the lunar mare and lunar highlands regions.",
+    "options": [
+      "Both are true, and the reason explains the assertion",
+      "Both are true, but the reason does not explain the assertion",
+      "The assertion is true, but the reason is false",
+      "The assertion is false, but the reason is true"
+    ],
+    "answer": "Both are true, but the reason does not explain the assertion",
+    "explanation": "Both statements are true according to the abstract. However, utilizing simulants for different lunar regions describes the material scope of the study rather than explaining the physical mechanism behind why reduced pressure causes strength reduction.",
+    "evidence": "Results show a noticeable decline in strength with a reduction in pressure and visible degradation. | The simulants used in the study represent the regolith for the lunar mare (OPRL2N) and lunar highlands (OPRH2N) regions.",
+    "warnings": [],
+    "topic": "space",
+    "seed_name": "Lunar Concrete with Visual Indicator of Radiation Damage",
+    "paper_title": "Geopolymer Lunar Concrete under Reduced-Pressure Curing and Vacuum Exposure",
+    "source_url": "https://ntrs.nasa.gov/citations/20220013413"
+  },
+  {
+    "id": "q_5c484cb71a",
+    "type": "assertion_reason",
+    "difficulty": "hard",
+    "question": "Assertion: Exposure to a vacuum environment promotes further reaction and compressive strength gain in geopolymer lunar concrete compared to laboratory control samples.\nReason: The research aligns with the 2020 NASA Technology Taxonomy materials area and in-situ resource utilization area.",
+    "options": [
+      "Both are true, and the reason explains the assertion",
+      "Both are true, but the reason does not explain the assertion",
+      "The assertion is true, but the reason is false",
+      "The assertion is false, but the reason is true"
+    ],
+    "answer": "The assertion is false, but the reason is true",
+    "explanation": "The assertion is false because vacuum exposure actually limits further reaction and strength gain compared to laboratory controls. The reason is true as the abstract explicitly states alignment with NASA Technology Taxonomy areas 12.1 and 7.1.",
+    "evidence": "exposure to the vacuum limits further reaction and strength gain in comparison to control samples left in the laboratory environment. | This research is in strong alignment with the 2020 NASA Technology Taxonomy materials area (12.1) and the in-situ resource utilization area (7.1)",
+    "warnings": [],
+    "topic": "space",
+    "seed_name": "Lunar Concrete with Visual Indicator of Radiation Damage",
+    "paper_title": "Geopolymer Lunar Concrete under Reduced-Pressure Curing and Vacuum Exposure",
+    "source_url": "https://ntrs.nasa.gov/citations/20220013413"
+  },
+  {
+    "id": "q_e5d1c86b31",
+    "type": "assertion_reason",
+    "difficulty": "hard",
+    "question": "Assertion: The 40 kWe fission surface power system had to be deployed in multiple trips using a rover.\nReason: The 40 kWe power system was too large to be transported as a single unit.",
+    "options": [
+      "Both are true, and the reason explains the assertion",
+      "Both are true, but the reason does not explain the assertion",
+      "The assertion is true, but the reason is false",
+      "The assertion is false, but the reason is true"
+    ],
+    "answer": "Both are true, and the reason explains the assertion",
+    "explanation": "Both statements are true. The abstract states that the 40 kWe system was too large, which directly caused the requirement to deploy it in multiple trips using the same rover.",
+    "evidence": "the 40 kWe system was too large and had to be deployed in multiple trips with the same rover. | the 40 kWe system was too large and had to be deployed in multiple trips with the same rover.",
+    "warnings": [],
+    "topic": "space",
+    "seed_name": "Fission Surface Power Initiative",
+    "paper_title": "A Deployable 40 kWe Lunar Fission Surface Power Concept",
+    "source_url": "https://ntrs.nasa.gov/citations/20220004670"
+  },
+  {
+    "id": "q_4928737034",
+    "type": "assertion_reason",
+    "difficulty": "hard",
+    "question": "Assertion: The 10 kWe fission power system could be deployed as a single unit.\nReason: The deployable radiators for the power system were based on Space Shuttle designs.",
+    "options": [
+      "Both are true, and the reason explains the assertion",
+      "Both are true, but the reason does not explain the assertion",
+      "The assertion is true, but the reason is false",
+      "The assertion is false, but the reason is true"
+    ],
+    "answer": "The assertion is true, but the reason is false",
+    "explanation": "The assertion is true, as the abstract notes the 10 kWe system could be deployed as a single unit. The reason is false because the deployable radiators were based on International Space Station (ISS) designs, not Space Shuttle designs.",
+    "evidence": "While the 10 kWe fission power system (FPS) could be deployed as a single unit | deployable radiators based on International Space Station (ISS) designs",
+    "warnings": [],
+    "topic": "space",
+    "seed_name": "Fission Surface Power Initiative",
+    "paper_title": "A Deployable 40 kWe Lunar Fission Surface Power Concept",
+    "source_url": "https://ntrs.nasa.gov/citations/20220004670"
+  },
+  {
+    "id": "q_923de2376c",
+    "type": "assertion_reason",
+    "difficulty": "hard",
+    "question": "Assertion: A multi-agency government team was established to create an independent design approach for a lunar fission surface power system.\nReason: NASA and the Department of Energy have explored lunar and Mars Fission Surface Power system concepts for several decades.",
+    "options": [
+      "Both are true, and the reason explains the assertion",
+      "Both are true, but the reason does not explain the assertion",
+      "The assertion is true, but the reason is false",
+      "The assertion is false, but the reason is true"
+    ],
+    "answer": "Both are true, but the reason does not explain the assertion",
+    "explanation": "Both statements are true. However, the long history of NASA and DOE studying fission surface power concepts does not explain why this specific multi-agency government team was formed to create an independent design approach matching the 2023 contractor study requirements.",
+    "evidence": "A government team consisting of NASA Glenn Research Center (GRC), Los Alamos National Laboratory (LANL), and Idaho National Laboratory (INL) was formed to develop an independent design approach | NASA and DOE have been developing concepts for lunar and Mars Fission Surface Power (FSP) systems for decades",
+    "warnings": [],
+    "topic": "space",
+    "seed_name": "Fission Surface Power Initiative",
+    "paper_title": "Key Design Trades for a Near-term Lunar Fission Surface Power System",
+    "source_url": "https://ntrs.nasa.gov/citations/20250000841"
+  },
+  {
+    "id": "q_4a601e1c3a",
+    "type": "assertion_reason",
+    "difficulty": "hard",
+    "question": "Assertion: Three contractor teams completed Phase 1 conceptual design studies on a 100 kWe lunar fission surface power system in 2023.\nReason: NASA Glenn Research Center provided design decisions and expertise for power conversion, heat rejection, PMAD, and mission integration.",
+    "options": [
+      "Both are true, and the reason explains the assertion",
+      "Both are true, but the reason does not explain the assertion",
+      "The assertion is true, but the reason is false",
+      "The assertion is false, but the reason is true"
+    ],
+    "answer": "The assertion is false, but the reason is true",
+    "explanation": "The assertion is false because the abstract states that the Phase 1 conceptual design studies completed by the three contractor teams were for a 40 kWe system, not a 100 kWe system. The reason is true as GRC contributed expertise and design decisions in those specific areas.",
+    "evidence": "three contractor teams completed Phase 1 conceptual design studies on a 40 kWe lunar FSP system | GRC provided expertise, analysis, and design decisions for the power conversion, heat rejection, power management & distribution (PMAD), and mission integration.",
+    "warnings": [],
+    "topic": "space",
+    "seed_name": "Fission Surface Power Initiative",
+    "paper_title": "Key Design Trades for a Near-term Lunar Fission Surface Power System",
+    "source_url": "https://ntrs.nasa.gov/citations/20250000841"
+  },
+  {
+    "id": "q_df4d4f8f79",
+    "type": "assertion_reason",
+    "difficulty": "hard",
+    "question": "Assertion: Accurate mass gauging is of particular importance when dealing with cryogenic propellants in space missions.\nReason: Periodic tank venting maneuvers and leak detection place a special emphasis on precise fluid mass tracking for cryogenic propellants.",
+    "options": [
+      "Both are true, and the reason explains the assertion",
+      "Both are true, but the reason does not explain the assertion",
+      "The assertion is true, but the reason is false",
+      "The assertion is false, but the reason is true"
+    ],
+    "answer": "Both are true, and the reason explains the assertion",
+    "explanation": "Both statements are true based on the abstract, and the need for periodic tank venting and leak detection directly explains why accurate mass gauging is particularly important for cryogenic propellants.",
+    "evidence": "It is of particular importance with cryogenic propellants | where periodic tank venting maneuvers and leak detection place a special emphasis on accurate mass gauging.",
+    "warnings": [],
+    "topic": "space",
+    "seed_name": "Cryogenic Orbital Refueling and Zero Boil-Off Storage",
+    "paper_title": "Electrical capacitance volume sensor for microgravity mass gauging: Advancements in sensor calibration for microgravity fluid configurations and propellant management devices",
+    "source_url": "https://arxiv.org/abs/2409.10344v1"
+  },
+  {
+    "id": "q_a7eb0f602d",
+    "type": "assertion_reason",
+    "difficulty": "hard",
+    "question": "Assertion: Capacitance mass gauging offers distinct advantages compared to competing mass gauging technologies.\nReason: Ground-based calibration and testing of capacitance sensors are simple because gravity has no effect on fluid behavior.",
+    "options": [
+      "Both are true, and the reason explains the assertion",
+      "Both are true, but the reason does not explain the assertion",
+      "The assertion is true, but the reason is false",
+      "The assertion is false, but the reason is true"
+    ],
+    "answer": "The assertion is true, but the reason is false",
+    "explanation": "The assertion is true because capacitance mass gauging has key advantages such as low mass and non-intrusiveness. However, the reason is false because the effects of gravity on fluid behavior actually make calibration and testing difficult on the ground.",
+    "evidence": "capacitance mass gauging has several distinct advantages due to its low mass, non-intrusiveness, and whole volume interrogation technique. | the effects of gravity on fluid behavior make the calibration and testing of these sensors difficult on the ground.",
+    "warnings": [],
+    "topic": "space",
+    "seed_name": "Cryogenic Orbital Refueling and Zero Boil-Off Storage",
+    "paper_title": "Electrical capacitance volume sensor for microgravity mass gauging: Advancements in sensor calibration for microgravity fluid configurations and propellant management devices",
+    "source_url": "https://arxiv.org/abs/2409.10344v1"
+  },
+  {
+    "id": "q_d4d9b027c6",
+    "type": "assertion_reason",
+    "difficulty": "hard",
+    "question": "Assertion: Perfluoro-n-Pentane (PnP) was selected as a simulant low-boiling point phase change fluid for the ZBOT-NC Experiment.\nReason: Noncondensable gas effects can decrease condensation rates during jet mixing pressure control by deflecting the subcooled jet.",
+    "options": [
+      "Both are true, and the reason explains the assertion",
+      "Both are true, but the reason does not explain the assertion",
+      "The assertion is true, but the reason is false",
+      "The assertion is false, but the reason is true"
+    ],
+    "answer": "Both are true, but the reason does not explain the assertion",
+    "explanation": "Both statements are true according to the abstract, but the deflection of the subcooled jet during jet mixing does not explain why Perfluoro-n-Pentane was chosen as the simulant fluid.",
+    "evidence": "The Experiment uses Perfluoro-n-Pentane (PnP) as a simulant low-boiling point phase change fluid | decrease the condensation rates further by deflecting the subcooled jet",
+    "warnings": [],
+    "topic": "space",
+    "seed_name": "Cryogenic Orbital Refueling and Zero Boil-Off Storage",
+    "paper_title": "The Zero-Boil-Off Tank Experiment – Effect of Noncondensable Gas Pressurants",
+    "source_url": "https://ntrs.nasa.gov/citations/20260008683"
+  },
+  {
+    "id": "q_d3a918c2bf",
+    "type": "assertion_reason",
+    "difficulty": "hard",
+    "question": "Assertion: Bubbles produced in the presence of noncondensable gases merge with the main ullage more easily than their pure vapor counterparts.\nReason: Noncondensable gases can cause nonintuitive movements of the ullage in different directions depending on the heating mode of the tank.",
+    "options": [
+      "Both are true, and the reason explains the assertion",
+      "Both are true, but the reason does not explain the assertion",
+      "The assertion is true, but the reason is false",
+      "The assertion is false, but the reason is true"
+    ],
+    "answer": "The assertion is false, but the reason is true",
+    "explanation": "The assertion is false because noncondensable gases result in larger bubbles that have more difficulty merging with the main ullage compared to pure vapor bubbles. The reason is true as explicitly stated in the abstract.",
+    "evidence": "result in larger bubbles that have more difficulty merging with the main ullage compared to their pure vapor counterparts. | NCGs can instigate nonintuitive movements of the ullage in different directions depending on the tank heating mode.",
+    "warnings": [],
+    "topic": "space",
+    "seed_name": "Cryogenic Orbital Refueling and Zero Boil-Off Storage",
+    "paper_title": "The Zero-Boil-Off Tank Experiment – Effect of Noncondensable Gas Pressurants",
+    "source_url": "https://ntrs.nasa.gov/citations/20260008683"
+  },
+  {
+    "id": "q_3111de9fd8",
+    "type": "assertion_reason",
+    "difficulty": "hard",
+    "question": "Assertion: Predictive computational models tailored to enhance the storage and transfer of cryogenic propellant have recently advanced.\nReason: NASA's proactive funding initiatives have fueled the development of predictive computational models for cryogenic propellant management.",
+    "options": [
+      "Both are true, and the reason explains the assertion",
+      "Both are true, but the reason does not explain the assertion",
+      "The assertion is true, but the reason is false",
+      "The assertion is false, but the reason is true"
+    ],
+    "answer": "Both are true, and the reason explains the assertion",
+    "explanation": "The assertion is true, and the reason correctly explains it: NASA's proactive funding initiatives directly drove the advancement of predictive computational models designed to improve cryogenic propellant storage and transfer.",
+    "evidence": "NASA’s proactive funding initiatives have fueled the advancement of predictive computational models tailored to enhance the storage and transfer of cryogenic propellant. | NASA’s proactive funding initiatives have fueled the advancement of predictive computational models tailored to enhance the storage and transfer of cryogenic propellant.",
+    "warnings": [],
+    "topic": "space",
+    "seed_name": "Cryogenic Orbital Refueling and Zero Boil-Off Storage",
+    "paper_title": "Addressing CFM Modeling Gaps for Application into NASA’S Future Cutting Edge Missions",
+    "source_url": "https://ntrs.nasa.gov/citations/20240004293"
+  },
+  {
+    "id": "q_a641f9f7e8",
+    "type": "assertion_reason",
+    "difficulty": "hard",
+    "question": "Assertion: Liquid methane was stored on-orbit for an extended five-month duration during the Robotic Refueling Mission 3 (RRM3) test.\nReason: The Robotic Refueling Mission 3 (RRM3) test evaluated the extended on-orbit storage of liquid oxygen instead of liquid methane.",
+    "options": [
+      "Both are true, and the reason explains the assertion",
+      "Both are true, but the reason does not explain the assertion",
+      "The assertion is true, but the reason is false",
+      "The assertion is false, but the reason is true"
+    ],
+    "answer": "The assertion is true, but the reason is false",
+    "explanation": "The assertion is true because liquid methane was indeed stored on-orbit for five months during the RRM3 test. The reason is false because the abstract specifically states that liquid methane, not liquid oxygen, was stored during the RRM3 test.",
+    "evidence": "(Robotic Refueling Mission 3) RRM3 test during which liquid methane was stored on-orbit for an extended period of five months. | (Robotic Refueling Mission 3) RRM3 test during which liquid methane was stored on-orbit for an extended period of five months.",
+    "warnings": [],
+    "topic": "space",
+    "seed_name": "Cryogenic Orbital Refueling and Zero Boil-Off Storage",
+    "paper_title": "Addressing CFM Modeling Gaps for Application into NASA’S Future Cutting Edge Missions",
+    "source_url": "https://ntrs.nasa.gov/citations/20240004293"
   }
 ]
