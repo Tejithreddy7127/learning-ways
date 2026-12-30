@@ -28,6 +28,10 @@ a{color:var(--accent)}
 .orbit i{position:absolute;top:-5px;width:12px;height:12px;border-radius:50%;background:var(--accent);transform:translateX(-50%);transition:left .4s}
 @media (prefers-reduced-motion:reduce){.orbit i{transition:none}}
 input{display:block;width:100%;margin:.5rem 0;padding:.75rem;font:inherit;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:8px}
+table{width:100%;border-collapse:collapse;margin:1rem 0}
+td,th{text-align:left;padding:.6rem .5rem;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+td:last-child,th:last-child{text-align:right}
+tr.me{font-weight:600;color:var(--accent)}
 </style>
 </head>
 <body>
@@ -74,9 +78,42 @@ async function profile(){
   return data;
 }
 
+async function leaderboard(){
+  show(el('h1', 'Leaderboard'), el('p', 'Loading…'));
+  const { data, error } = await db.from('profiles').select('id,username,total_points')
+    .order('total_points', { ascending: false }).order('created_at').limit(10);
+  if (error){
+    show(el('h1', 'Leaderboard'), el('p', 'Could not load: ' + error.message), button('Back', home));
+    return;
+  }
+  const table = el('table');
+  function row(cells, tag = 'td'){
+    const tr = el('tr');
+    cells.forEach(c => tr.append(el(tag, c)));
+    table.append(tr);
+    return tr;
+  }
+  row(['Rank', 'Player', 'Points'], 'th');
+  data.forEach((p, i) => {
+    const tr = row([i + 1, p.username, p.total_points]);
+    if (user && p.id === user.id) tr.className = 'me';
+  });
+  const nodes = [el('h1', 'Leaderboard'), data.length ? table : el('p', 'No players yet.')];
+  if (user && !data.some(p => p.id === user.id)){
+    const mine = await profile();
+    if (mine){
+      const { count } = await db.from('profiles').select('id', { count: 'exact', head: true })
+        .gt('total_points', mine.total_points);
+      nodes.push(el('p', `Your rank: ${(count ?? 0) + 1}, with ${mine.total_points} points`));
+    }
+  }
+  show(...nodes, button('Back', home, 'primary'));
+}
+
 function account(){
   const box = el('div');
   if (!db) return box;
+  box.append(button('Leaderboard', leaderboard));
   if (!user){
     box.append(button('Log in or sign up to save your points', login));
     return box;
@@ -185,7 +222,8 @@ function result(){
   show(el('h1', `${score} points`),
        el('p', `You answered ${correct} of ${round.length} correctly.`),
        button('Play this topic again', () => start(topic), 'primary'),
-       button('Choose another topic', home));
+       button('Choose another topic', home),
+       ...(db ? [button('See the leaderboard', leaderboard)] : []));
 }
 
 fetch('questions.json')
