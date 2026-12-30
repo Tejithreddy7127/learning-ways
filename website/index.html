@@ -32,6 +32,7 @@ table{width:100%;border-collapse:collapse;margin:1rem 0}
 td,th{text-align:left;padding:.6rem .5rem;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
 td:last-child,th:last-child{text-align:right}
 tr.me{font-weight:600;color:var(--accent)}
+progress{width:100%;height:.7rem;accent-color:var(--accent)}
 </style>
 </head>
 <body>
@@ -110,6 +111,42 @@ async function leaderboard(){
   show(...nodes, button('Back', home, 'primary'));
 }
 
+async function dashboard(){
+  show(el('h1', 'My progress'), el('p', 'Loading…'));
+  const { data, error } = await db.from('attempts').select('topic,is_correct').eq('user_id', user.id);
+  if (error){
+    show(el('h1', 'My progress'), el('p', 'Could not load: ' + error.message), button('Back', home));
+    return;
+  }
+  const topics = {};
+  data.forEach(a => {
+    const t = topics[a.topic] ??= { right: 0, total: 0 };
+    t.total++;
+    if (a.is_correct) t.right++;
+  });
+  const rows = Object.entries(topics).map(([name, t]) => ({ name, ...t, pct: Math.round(t.right / t.total * 100) }))
+    .sort((a, b) => a.pct - b.pct);
+  const nodes = [el('h1', 'My progress')];
+  if (!rows.length){
+    nodes.push(el('p', 'Answer some questions while logged in, and your results will appear here.'));
+  } else {
+    const right = data.filter(a => a.is_correct).length;
+    nodes.push(el('p', `${right} of ${data.length} first answers correct (${Math.round(right / data.length * 100)}%).`));
+    const weak = rows.filter(r => r.total >= 3 && r.pct < 60);
+    if (weak.length){
+      nodes.push(el('h2', 'Practise these next'),
+        ...weak.slice(0, 3).map(r => button(r.name, () => start(r.name))));
+    }
+    nodes.push(el('h2', 'By topic'));
+    rows.forEach(r => {
+      const bar = el('progress');
+      bar.max = 100; bar.value = r.pct; bar.setAttribute('aria-label', r.name);
+      nodes.push(el('p', `${r.name}: ${r.right} of ${r.total} (${r.pct}%)`), bar);
+    });
+  }
+  show(...nodes, button('Back', home, 'primary'));
+}
+
 function account(){
   const box = el('div');
   if (!db) return box;
@@ -120,7 +157,7 @@ function account(){
   }
   const line = el('p', 'Signed in');
   profile().then(p => { if (p) line.textContent = `${p.username}: ${p.total_points} saved points`; });
-  box.append(line, button('Log out', async () => { await db.auth.signOut(); user = null; home(); }));
+  box.append(line, button('My progress', dashboard), button('Log out', async () => { await db.auth.signOut(); user = null; home(); }));
   return box;
 }
 
@@ -161,6 +198,27 @@ async function save(q, ok, note){
   if (!error) note.textContent = 'Saved to your account.';
   else if (error.code === '23505') note.textContent = 'You answered this before, so it adds no new points.';
   else note.textContent = 'Could not save: ' + error.message;
+}
+
+function reportBox(q){
+  const box = el('div');
+  if (!user) return box;
+  box.append(button('Report this question', () => {
+    const reason = el('input');
+    reason.maxLength = 500;
+    reason.placeholder = 'What is wrong with it?';
+    reason.setAttribute('aria-label', 'What is wrong with this question?');
+    const msg = el('p'); msg.setAttribute('role', 'alert');
+    const send = button('Send report', async () => {
+      if (!reason.value.trim()){ msg.textContent = 'Write a short reason first.'; return; }
+      send.disabled = true;
+      const { error } = await db.from('reports').insert({ question_id: q.id, reason: reason.value.trim() });
+      if (error){ send.disabled = false; msg.textContent = 'Could not send: ' + error.message; }
+      else box.replaceChildren(el('p', 'Thanks, your report was sent.'));
+    });
+    box.replaceChildren(reason, send, msg);
+  }));
+  return box;
 }
 
 function home(){
@@ -211,6 +269,7 @@ function ask(){
       link.href = q.source_url; link.target = '_blank'; link.rel = 'noopener';
       after.append(link);
     }
+    after.append(reportBox(q));
     const last = at === round.length - 1;
     after.append(button(last ? 'See my result' : 'Next question',
                         () => { at++; last ? result() : ask(); }, 'primary'));
