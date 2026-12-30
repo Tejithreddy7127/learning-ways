@@ -418,5 +418,383 @@
       "paper_title": "Digital and Robotic Twinning for Validation of Proximity Operations and Formation Flying",
       "source_url": "https://arxiv.org/abs/2507.20034v3"
     }
+  ],
+  "https://arxiv.org/abs/2402.14750v1": [
+    {
+      "id": "q_d9005755ea",
+      "type": "assertion_reason",
+      "difficulty": "hard",
+      "question": "Assertion: Testing novel spacecraft autonomy on-orbit can be high risk and prohibitively expensive.\nReason: Crazyflie 2.1 drones feature expansion decks that enable capabilities like positioning systems, wireless charging, and AI.",
+      "options": [
+        "Both are true, and the reason explains the assertion",
+        "Both are true, but the reason does not explain the assertion",
+        "The assertion is true, but the reason is false",
+        "The assertion is false, but the reason is true"
+      ],
+      "answer": "Both are true, but the reason does not explain the assertion",
+      "explanation": "Both statements are true according to the abstract, but the capabilities provided by Crazyflie expansion decks do not explain why on-orbit testing of spacecraft autonomy is high risk and expensive.",
+      "evidence": "Testing spacecraft autonomy on-orbit can be high risk and prohibitively expensive. | include expansion decks which allow for features such as positioning systems, distance and/or motion sensors, wireless charging, and AI capabilities.",
+      "warnings": [],
+      "topic": "space",
+      "seed_name": "CAESAR Center for Autonomous Space Exploration and Research",
+      "paper_title": "Testing Spacecraft Formation Flying with Crazyflie Drones as Satellite Surrogates",
+      "source_url": "https://arxiv.org/abs/2402.14750v1"
+    },
+    {
+      "id": "q_3811ee6dcb",
+      "type": "assertion_reason",
+      "difficulty": "hard",
+      "question": "Assertion: Crazyflie drone models cannot be used to simulate spacecraft relative motion dynamics produced by neural network control systems.\nReason: Crazyflie drones are becoming ubiquitous in flight testing labs because they are affordable, open source, and readily available.",
+      "options": [
+        "Both are true, and the reason explains the assertion",
+        "Both are true, but the reason does not explain the assertion",
+        "The assertion is true, but the reason is false",
+        "The assertion is false, but the reason is true"
+      ],
+      "answer": "The assertion is false, but the reason is true",
+      "explanation": "The assertion is false because the abstract explicitly states that models of Crazyflie drones are used to simulate spacecraft relative motion dynamics via trajectories output by neural network control systems. The reason is true as directly stated in the text.",
+      "evidence": "models of Crazyflie drones are used to simulate the relative motion dynamics of spacecraft ... via trajectories output by neural network control systems. | The Crazyflie drones are increasingly becoming ubiquitous in flight testing labs because they are affordable, open source, readily available",
+      "warnings": [],
+      "topic": "space",
+      "seed_name": "CAESAR Center for Autonomous Space Exploration and Research",
+      "paper_title": "Testing Spacecraft Formation Flying with Crazyflie Drones as Satellite Surrogates",
+      "source_url": "https://arxiv.org/abs/2402.14750v1"
+    }
+  ],
+  "https://arxiv.org/abs/2509.15491v1": [
+    {
+      "id": "q_d1969c17cc",
+      "type": "assertion_reason",
+      "difficulty": "hard",
+      "question": "Assertion: In spacecraft validation, sliding-mode control achieved 81.4% lower energy consumption compared to Proportional-Derivative baselines.\nReason: Both spacecraft formation flying and autonomous underwater vehicles share uncertain six degrees of freedom rigid-body dynamics.",
+      "options": [
+        "Both are true, and the reason explains the assertion",
+        "Both are true, but the reason does not explain the assertion",
+        "The assertion is true, but the reason is false",
+        "The assertion is false, but the reason is true"
+      ],
+      "answer": "Both are true, but the reason does not explain the assertion",
+      "explanation": "Both statements are true based on the abstract, but the shared six degrees of freedom dynamics across domains does not explain why the sliding-mode controller reduced energy consumption compared to Proportional-Derivative baselines in spacecraft validation.",
+      "evidence": "SMC controller achieved submillimeter alignment with 21.7% lower tracking error and 81.4% lower energy consumption compared to Proportional-Derivative PD controller baselines. | both share uncertain six degrees of freedom (6-DOF) rigid-body dynamics, relative motion, and tight tracking needs",
+      "warnings": [],
+      "topic": "space",
+      "seed_name": "CAESAR Center for Autonomous Space Exploration and Research",
+      "paper_title": "Explainable AI-Enhanced Supervisory Control for Robust Multi-Agent Robotic Systems",
+      "source_url": "https://arxiv.org/abs/2509.15491v1"
+    },
+    {
+      "id": "q_e2b21b8d06",
+      "type": "assertion_reason",
+      "difficulty": "hard",
+      "question": "Assertion: Proportional-Derivative controllers achieved 21.7% lower tracking error than sliding-mode controllers during spacecraft formation flying validation.\nReason: Monte Carlo-driven optimization provides training data that enables transparent real-time trade-offs.",
+      "options": [
+        "Both are true, and the reason explains the assertion",
+        "Both are true, but the reason does not explain the assertion",
+        "The assertion is true, but the reason is false",
+        "The assertion is false, but the reason is true"
+      ],
+      "answer": "The assertion is false, but the reason is true",
+      "explanation": "The assertion is false because the sliding-mode controller (SMC) achieved 21.7% lower tracking error than the Proportional-Derivative (PD) controller baselines, not vice versa. The reason is true as stated directly in the abstract.",
+      "evidence": "SMC controller achieved submillimeter alignment with 21.7% lower tracking error and 81.4% lower energy consumption compared to Proportional-Derivative PD controller baselines. | Monte Carlo-driven optimization provides the training data, enabling transparent real-time trade-offs.",
+      "warnings": [],
+      "topic": "space",
+      "seed_name": "CAESAR Center for Autonomous Space Exploration and Research",
+      "paper_title": "Explainable AI-Enhanced Supervisory Control for Robust Multi-Agent Robotic Systems",
+      "source_url": "https://arxiv.org/abs/2509.15491v1"
+    }
+  ],
+  "https://arxiv.org/abs/2307.09938v2": [
+    {
+      "id": "q_165c6a186f",
+      "type": "assertion_reason",
+      "difficulty": "hard",
+      "question": "Assertion: The classical Lagrange multiplier approach yields unsatisfactory state estimations when tracking post-collision space debris.\nReason: The optimization problem formulated from observing the trajectory deviation of the active satellite is under-determined.",
+      "options": [
+        "Both are true, and the reason explains the assertion",
+        "Both are true, but the reason does not explain the assertion",
+        "The assertion is true, but the reason is false",
+        "The assertion is false, but the reason is true"
+      ],
+      "answer": "Both are true, and the reason explains the assertion",
+      "explanation": "Both the assertion and the reason are true, and the reason explains the assertion. The abstract directly states that the Lagrange multiplier approach's state estimation is not satisfactory because the underlying optimization system is under-determined.",
+      "evidence": "observed that its state estimation is not satisfactory | its state estimation is not satisfactory as the system is under-determined.",
+      "warnings": [],
+      "topic": "space",
+      "seed_name": "Physics-Informed Neural Networks for LEO Ephemerides",
+      "paper_title": "Tracking an Untracked Space Debris After an Inelastic Collision Using Physics Informed Neural Network",
+      "source_url": "https://arxiv.org/abs/2307.09938v2"
+    },
+    {
+      "id": "q_fe7aa02043",
+      "type": "assertion_reason",
+      "difficulty": "hard",
+      "question": "Assertion: Physics Informed Neural Network (PINN)-based methods achieve better predictions for the post-collision state and physical parameters of untracked space debris than alternative methods.\nReason: The classical Lagrange multiplier approach provides accurate state estimations because the debris tracking system of equations is fully determined.",
+      "options": [
+        "Both are true, and the reason explains the assertion",
+        "Both are true, but the reason does not explain the assertion",
+        "The assertion is true, but the reason is false",
+        "The assertion is false, but the reason is true"
+      ],
+      "answer": "The assertion is true, but the reason is false",
+      "explanation": "The assertion is true because the abstract reports that PINN-based methods provide better predictions for position, velocity, mass, and coefficient of restitution than other methods. The reason is false because the abstract explicitly states that the system is under-determined and the state estimation of the Lagrange multiplier approach is not satisfactory.",
+      "evidence": "PINN-based methods provide a better prediction for position, velocity, mass and coefficient of restitution of the space debris compared to other methods. | its state estimation is not satisfactory as the system is under-determined.",
+      "warnings": [],
+      "topic": "space",
+      "seed_name": "Physics-Informed Neural Networks for LEO Ephemerides",
+      "paper_title": "Tracking an Untracked Space Debris After an Inelastic Collision Using Physics Informed Neural Network",
+      "source_url": "https://arxiv.org/abs/2307.09938v2"
+    }
+  ],
+  "https://arxiv.org/abs/2403.19736v1": [
+    {
+      "id": "q_de57ada700",
+      "type": "assertion_reason",
+      "difficulty": "hard",
+      "question": "Assertion: Combining a physics model with a Deep Neural Network enables more efficient and effective utilization of machine learning resources in satellite state estimation.\nReason: In a simulation of a geostationary satellite, Physics-Informed Neural Networks achieved significantly lower observation residuals than the best-fit physics model.",
+      "options": [
+        "Both are true, and the reason explains the assertion",
+        "Both are true, but the reason does not explain the assertion",
+        "The assertion is true, but the reason is false",
+        "The assertion is false, but the reason is true"
+      ],
+      "answer": "Both are true, but the reason does not explain the assertion",
+      "explanation": "Both statements are true. However, the reason describes a performance metric from a specific simulation, which does not explain why resource utilization is more efficient (the efficiency is achieved because the machine learning model does not need to learn astrodynamics).",
+      "evidence": "results in more efficient and effective utilization of machine learning resources. | the PINN outperformed the best-fit physics model by orders of magnitude for both observation residuals",
+      "warnings": [],
+      "topic": "space",
+      "seed_name": "Physics-Informed Neural Networks for LEO Ephemerides",
+      "paper_title": "Physics-Informed Neural Networks for Satellite State Estimation",
+      "source_url": "https://arxiv.org/abs/2403.19736v1"
+    },
+    {
+      "id": "q_d9d98ca783",
+      "type": "assertion_reason",
+      "difficulty": "hard",
+      "question": "Assertion: Traditional physics-based models perform poorly when estimating and propagating the orbital states of non-maneuvering satellites.\nReason: Satellites that utilize low-thrust electric propulsion experience anomalous accelerations that are not well-modeled by traditional physics-based approaches.",
+      "options": [
+        "Both are true, and the reason explains the assertion",
+        "Both are true, but the reason does not explain the assertion",
+        "The assertion is true, but the reason is false",
+        "The assertion is false, but the reason is true"
+      ],
+      "answer": "The assertion is false, but the reason is true",
+      "explanation": "The assertion is false because traditional physics-based models are exceedingly good at estimating and propagating orbital states for non-maneuvering satellites. The reason is true because low-thrust electric propulsion causes anomalous accelerations that are not well-modeled by standard physics approaches.",
+      "evidence": "These models are exceedingly good at estimating and propagating orbital states for non-maneuvering satellites | anomalous accelerations that a satellite might experience which are not well-modeled, such as satellites that use low-thrust electric propulsion",
+      "warnings": [],
+      "topic": "space",
+      "seed_name": "Physics-Informed Neural Networks for LEO Ephemerides",
+      "paper_title": "Physics-Informed Neural Networks for Satellite State Estimation",
+      "source_url": "https://arxiv.org/abs/2403.19736v1"
+    }
+  ],
+  "https://arxiv.org/abs/2606.18386v1": [
+    {
+      "id": "q_f4a769f59f",
+      "type": "assertion_reason",
+      "difficulty": "hard",
+      "question": "Assertion: The proposed physics-informed neural network framework retains physical interpretability while gaining the flexibility to represent realistic galactic potentials.\nReason: The framework treats an analytic potential model as a structured prior and learns corrections on top of it.",
+      "options": [
+        "Both are true, and the reason explains the assertion",
+        "Both are true, but the reason does not explain the assertion",
+        "The assertion is true, but the reason is false",
+        "The assertion is false, but the reason is true"
+      ],
+      "answer": "Both are true, and the reason explains the assertion",
+      "explanation": "Both statements are true, and the reason explains the assertion. The abstract directly states that by treating an analytic model as a structured prior and learning corrections on top of it, the method is able to retain interpretability while gaining flexibility.",
+      "evidence": "the method retains physical interpretability while gaining the flexibility to represent realistic galactic potentials | By treating an analytic model as a structured prior and learning corrections on top of it",
+      "warnings": [],
+      "topic": "space",
+      "seed_name": "Physics-Informed Neural Networks for LEO Ephemerides",
+      "paper_title": "Reconstructing Galactic Gravitational Potentials from Stellar Kinematics with Physics-Informed Neural Networks",
+      "source_url": "https://arxiv.org/abs/2606.18386v1"
+    },
+    {
+      "id": "q_f81c259a6f",
+      "type": "assertion_reason",
+      "difficulty": "hard",
+      "question": "Assertion: Analytic potential models struggle to capture complex, non-axisymmetric structure and time-dependent perturbations.\nReason: Standard neural network-based methods are incapable of capturing complex structural details in galactic potential modeling.",
+      "options": [
+        "Both are true, and the reason explains the assertion",
+        "Both are true, but the reason does not explain the assertion",
+        "The assertion is true, but the reason is false",
+        "The assertion is false, but the reason is true"
+      ],
+      "answer": "The assertion is true, but the reason is false",
+      "explanation": "The assertion is true, as the abstract states that analytic models struggle to capture complex, non-axisymmetric structures and time-dependent perturbations. The reason is false because the abstract notes that neural network-based methods can capture this complexity, though they offer little interpretability.",
+      "evidence": "Analytic potential models offer interpretability and efficiency but struggle to capture complex, non-axisymmetric structure and time-dependent perturbations. | Neural network-based methods can capture this complexity but offer little interpretability.",
+      "warnings": [],
+      "topic": "space",
+      "seed_name": "Physics-Informed Neural Networks for LEO Ephemerides",
+      "paper_title": "Reconstructing Galactic Gravitational Potentials from Stellar Kinematics with Physics-Informed Neural Networks",
+      "source_url": "https://arxiv.org/abs/2606.18386v1"
+    }
+  ],
+  "https://ntrs.nasa.gov/citations/20210020630": [
+    {
+      "id": "q_2c65941117",
+      "type": "assertion_reason",
+      "difficulty": "hard",
+      "question": "Assertion: Estimating Atmospheric Motion Vectors by tracking individual pixels with dense optical flow represents a promising new research direction.\nReason: Atmospheric Motion Vectors are typically sourced from geostationary sensors due to the availability of high-frequency observations.",
+      "options": [
+        "Both are true, and the reason explains the assertion",
+        "Both are true, but the reason does not explain the assertion",
+        "The assertion is true, but the reason is false",
+        "The assertion is false, but the reason is true"
+      ],
+      "answer": "Both are true, but the reason does not explain the assertion",
+      "explanation": "Both statements are true according to the text, but the availability of high-frequency geostationary observations explains why AMVs are typically sourced from geostationary sensors, not why dense optical flow pixel-tracking is a promising new direction.",
+      "evidence": "estimating AMVs by tracking individual pixels with dense optical flow is a promising new direction. | which are typically sourced from geostationary sensors due to the availability of high frequency observations.",
+      "warnings": [],
+      "topic": "space",
+      "seed_name": "Physics-Informed Neural Networks for LEO Ephemerides",
+      "paper_title": "Towards Physics Guided Optical Flow for Tracking Atmospheric Motion",
+      "source_url": "https://ntrs.nasa.gov/citations/20210020630"
+    },
+    {
+      "id": "q_3984180e1b",
+      "type": "assertion_reason",
+      "difficulty": "hard",
+      "question": "Assertion: The deep learning framework developed for predicting Atmospheric Motion Vectors relies on a fully supervised learning approach.\nReason: Labels from the CALIPSO low-earth orbit satellite are used to predict cloud height from 16-band geostationary images using a neural network.",
+      "options": [
+        "Both are true, and the reason explains the assertion",
+        "Both are true, but the reason does not explain the assertion",
+        "The assertion is true, but the reason is false",
+        "The assertion is false, but the reason is true"
+      ],
+      "answer": "The assertion is false, but the reason is true",
+      "explanation": "The assertion is false because the abstract explicitly states that the framework's approach is semi-supervised. The reason is true as it directly matches the details provided about cloud height prediction.",
+      "evidence": "The approach is semi-supervised | In the vertical direction, we use labels from the CALIPSO low-earth orbit satellite to predict cloud height from 16-band geostationary images with a neural network.",
+      "warnings": [],
+      "topic": "space",
+      "seed_name": "Physics-Informed Neural Networks for LEO Ephemerides",
+      "paper_title": "Towards Physics Guided Optical Flow for Tracking Atmospheric Motion",
+      "source_url": "https://ntrs.nasa.gov/citations/20210020630"
+    }
+  ],
+  "https://ntrs.nasa.gov/citations/20230018600": [
+    {
+      "id": "q_746b5d850f",
+      "type": "assertion_reason",
+      "difficulty": "hard",
+      "question": "Assertion: NASA weighs whether and how to support space based solar power development through the lens of innovating for humanity's benefit.\nReason: Innovating for the benefit of humanity is part of NASA's official mission.",
+      "options": [
+        "Both are true, and the reason explains the assertion",
+        "Both are true, but the reason does not explain the assertion",
+        "The assertion is true, but the reason is false",
+        "The assertion is false, but the reason is true"
+      ],
+      "answer": "Both are true, and the reason explains the assertion",
+      "explanation": "Both statements are true. NASA evaluates SBSP development through the lens of human benefit specifically because innovating for the benefit of humanity is part of its core mission.",
+      "evidence": "it is through this lens that the Agency weighs whether and how to support SBSP development. | Part of NASA’s mission is to innovate for the benefit of humanity",
+      "warnings": [],
+      "topic": "space",
+      "seed_name": "Earth Digital Twin and Space-Based Solar Power",
+      "paper_title": "Space Based Solar Power",
+      "source_url": "https://ntrs.nasa.gov/citations/20230018600"
+    },
+    {
+      "id": "q_27e9f1181d",
+      "type": "assertion_reason",
+      "difficulty": "hard",
+      "question": "Assertion: Space based solar power is currently understood to be cost prohibitive and technically infeasible.\nReason: Skeptics claim that space based solar power already has a clear development path.",
+      "options": [
+        "Both are true, and the reason explains the assertion",
+        "Both are true, but the reason does not explain the assertion",
+        "The assertion is true, but the reason is false",
+        "The assertion is false, but the reason is true"
+      ],
+      "answer": "The assertion is true, but the reason is false",
+      "explanation": "The assertion is true as the abstract states SBSP is currently understood to be cost prohibitive and technically infeasible. The reason is false because skeptics actually state that SBSP has no clear development path.",
+      "evidence": "While it is generally understood that SBSP is cost prohibitive and technically infeasible today | Skeptics say SBSP has no clear development path",
+      "warnings": [],
+      "topic": "space",
+      "seed_name": "Earth Digital Twin and Space-Based Solar Power",
+      "paper_title": "Space Based Solar Power",
+      "source_url": "https://ntrs.nasa.gov/citations/20230018600"
+    }
+  ],
+  "https://ntrs.nasa.gov/citations/20220014049": [
+    {
+      "id": "q_0a8598ec33",
+      "type": "assertion_reason",
+      "difficulty": "hard",
+      "question": "Assertion: Space-based solar power involves gathering energy in space and wirelessly transmitting it to users.\nReason: Major government agencies across Europe, Asia, and the Americas have recently renewed their space-based solar power investigations.",
+      "options": [
+        "Both are true, and the reason explains the assertion",
+        "Both are true, but the reason does not explain the assertion",
+        "The assertion is true, but the reason is false",
+        "The assertion is false, but the reason is true"
+      ],
+      "answer": "Both are true, but the reason does not explain the assertion",
+      "explanation": "Both statements are true according to the abstract, but the renewal of government investigations does not explain the basic operational definition of space-based solar power.",
+      "evidence": "Space-based solar power (SBSP) is the concept of gathering power in space and transmitting it wirelessly to users on Earth or elsewhere in space. | Several major government agencies in Europe, Asia, and the Americas have renewed their SBSP investigations",
+      "warnings": [],
+      "topic": "space",
+      "seed_name": "Earth Digital Twin and Space-Based Solar Power",
+      "paper_title": "Methodology Report of Cost Benefit Analysis of Space Based Solar Power",
+      "source_url": "https://ntrs.nasa.gov/citations/20220014049"
+    },
+    {
+      "id": "q_b85fe7f5cf",
+      "type": "assertion_reason",
+      "difficulty": "hard",
+      "question": "Assertion: Space-based solar power systems are designed to wirelessly transmit power exclusively to users located on Earth.\nReason: Hundreds of millions of dollars have been donated to universities to advance the technical state of the art of space-based solar power.",
+      "options": [
+        "Both are true, and the reason explains the assertion",
+        "Both are true, but the reason does not explain the assertion",
+        "The assertion is true, but the reason is false",
+        "The assertion is false, but the reason is true"
+      ],
+      "answer": "The assertion is false, but the reason is true",
+      "explanation": "The assertion is false because space-based solar power can transmit energy to users on Earth or elsewhere in space. The reason is true as stated in the abstract.",
+      "evidence": "transmitting it wirelessly to users on Earth or elsewhere in space. | hundreds of millions of dollars have been donated to universities to advance the technical state of the art.",
+      "warnings": [],
+      "topic": "space",
+      "seed_name": "Earth Digital Twin and Space-Based Solar Power",
+      "paper_title": "Methodology Report of Cost Benefit Analysis of Space Based Solar Power",
+      "source_url": "https://ntrs.nasa.gov/citations/20220014049"
+    }
+  ],
+  "https://ntrs.nasa.gov/citations/20240008752": [
+    {
+      "id": "q_b3dfba7684",
+      "type": "assertion_reason",
+      "difficulty": "hard",
+      "question": "Assertion: Evaluated Space Based Solar Power (SBSP) designs are currently found to be more expensive than terrestrial renewable electricity alternatives.\nReason: The lifecycle costs per unit of electricity for the evaluated SBSP designs are estimated to be 12 to 80 times higher than terrestrial alternatives.",
+      "options": [
+        "Both are true, and the reason explains the assertion",
+        "Both are true, but the reason does not explain the assertion",
+        "The assertion is true, but the reason is false",
+        "The assertion is false, but the reason is true"
+      ],
+      "answer": "Both are true, and the reason explains the assertion",
+      "explanation": "Both statements are true. The abstract explicitly states that SBSP designs are more expensive than terrestrial alternatives, and explains this cost disparity by pointing out that their lifecycle costs per unit of electricity may be 12 to 80 times higher.",
+      "evidence": "We find the SBSP designs are more expensive than terrestrial alternatives | may have lifecycle costs per unit of electricity that are 12-80 times higher.",
+      "warnings": [],
+      "topic": "space",
+      "seed_name": "Earth Digital Twin and Space-Based Solar Power",
+      "paper_title": "Space Based Solar Power Study",
+      "source_url": "https://ntrs.nasa.gov/citations/20240008752"
+    },
+    {
+      "id": "q_73a0d726e6",
+      "type": "assertion_reason",
+      "difficulty": "hard",
+      "question": "Assertion: Cost competitiveness for SBSP designs relative to terrestrial alternatives could potentially be achieved in the future.\nReason: The baseline assessment incorporates all necessary launch and manufacturing capability improvements required for SBSP to achieve cost parity.",
+      "options": [
+        "Both are true, and the reason explains the assertion",
+        "Both are true, but the reason does not explain the assertion",
+        "The assertion is true, but the reason is false",
+        "The assertion is false, but the reason is true"
+      ],
+      "answer": "The assertion is true, but the reason is false",
+      "explanation": "The assertion is true because the abstract states cost competitiveness may be achieved under a favorable combination of improvements. The reason is false because the abstract specifies that these required launch and manufacturing advancements are beyond those assumed in the baseline assessment.",
+      "evidence": "we do find cost competitiveness may be achieved if a favorable combination of cost and capability improvements | that are beyond the advancements assumed in the baseline assessment can be attained.",
+      "warnings": [],
+      "topic": "space",
+      "seed_name": "Earth Digital Twin and Space-Based Solar Power",
+      "paper_title": "Space Based Solar Power Study",
+      "source_url": "https://ntrs.nasa.gov/citations/20240008752"
+    }
   ]
 }

@@ -430,3 +430,33 @@ Summary: 67 questions from 19 of 19 papers (easy 17, medium 33, hard 17)
 2026-12-29 18:11:39,891 [assertions] every Gemini model refused with 429, so the free quota (per minute or per day) looks used up. Run again later.
 2026-12-29 18:11:39,897 [assertions] 
 20 assertion questions; website now has 87 questions (9 papers still to do)
+2026-12-29 20:17:01,476 [assertions] Testing Spacecraft Formation Flying with Crazyflie Drones as Satellite Surrogate
+2026-12-29 20:17:02,105 [breakdowns]    gemini-3.5-flash: limit reached (429). You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, h
+2026-12-29 20:17:32,630 [breakdowns]    gemini-3.7-flash: limit reached (429). You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, h
+2026-12-29 20:18:03,190 [breakdowns]    gemini-3.8-flash: limit reached (429). You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, h
+2026-12-30 17:00:05,449 [assertions] Testing Spacecraft Formation Flying with Crazyflie Drones as Satellite Surrogate
+2026-12-30 17:00:49,774 [assertions]    kept 2 of 2
+2026-12-30 17:00:59,893 [assertions] Explainable AI-Enhanced Supervisory Control for Robust Multi-Agent Robotic Syste
+2026-12-30 17:01:59,556 [breakdowns]    gemini-3.5-flash busy, code 504 (attempt 1/3)
+2026-12-30 17:02:26,344 [assertions]    kept 2 of 2
+2026-12-30 17:02:36,345 [assertions] Tracking an Untracked Space Debris After an Inelastic Collision Using Physics In
+2026-12-30 17:03:16,171 [assertions]    kept 2 of 2
+2026-12-30 17:03:26,171 [assertions] Physics-Informed Neural Networks for Satellite State Estimation
+2026-12-30 17:04:26,338 [breakdowns]    gemini-3.5-flash: ReadTimeout (attempt 1/3)
+2026-12-30 17:05:30,959 [breakdowns]    gemini-3.5-flash busy, code 504 (attempt 2/3)
+2026-12-30 17:06:24,078 [assertions]    kept 2 of 2
+2026-12-30 17:06:34,079 [assertions] Reconstructing Galactic Gravitational Potentials from Stellar Kinematics with Ph
+2026-12-30 17:07:20,518 [assertions]    kept 2 of 2
+2026-12-30 17:07:30,518 [assertions] Towards Physics Guided Optical Flow for Tracking Atmospheric Motion
+2026-12-30 17:08:28,601 [assertions]    kept 2 of 2
+2026-12-30 17:08:38,602 [assertions] Space Based Solar Power
+2026-12-30 17:09:38,285 [breakdowns]    gemini-3.5-flash busy, code 504 (attempt 1/3)
+2026-12-30 17:10:13,794 [assertions]    kept 2 of 2
+2026-12-30 17:10:23,796 [assertions] Methodology Report of Cost Benefit Analysis of Space Based Solar Power
+2026-12-30 17:10:56,159 [assertions]    kept 2 of 2
+2026-12-30 17:11:06,163 [assertions] Space Based Solar Power Study
+2026-12-30 17:11:42,660 [assertions]    kept 2 of 2
+2026-12-30 17:11:52,705 [assertions] 
+38 assertion questions; website now has 105 questions (0 papers still to do)
+2026-12-30 17:13:20,412 [assertions] 
+34 assertion questions; website now has 101 questions (0 papers still to do)
