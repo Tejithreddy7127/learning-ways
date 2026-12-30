@@ -27,10 +27,13 @@ a{color:var(--accent)}
 .orbit{position:relative;height:2px;background:var(--line);margin:1rem 0 1.5rem}
 .orbit i{position:absolute;top:-5px;width:12px;height:12px;border-radius:50%;background:var(--accent);transform:translateX(-50%);transition:left .4s}
 @media (prefers-reduced-motion:reduce){.orbit i{transition:none}}
+input{display:block;width:100%;margin:.5rem 0;padding:.75rem;font:inherit;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:8px}
 </style>
 </head>
 <body>
 <main id="app"><p>Loading questions…</p></main>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="config.js"></script>
 <script>
 const app = document.getElementById('app');
 const POINTS = {easy:10, medium:20, hard:30};
@@ -60,11 +63,75 @@ function button(text, action, cls){
   return b;
 }
 
+let db = null, user = null;
+try {
+  if (SUPABASE_URL.startsWith('https://')) db = supabase.createClient(SUPABASE_URL, SUPABASE_KEY);
+} catch (e) { /* the quiz still works without accounts */ }
+
+async function profile(){
+  if (!user) return null;
+  const { data } = await db.from('profiles').select('username,total_points').eq('id', user.id).maybeSingle();
+  return data;
+}
+
+function account(){
+  const box = el('div');
+  if (!db) return box;
+  if (!user){
+    box.append(button('Log in or sign up to save your points', login));
+    return box;
+  }
+  const line = el('p', 'Signed in');
+  profile().then(p => { if (p) line.textContent = `${p.username}: ${p.total_points} saved points`; });
+  box.append(line, button('Log out', async () => { await db.auth.signOut(); user = null; home(); }));
+  return box;
+}
+
+function field(type, label){
+  const i = el('input');
+  i.type = type; i.placeholder = label; i.setAttribute('aria-label', label);
+  return i;
+}
+
+function login(){
+  const name = field('text', 'Username (only for sign up)');
+  const email = field('email', 'Email');
+  const pass = field('password', 'Password (at least 6 characters)');
+  const msg = el('p'); msg.setAttribute('role', 'alert');
+
+  async function go(signUp){
+    if (signUp && name.value.trim().length < 3){ msg.textContent = 'Choose a username of at least 3 characters.'; return; }
+    msg.textContent = 'Please wait…';
+    const creds = { email: email.value.trim(), password: pass.value };
+    const { data, error } = signUp
+      ? await db.auth.signUp({ ...creds, options: { data: { username: name.value.trim() } } })
+      : await db.auth.signInWithPassword(creds);
+    if (error){
+      msg.textContent = error.message.includes('Database error') ? 'That username is taken. Try another.' : error.message;
+    } else if (!data.session){
+      msg.textContent = 'Check your email to confirm your account, then log in.';
+    } else { user = data.user; home(); }
+  }
+  show(el('h1', 'Your account'), name, email, pass,
+       button('Log in', () => go(false), 'primary'), button('Sign up', () => go(true)),
+       msg, button('Back', home));
+}
+
+async function save(q, ok, note){
+  if (!user) return;
+  const { error } = await db.from('attempts').insert(
+    { question_id: q.id, topic: q.seed_name, is_correct: ok, points: ok ? POINTS[q.difficulty] : 0 });
+  if (!error) note.textContent = 'Saved to your account.';
+  else if (error.code === '23505') note.textContent = 'You answered this before, so it adds no new points.';
+  else note.textContent = 'Could not save: ' + error.message;
+}
+
 function home(){
   const names = [...new Set(all.map(q => q.seed_name))];
   const count = n => all.filter(q => q.seed_name === n).length;
   show(el('h1','Learning Ways'),
        el('p','Pick a topic and test what you know about real space and engineering research.'),
+       account(),
        button(`All topics (${all.length} questions)`, () => start(''), 'primary'),
        ...names.map(n => button(`${n} (${count(n)})`, () => start(n))));
 }
@@ -99,6 +166,9 @@ function ask(){
     const ok = chosen === q.answer;
     if (ok){ score += POINTS[q.difficulty]; correct++; top.lastChild.textContent = `${score} points`; }
     after.append(el('h2', ok ? `Correct, +${POINTS[q.difficulty]} points` : 'Not quite'), el('p', q.explanation));
+    const note = el('p');
+    after.append(note);
+    save(q, ok, note);
     if (/^https?:\/\//.test(q.source_url)){
       const link = el('a', 'Read the paper: ' + q.paper_title);
       link.href = q.source_url; link.target = '_blank'; link.rel = 'noopener';
@@ -120,7 +190,11 @@ function result(){
 
 fetch('questions.json')
   .then(r => { if (!r.ok) throw new Error(); return r.json(); })
-  .then(data => { all = data; if (!all.length) throw new Error(); home(); })
+  .then(async data => {
+    all = data; if (!all.length) throw new Error();
+    if (db) user = (await db.auth.getSession()).data.session?.user ?? null;
+    home();
+  })
   .catch(() => show(el('h1','Questions did not load'),
     el('p','Check that questions.json is in the website folder, and open this page through localhost or your Netlify link, not by double-clicking the file.')));
 </script>
