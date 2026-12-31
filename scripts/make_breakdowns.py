@@ -115,6 +115,10 @@ def ask_json(prompt, retries=None):
                     log.warning("   %s: limit reached (429). %s", model, short_reason(err))
                     time.sleep(config.RATE_LIMIT_WAIT_SECONDS)
                     break   # try the next model instead of hammering this one
+                if err.code == 404:
+                    log.warning("   %s: model not available for this project (404). Skipping it.",
+                                model)
+                    break   # a retired or misspelled model name must not stop the other models
                 if not is_retryable(err.code):
                     raise
                 log.warning("   %s busy, code %s (attempt %d/%d)",

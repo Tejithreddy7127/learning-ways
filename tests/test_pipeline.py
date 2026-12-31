@@ -340,6 +340,28 @@ class QuotaTests(unittest.TestCase):
         self.assertEqual(mb.ask_json("prompt"), GOOD_BREAKDOWN)
         self.assertEqual(len(calls), 2)
 
+    def test_unknown_model_404_is_skipped_not_fatal(self):
+        calls = []
+
+        def generate(model, contents, config):
+            calls.append(model)
+            if len(calls) == 1:
+                raise FakeClientError(404)
+            return pytypes.SimpleNamespace(text=json.dumps(GOOD_BREAKDOWN))
+
+        self.fake_client(generate)
+        self.assertEqual(mb.ask_json("prompt"), GOOD_BREAKDOWN)
+        self.assertEqual(len(calls), 2)
+
+    def test_all_models_404_is_a_plain_failure_not_a_quota_problem(self):
+        def generate(model, contents, config):
+            raise FakeClientError(404)
+
+        self.fake_client(generate)
+        with self.assertRaises(RuntimeError) as ctx:
+            mb.ask_json("prompt")
+        self.assertNotIsInstance(ctx.exception, mb.QuotaExhausted)
+
     def test_run_stops_early_when_quota_is_used_up(self):
         tmp = self.make_files(3)
         calls = []
