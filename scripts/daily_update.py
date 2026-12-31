@@ -10,6 +10,8 @@ import config
 
 config.MAX_ROUNDS = 1          # no long waiting; tomorrow's run continues
 config.MAX_NEW_PER_RUN = 3     # protects the free Gemini quota
+config.RETRIES_PER_MODEL = 1      # one try per model, then move on
+config.STOP_AFTER_FAILURES = 1
 
 import collect_data as cd
 import make_assertions

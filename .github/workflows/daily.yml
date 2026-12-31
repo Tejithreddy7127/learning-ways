@@ -16,9 +16,11 @@ jobs:
           python-version: "3.13"
       - run: pip install -r requirements.txt
       - run: python scripts/daily_update.py
+        timeout-minutes: 30        # leaves time to save finished work
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       - name: Save new data
+        if: ${{ !cancelled() }}    # save even if the update step ran out of time
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
