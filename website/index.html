@@ -113,7 +113,7 @@ async function leaderboard(){
 
 async function dashboard(){
   show(el('h1', 'My progress'), el('p', 'Loading…'));
-  const { data, error } = await db.from('attempts').select('topic,is_correct').eq('user_id', user.id);
+  const { data, error } = await db.from('attempts').select('topic,is_correct,points').eq('user_id', user.id);
   if (error){
     show(el('h1', 'My progress'), el('p', 'Could not load: ' + error.message), button('Back', home));
     return;
@@ -137,6 +137,8 @@ async function dashboard(){
       nodes.push(el('h2', 'Practise these next'),
         ...weak.slice(0, 3).map(r => button(r.name, () => start(r.name))));
     }
+    nodes.push(el('h2', 'Badges'),
+      ...badges(data).map(([name, how, got]) => el('p', `${got ? '★' : '☆'} ${name}: ${how}${got ? ' (earned)' : ''}`)));
     nodes.push(el('h2', 'By topic'));
     rows.forEach(r => {
       const bar = el('progress');
@@ -145,6 +147,40 @@ async function dashboard(){
     });
   }
   show(...nodes, button('Back', home, 'primary'));
+}
+
+const LEVELS = [0, 100, 250, 450, 700, 1000, 1400];   // points needed for each level
+const levelOf = points => LEVELS.filter(n => points >= n).length;
+function levelText(points){
+  const level = levelOf(points), next = LEVELS[level];
+  return `Level ${level}, ${points} points` + (next ? ` (${next - points} to level ${level + 1})` : ' (top level)');
+}
+function badges(attempts){
+  const right = attempts.filter(a => a.is_correct);
+  const points = attempts.reduce((sum, a) => sum + a.points, 0);
+  return [
+    ['First step', 'Get 1 question right', right.length >= 1],
+    ['Getting going', 'Get 10 questions right', right.length >= 10],
+    ['Hard thinker', 'Get 5 hard questions right', right.filter(a => a.points === 30).length >= 5],
+    ['Explorer', 'Answer questions in 5 topics', new Set(attempts.map(a => a.topic)).size >= 5],
+    ['Century', 'Earn 100 points', points >= 100],
+    ['High flyer', 'Earn 500 points', points >= 500]
+  ];
+}
+// A logged-in player gets more hard questions at higher levels, and new questions first.
+async function pickRound(pool){
+  if (!user) return shuffle(pool).slice(0, ROUND);
+  const { data, error } = await db.from('attempts').select('question_id,points').eq('user_id', user.id);
+  if (error) return shuffle(pool).slice(0, ROUND);
+  const seen = new Set(data.map(a => a.question_id));
+  const level = levelOf(data.reduce((sum, a) => sum + a.points, 0));
+  const mix = level <= 2 ? { easy: 5, medium: 3, hard: 2 }
+            : level <= 4 ? { easy: 3, medium: 4, hard: 3 }
+            : { easy: 2, medium: 3, hard: 5 };
+  const ranked = shuffle(pool).sort((a, b) => seen.has(a.id) - seen.has(b.id));
+  const picked = Object.entries(mix).flatMap(([d, n]) => ranked.filter(q => q.difficulty === d).slice(0, n));
+  const rest = ranked.filter(q => !picked.includes(q));
+  return picked.concat(rest.slice(0, ROUND - picked.length));
 }
 
 function account(){
@@ -156,7 +192,7 @@ function account(){
     return box;
   }
   const line = el('p', 'Signed in');
-  profile().then(p => { if (p) line.textContent = `${p.username}: ${p.total_points} saved points`; });
+  profile().then(p => { if (p) line.textContent = `${p.username}: ${levelText(p.total_points)}`; });
   box.append(line, button('My progress', dashboard), button('Log out', async () => { await db.auth.signOut(); user = null; home(); }));
   return box;
 }
@@ -231,11 +267,11 @@ function home(){
        ...names.map(n => button(`${n} (${count(n)})`, () => start(n))));
 }
 
-function start(name){
+async function start(name){
   topic = name;
   const pool = name ? all.filter(q => q.seed_name === name) : all;
   // random pick, then easy first and hard last
-  round = shuffle(pool).slice(0, ROUND).sort((a,b) => ORDER[a.difficulty] - ORDER[b.difficulty]);
+  round = (await pickRound(pool)).sort((a,b) => ORDER[a.difficulty] - ORDER[b.difficulty]);
   at = 0; score = 0; correct = 0;
   ask();
 }
