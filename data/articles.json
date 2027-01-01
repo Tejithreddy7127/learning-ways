@@ -15,7 +15,7 @@
     "source_url": "https://arxiv.org/abs/2510.23680v1",
     "published": "2025-10-27",
     "source": "arXiv",
-    "id": 3,
+    "id": 2,
     "topic": "space",
     "seed_name": "POSITIVE Porous Lightweight Material Development"
   },
@@ -25,7 +25,7 @@
     "source_url": "https://ntrs.nasa.gov/citations/20240006441",
     "published": "2024-07-24",
     "source": "NASA NTRS",
-    "id": 4,
+    "id": 3,
     "topic": "space",
     "seed_name": "POSITIVE Porous Lightweight Material Development"
   },
@@ -35,7 +35,7 @@
     "source_url": "https://ntrs.nasa.gov/citations/20220013413",
     "published": "2022-09-18",
     "source": "NASA NTRS",
-    "id": 5,
+    "id": 4,
     "topic": "space",
     "seed_name": "Lunar Concrete with Visual Indicator of Radiation Damage"
   },
@@ -45,7 +45,7 @@
     "source_url": "https://ntrs.nasa.gov/citations/20220004670",
     "published": "2022-05-12",
     "source": "NASA NTRS",
-    "id": 7,
+    "id": 5,
     "topic": "space",
     "seed_name": "Fission Surface Power Initiative"
   },
@@ -55,7 +55,7 @@
     "source_url": "https://ntrs.nasa.gov/citations/20250000841",
     "published": "2025-05-04",
     "source": "NASA NTRS",
-    "id": 9,
+    "id": 6,
     "topic": "space",
     "seed_name": "Fission Surface Power Initiative"
   },
@@ -65,7 +65,7 @@
     "source_url": "https://arxiv.org/abs/2409.10344v1",
     "published": "2024-09-16",
     "source": "arXiv",
-    "id": 10,
+    "id": 7,
     "topic": "space",
     "seed_name": "Cryogenic Orbital Refueling and Zero Boil-Off Storage"
   },
@@ -75,7 +75,7 @@
     "source_url": "https://ntrs.nasa.gov/citations/20260008683",
     "published": "2026-12-01",
     "source": "NASA NTRS",
-    "id": 11,
+    "id": 8,
     "topic": "space",
     "seed_name": "Cryogenic Orbital Refueling and Zero Boil-Off Storage"
   },
@@ -85,7 +85,7 @@
     "source_url": "https://ntrs.nasa.gov/citations/20240004293",
     "published": "2024-05-20",
     "source": "NASA NTRS",
-    "id": 12,
+    "id": 9,
     "topic": "space",
     "seed_name": "Cryogenic Orbital Refueling and Zero Boil-Off Storage"
   },
@@ -95,7 +95,7 @@
     "source_url": "https://arxiv.org/abs/2402.14750v1",
     "published": "2024-02-22",
     "source": "arXiv",
-    "id": 14,
+    "id": 10,
     "topic": "space",
     "seed_name": "CAESAR Center for Autonomous Space Exploration and Research"
   },
@@ -105,7 +105,7 @@
     "source_url": "https://arxiv.org/abs/2507.20034v3",
     "published": "2025-07-26",
     "source": "arXiv",
-    "id": 15,
+    "id": 11,
     "topic": "space",
     "seed_name": "CAESAR Center for Autonomous Space Exploration and Research"
   },
@@ -115,7 +115,7 @@
     "source_url": "https://arxiv.org/abs/2509.15491v1",
     "published": "2025-09-18",
     "source": "arXiv",
-    "id": 16,
+    "id": 12,
     "topic": "space",
     "seed_name": "CAESAR Center for Autonomous Space Exploration and Research"
   },
@@ -125,7 +125,7 @@
     "source_url": "https://arxiv.org/abs/2307.09938v2",
     "published": "2023-07-19",
     "source": "arXiv",
-    "id": 17,
+    "id": 13,
     "topic": "space",
     "seed_name": "Physics-Informed Neural Networks for LEO Ephemerides"
   },
@@ -135,7 +135,7 @@
     "source_url": "https://arxiv.org/abs/2403.19736v1",
     "published": "2024-03-28",
     "source": "arXiv",
-    "id": 18,
+    "id": 14,
     "topic": "space",
     "seed_name": "Physics-Informed Neural Networks for LEO Ephemerides"
   },
@@ -145,7 +145,7 @@
     "source_url": "https://arxiv.org/abs/2606.18386v1",
     "published": "2026-06-16",
     "source": "arXiv",
-    "id": 19,
+    "id": 15,
     "topic": "space",
     "seed_name": "Physics-Informed Neural Networks for LEO Ephemerides"
   },
@@ -155,7 +155,7 @@
     "source_url": "https://ntrs.nasa.gov/citations/20210020630",
     "published": "2021-12-01",
     "source": "NASA NTRS",
-    "id": 21,
+    "id": 16,
     "topic": "space",
     "seed_name": "Physics-Informed Neural Networks for LEO Ephemerides"
   },
@@ -165,7 +165,7 @@
     "source_url": "https://ntrs.nasa.gov/citations/20230018600",
     "published": "2024-01-11",
     "source": "NASA NTRS",
-    "id": 22,
+    "id": 17,
     "topic": "space",
     "seed_name": "Earth Digital Twin and Space-Based Solar Power"
   },
@@ -175,7 +175,7 @@
     "source_url": "https://ntrs.nasa.gov/citations/20220014049",
     "published": "2022-09-24",
     "source": "NASA NTRS",
-    "id": 23,
+    "id": 18,
     "topic": "space",
     "seed_name": "Earth Digital Twin and Space-Based Solar Power"
   },
@@ -185,7 +185,47 @@
     "source_url": "https://ntrs.nasa.gov/citations/20240008752",
     "published": "2024-08-01",
     "source": "NASA NTRS",
-    "id": 24,
+    "id": 19,
+    "topic": "space",
+    "seed_name": "Earth Digital Twin and Space-Based Solar Power"
+  },
+  {
+    "title": "Physics-Informed Deep Learning for Channel Prediction in Satellite-Mounted Metasurface Reflection Communication Networks",
+    "summary": "Satellite-mounted metasurfaces (MS) provide a low-power programmable paradigm for 6G satellite-terrestrial networks, effectively compensating for severe free-space path loss under stringent payload constraints. However, accurate channel prediction for such systems remains fundamentally challenging due to the coupling of dynamic orbital topology, stochastic user geometry, and hardware-imposed phase quantization. This paper proposes a physics-informed deep learning (PIDL) framework that embeds the physics of wireless communication, including monotonicity constraints and asymptotic decay properties, into a deep neural network for outage probability (OP)-aware channel prediction. We construct a realistic system model incorporating spherical user distribution, Spherical Poisson Point Process-based satellite constellation, and practical metasurface quantization. Simulation results demonstrate that the proposed framework achieves over 0.99 prediction accuracy with physically consistent outage trends under varying geometric configurations, constellation densities, and quantization resolutions.",
+    "source_url": "https://arxiv.org/abs/2611.26068v1",
+    "published": "2026-11-19",
+    "source": "arXiv",
+    "id": 20,
+    "topic": "space",
+    "seed_name": "Physics-Informed Neural Networks for LEO Ephemerides"
+  },
+  {
+    "title": "Hybrid Physics-Informed Neural Networks for Learning the Generating Function in Optimal Control",
+    "summary": "This paper proposes a method for learning the generating function of optimal control problems within the framework of hybrid physics-informed neural networks (Hybrid PINNs). The generating function is a function of the current state, the target state, and the time-to-go. Once it is obtained, the optimal feedback control can be computed instantly for any target state without retraining. However, since the input dimension is about twice the state dimension, it is difficult to cover the input space with optimal trajectory data alone. Moreover, since the Hamilton-Jacobi equation (HJE) contains no derivative with respect to the target state, the HJE residual alone cannot determine the dependence on the target state. The proposed method therefore integrates supervised learning based on optimal trajectory data with unsupervised learning based on the HJE residual so that each compensates for the other. In comparisons with supervised learning using the same number of optimal trajectories on three examples a linear-quadratic (LQ) problem, a pendulum with air drag, and nonlinear relative motion about a circular orbit, the proposed method reduced the terminal error by factors of 6-17 in the LQ problem and 1.2-1.8 in the two nonlinear examples. After training, each control input is computed in less than 0.1 ms, which is less than 1/4000 of the time required to solve the two point boundary value problem (TPBVP) for each boundary condition.",
+    "source_url": "https://arxiv.org/abs/2612.42713v1",
+    "published": "2026-12-26",
+    "source": "arXiv",
+    "id": 21,
+    "topic": "space",
+    "seed_name": "Physics-Informed Neural Networks for LEO Ephemerides"
+  },
+  {
+    "title": "FIRE: Physics-Informed Inference of Fokker-Planck Transport Coefficients for Outer Radiation Belt Electrons from Van Allen Probes Observations",
+    "summary": "Relativistic electrons in the outer radiation belt are shaped by radial transport, local acceleration, and loss, observed only through their net effect on the flux. We present FIRE (Fokker-Planck Inference of Radiation-belt Electrons), a physics-informed neural network, conditioned on the solar wind and geomagnetic state, that reconstructs the electron flux from 0.24 to 4.2 MeV over 2014 to 2016 as a function of L-shell, local time, pitch angle, energy, and time from the Van Allen Probes, and returns the fields of the Fokker-Planck equation: three diffusion coefficients, a source rate, and a lifetime. It reproduces the assimilated relativistic fluxes with prediction efficiencies of 0.94 to 0.97 and a withheld channel with 0.89, and follows GOES fluxes at geosynchronous orbit, outside its domain, with dayside correlations of 0.73 to 0.89. In the September 2014 storm, a dropout and a recovery in a high-speed stream, the radial diffusion coefficient and the lifetime remain at their priors, the source is not used, and energy diffusion feeds the recovery at ten times the rate of radial transport, a partition set by the fields left free, not a measurement of local acceleration. The reconstructed phase space density develops an internal maximum at $L^{*} \\approx 5.2$ during the recovery, as observed. The inferred radial diffusion coefficient matches in level that derived from ground magnetometer power, and follows that of a global magnetohydrodynamic simulation across two shocks but not during the stream. The flux alone does not determine the transport coefficients; that requires wave and precipitation measurements.",
+    "source_url": "https://arxiv.org/abs/2612.42092v1",
+    "published": "2026-12-25",
+    "source": "arXiv",
+    "id": 22,
+    "topic": "space",
+    "seed_name": "Physics-Informed Neural Networks for LEO Ephemerides"
+  },
+  {
+    "title": "Heterogeneous Space Data Centers: A Key Paradigm for Future Non-Terrestrial and In-Orbit Services",
+    "summary": "Lower space-launch cost and advances in AI are driving space-based data centers (SDCs) that provide AI-centric computing and communication services to in-orbit and non-terrestrial assets. However, architectural principles, service models, and energy provisioning for such SDCs, particularly in low-Earth orbit (LEO), remain largely unexplored. We introduce heterogeneous SDCs composed of large and small nodes, differentiated by computing capability, size, and power budget, to support applications spanning ground, aerial, and in-orbit users. We define use cases, node sizing and placement strategies, and interconnection topologies integrating space-to-space and space-to-ground links. Focusing on dawn-dusk LEO configurations, we analyze solar power availability, visibility windows, and latency-aware coverage. Using baseline workloads for typical scenarios, we evaluate latency and service reliability. We quantify energy requirements of different SDC roles and deployment scales, highlighting trade-offs among node size, orbit selection, and service portfolio, and provide design guidance and future research directions for AI infrastructure in space.",
+    "source_url": "https://arxiv.org/abs/2610.32260v1",
+    "published": "2026-10-23",
+    "source": "arXiv",
+    "id": 23,
     "topic": "space",
     "seed_name": "Earth Digital Twin and Space-Based Solar Power"
   }

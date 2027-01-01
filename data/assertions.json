@@ -678,5 +678,125 @@
     "seed_name": "Earth Digital Twin and Space-Based Solar Power",
     "paper_title": "Space Based Solar Power Study",
     "source_url": "https://ntrs.nasa.gov/citations/20240008752"
+  },
+  {
+    "id": "q_ad21c6eca1",
+    "type": "assertion_reason",
+    "difficulty": "hard",
+    "question": "Assertion: The proposed method integrates supervised learning based on optimal trajectory data with unsupervised learning based on the Hamilton-Jacobi equation (HJE) residual.\nReason: The HJE residual alone cannot determine the generating function's dependence on the target state because the Hamilton-Jacobi equation contains no derivative with respect to the target state.",
+    "options": [
+      "Both are true, and the reason explains the assertion",
+      "Both are true, but the reason does not explain the assertion",
+      "The assertion is true, but the reason is false",
+      "The assertion is false, but the reason is true"
+    ],
+    "answer": "Both are true, and the reason explains the assertion",
+    "explanation": "Both statements are true, and the reason correctly explains the assertion. The abstract notes that because the HJE contains no derivative regarding the target state, the HJE residual alone cannot determine that dependence, prompting the integration of supervised trajectory learning with unsupervised HJE learning.",
+    "evidence": "The proposed method therefore integrates supervised learning based on optimal trajectory data with unsupervised learning based on the HJE residual | since the Hamilton-Jacobi equation (HJE) contains no derivative with respect to the target state, the HJE residual alone cannot determine the dependence on the target state.",
+    "warnings": [],
+    "topic": "space",
+    "seed_name": "Physics-Informed Neural Networks for LEO Ephemerides",
+    "paper_title": "Hybrid Physics-Informed Neural Networks for Learning the Generating Function in Optimal Control",
+    "source_url": "https://arxiv.org/abs/2612.42713v1"
+  },
+  {
+    "id": "q_3d6e7ee9d7",
+    "type": "assertion_reason",
+    "difficulty": "hard",
+    "question": "Assertion: Once the generating function is obtained, optimal feedback control can be computed instantly for any target state without retraining.\nReason: Computing a control input after training requires significantly more computation time than solving a two-point boundary value problem (TPBVP) for each boundary condition.",
+    "options": [
+      "Both are true, and the reason explains the assertion",
+      "Both are true, but the reason does not explain the assertion",
+      "The assertion is true, but the reason is false",
+      "The assertion is false, but the reason is true"
+    ],
+    "answer": "The assertion is true, but the reason is false",
+    "explanation": "The assertion is true, but the reason is false. The abstract states that after training, computing each control input takes less than 0.1 ms, which is less than 1/4000 of the time required to solve the TPBVP.",
+    "evidence": "Once it is obtained, the optimal feedback control can be computed instantly for any target state without retraining. | which is less than 1/4000 of the time required to solve the two point boundary value problem (TPBVP) for each boundary condition.",
+    "warnings": [],
+    "topic": "space",
+    "seed_name": "Physics-Informed Neural Networks for LEO Ephemerides",
+    "paper_title": "Hybrid Physics-Informed Neural Networks for Learning the Generating Function in Optimal Control",
+    "source_url": "https://arxiv.org/abs/2612.42713v1"
+  },
+  {
+    "id": "q_ac7a9b1f54",
+    "type": "assertion_reason",
+    "difficulty": "hard",
+    "question": "Assertion: FIRE reproduces assimilated relativistic electron fluxes with prediction efficiencies between 0.94 and 0.97.\nReason: Electron flux observations alone are insufficient to uniquely determine Fokker-Planck transport coefficients.",
+    "options": [
+      "Both are true, and the reason explains the assertion",
+      "Both are true, but the reason does not explain the assertion",
+      "The assertion is true, but the reason is false",
+      "The assertion is false, but the reason is true"
+    ],
+    "answer": "Both are true, but the reason does not explain the assertion",
+    "explanation": "Both statements are true based on the abstract, but the fact that flux alone cannot fully determine transport coefficients does not explain why the model achieves high prediction efficiencies in reproducing assimilated fluxes.",
+    "evidence": "reproduces the assimilated relativistic fluxes with prediction efficiencies of 0.94 to 0.97 | The flux alone does not determine the transport coefficients; that requires wave and precipitation measurements.",
+    "warnings": [],
+    "topic": "space",
+    "seed_name": "Physics-Informed Neural Networks for LEO Ephemerides",
+    "paper_title": "FIRE: Physics-Informed Inference of Fokker-Planck Transport Coefficients for Outer Radiation Belt Electrons from Van Allen Probes Observations",
+    "source_url": "https://arxiv.org/abs/2612.42092v1"
+  },
+  {
+    "id": "q_acf8b44cbb",
+    "type": "assertion_reason",
+    "difficulty": "hard",
+    "question": "Assertion: The dominant energy diffusion rate observed during the September 2014 storm recovery represents a direct measurement of local electron acceleration.\nReason: The reconstructed phase space density develops an internal maximum at an L-shell value of approximately 5.2 during the September 2014 storm recovery.",
+    "options": [
+      "Both are true, and the reason explains the assertion",
+      "Both are true, but the reason does not explain the assertion",
+      "The assertion is true, but the reason is false",
+      "The assertion is false, but the reason is true"
+    ],
+    "answer": "The assertion is false, but the reason is true",
+    "explanation": "The assertion is false because the abstract states that the dominance of energy diffusion was a partition set by which fields were left free, not a measurement of local acceleration. The reason is true as stated directly in the abstract.",
+    "evidence": "a partition set by the fields left free, not a measurement of local acceleration. | The reconstructed phase space density develops an internal maximum at $L^{*} \\approx 5.2$ during the recovery, as observed.",
+    "warnings": [],
+    "topic": "space",
+    "seed_name": "Physics-Informed Neural Networks for LEO Ephemerides",
+    "paper_title": "FIRE: Physics-Informed Inference of Fokker-Planck Transport Coefficients for Outer Radiation Belt Electrons from Van Allen Probes Observations",
+    "source_url": "https://arxiv.org/abs/2612.42092v1"
+  },
+  {
+    "id": "q_9e98e688e6",
+    "type": "assertion_reason",
+    "difficulty": "hard",
+    "question": "Assertion: Space-based data centers are emerging to provide AI-centric computing and communication services to non-terrestrial and in-orbit assets.\nReason: Reductions in space-launch costs and advancements in artificial intelligence are actively driving the development of space-based data centers.",
+    "options": [
+      "Both are true, and the reason explains the assertion",
+      "Both are true, but the reason does not explain the assertion",
+      "The assertion is true, but the reason is false",
+      "The assertion is false, but the reason is true"
+    ],
+    "answer": "Both are true, and the reason explains the assertion",
+    "explanation": "The abstract explicitly states that lower space-launch costs and advances in AI are driving the development of space-based data centers to serve in-orbit and non-terrestrial assets, making the reason both true and the direct cause of the assertion.",
+    "evidence": "advances in AI are driving space-based data centers (SDCs) that provide AI-centric computing and communication services to in-orbit and non-terrestrial assets. | Lower space-launch cost and advances in AI are driving space-based data centers (SDCs)",
+    "warnings": [],
+    "topic": "space",
+    "seed_name": "Earth Digital Twin and Space-Based Solar Power",
+    "paper_title": "Heterogeneous Space Data Centers: A Key Paradigm for Future Non-Terrestrial and In-Orbit Services",
+    "source_url": "https://arxiv.org/abs/2610.32260v1"
+  },
+  {
+    "id": "q_e01a84b16a",
+    "type": "assertion_reason",
+    "difficulty": "hard",
+    "question": "Assertion: Heterogeneous space-based data centers can be configured with large and small nodes that differ in power budget, computing capability, and size.\nReason: Architectural principles, service models, and energy provisioning for space-based data centers in low-Earth orbit have already been thoroughly investigated.",
+    "options": [
+      "Both are true, and the reason explains the assertion",
+      "Both are true, but the reason does not explain the assertion",
+      "The assertion is true, but the reason is false",
+      "The assertion is false, but the reason is true"
+    ],
+    "answer": "The assertion is true, but the reason is false",
+    "explanation": "The assertion is true because the abstract introduces heterogeneous SDCs differentiated by these parameters. The reason is false because the abstract states that architectural principles, service models, and energy provisioning for such SDCs remain largely unexplored.",
+    "evidence": "heterogeneous SDCs composed of large and small nodes, differentiated by computing capability, size, and power budget | architectural principles, service models, and energy provisioning for such SDCs, particularly in low-Earth orbit (LEO), remain largely unexplored.",
+    "warnings": [],
+    "topic": "space",
+    "seed_name": "Earth Digital Twin and Space-Based Solar Power",
+    "paper_title": "Heterogeneous Space Data Centers: A Key Paradigm for Future Non-Terrestrial and In-Orbit Services",
+    "source_url": "https://arxiv.org/abs/2610.32260v1"
   }
 ]
