@@ -4,6 +4,7 @@ Saves data/assertions.json, then writes website/questions.json = multiple choice
 Resumable. Run from the project root:   python scripts/make_assertions.py
 """
 import json
+import sys
 import time
 from pathlib import Path
 
@@ -69,7 +70,7 @@ def main(data=None, website=Path("website")):
     done = load_json(data / "assertions_by_paper.json", {})
     limit = getattr(config, "MAX_NEW_PER_RUN", None)
     completed = failures = 0
-    for n, a in enumerate(articles):
+    for n, a in enumerate([] if "--no-ai" in sys.argv else articles):
         if a["source_url"] in done:
             continue
         if limit is not None and completed >= limit:
@@ -98,6 +99,10 @@ def main(data=None, website=Path("website")):
     assertions = [q for url, qs in done.items() if url in current for q in qs if q["id"] not in banned]
     save_json(assertions, data / "assertions.json")
     mcq = [q for q in load_json(data / "questions.json", []) if q["id"] not in banned]
+    breakdowns = load_json(data / "breakdowns.json", {})
+    for q in mcq + assertions:     # the short lesson shown before a round
+        b = breakdowns.get(q["source_url"], {}).get("breakdown", {})
+        q["summary"] = b.get("one_line_summary", "")
     save_json(mcq + assertions, website / "questions.json")
     log.info("\n%d assertion questions; website now has %d questions (%d papers still to do)",
              len(assertions), len(mcq) + len(assertions), len(current - set(done)))

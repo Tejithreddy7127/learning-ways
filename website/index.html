@@ -257,6 +257,15 @@ function reportBox(q){
   return box;
 }
 
+// backup in case the paper's own site is not responding
+function searchLink(q){
+  const a = el('a', 'Link not opening? Search for this paper');
+  a.href = 'https://scholar.google.com/scholar?q=' + encodeURIComponent(q.paper_title);
+  a.target = '_blank'; a.rel = 'noopener';
+  const p = el('p'); p.append(a);
+  return p;
+}
+
 function home(){
   const names = [...new Set(all.map(q => q.seed_name))];
   const count = n => all.filter(q => q.seed_name === n).length;
@@ -273,7 +282,23 @@ async function start(name){
   // random pick, then easy first and hard last
   round = (await pickRound(pool)).sort((a,b) => ORDER[a.difficulty] - ORDER[b.difficulty]);
   at = 0; score = 0; correct = 0;
-  ask();
+  lesson();
+}
+
+function lesson(){
+  const papers = [...new Map(round.filter(q => q.summary).map(q => [q.source_url, q])).values()];
+  if (!papers.length) return ask();
+  const nodes = [el('h1', 'Before you start'), el('p', 'Read about the research in this round.')];
+  papers.forEach(q => {
+    nodes.push(el('h2', q.paper_title), el('p', q.summary));
+    if (/^https?:\/\//.test(q.source_url)){
+      const link = el('a', 'Read the paper');
+      link.href = q.source_url; link.target = '_blank'; link.rel = 'noopener';
+      nodes.push(link);
+    }
+    nodes.push(searchLink(q));
+  });
+  show(...nodes, button('Start quiz', ask, 'primary'), button('Back', home));
 }
 
 function ask(){
@@ -305,6 +330,7 @@ function ask(){
       link.href = q.source_url; link.target = '_blank'; link.rel = 'noopener';
       after.append(link);
     }
+    after.append(searchLink(q));
     after.append(reportBox(q));
     const last = at === round.length - 1;
     after.append(button(last ? 'See my result' : 'Next question',
